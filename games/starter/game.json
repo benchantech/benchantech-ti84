@@ -1,0 +1,17 @@
+{
+  "format": "ce-story-game/1",
+  "id": "starter",
+  "title": "THE LOST SOCK",
+  "subtitle": "A STARTER GAME - PRESS ENTER",
+  "by": "Ben Chan Tech",
+  "story_prefix": "LS",
+  "art_prefix": "LP",
+  "backgrounds": [],
+  "cast": [
+    {"label": "mo", "name": "Mo", "color": "#f5c223"},
+    {"label": "pip", "name": "Pip", "color": "#6dd1a2"}
+  ],
+  "stories": [
+    {"number": 1, "file": "stories/01-lost-sock.json", "tile": "SOCK", "color": "#f5c223"}
+  ]
+}

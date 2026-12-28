@@ -1,0 +1,4352 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C06",
+  "pov": "june",
+  "title": "Alder Ridge — Week 1: June Park",
+  "speakers": {
+    "june": {
+      "name": "June",
+      "portrait": "june"
+    },
+    "avery": {
+      "name": "Avery",
+      "portrait": "avery"
+    },
+    "theo": {
+      "name": "Theo",
+      "portrait": "theo"
+    },
+    "rowan": {
+      "name": "Rowan",
+      "portrait": "rowan"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    }
+  },
+  "facts": [
+    "BIRTHDAY_UNMENTIONED",
+    "BOUNDARY_STATED_EARLY",
+    "SECRET_PROTECTED",
+    "BIRTHDAY_ACKNOWLEDGED",
+    "BOUNDARY_RESTATED",
+    "MYSTERY_ALLOWED",
+    "NO_SINGING_RULE",
+    "SIZE_CHECKED",
+    "JUNE_ASKS_WHAT_HAPPENED",
+    "JUNE_GIVES_SPACE",
+    "JUNE_NAMES_PLAN_FAILURE",
+    "JUNE_SETS_TERMS",
+    "JUNE_WITHHOLDS_REASSURANCE",
+    "AVERY_REASSURED",
+    "ROWAN_ROLE_KNOWN",
+    "STAR_PLAIN",
+    "STAR_CHOSEN",
+    "STAR_TORN",
+    "FEELING_PRIVATE",
+    "FEELING_ADMITTED",
+    "REMEMBRANCE_NAMED",
+    "JUNE_LEAVES_SPACE",
+    "JUNE_WAITS_FOR_START",
+    "JUNE_CLEARS_BIRTHDAY",
+    "STORY_SHUT_DOWN",
+    "STORY_ONE_SENTENCE",
+    "PHASES_CONFIRMED",
+    "JUNE_OWNS_RETELLING"
+  ],
+  "entry_scene_id": "j01",
+  "scenes": [
+    {
+      "id": "j01",
+      "title": "J01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j01_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tomorrow was June's birthday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd known this for about a year. It was in her planner, in her own handwriting, under a dentist appointment she also hadn't mentioned to anyone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The question she hadn't decided to care about yet was whether "
+                },
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " remembered. Avery was her closest friend. If anybody was going to remember, it'd be her, and if she didn't, that was the one that would sting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Last year, almost nobody had. June had told people she didn't want attention, which was true. It just wasn't all of it. She didn't want singing. She didn't want decorations. She didn't want fifteen people turning toward her at once while somebody yelled her name across a cafeteria."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She also hadn't loved figuring out, around three in the afternoon, that the day was basically over and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "almost everyone had just forgotten"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t03",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So she didn't want a big deal, and she didn't want to be forgotten. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Both of those were true at the same time."
+                },
+                {
+                  "style": "normal",
+                  "text": " June had checked. Twice. They didn't cancel out, which was annoying, because she'd have preferred a version of herself that was one thing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At lunch, Avery sat across from her with a sandwich she wasn't eating. "
+                },
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the third person at their table, was doing something to a straw wrapper. Nobody said anything about tomorrow."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t04",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June opened her drink. Avery talked about something else. June kept eating and kept her face exactly where it was."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j01_ca",
+          "label": "A",
+          "text": "Do not mention the birthday.",
+          "set": [
+            "BIRTHDAY_UNMENTIONED"
+          ],
+          "next": "j01_a"
+        },
+        {
+          "id": "j01_cb",
+          "label": "B",
+          "text": "Tell Avery, \"Tomorrow is not becoming a production.\"",
+          "set": [
+            "BOUNDARY_STATED_EARLY"
+          ],
+          "next": "j01_b"
+        }
+      ]
+    },
+    {
+      "id": "j01_a",
+      "title": "J01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j01_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June said nothing. Bringing it up herself would be the same as asking for it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Avery remembered, Avery remembered. If she didn't—"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June took a drink before the sentence could finish. There was no reason to rehearse being disappointed twenty-four hours early. It'd be right there tomorrow if she needed it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j02"
+    },
+    {
+      "id": "j01_b",
+      "title": "J01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j01_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tomorrow is not becoming a production."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She didn't say the word "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "birthday"
+                },
+                {
+                  "style": "normal",
+                  "text": ". If Avery knew what tomorrow was, she'd understand."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery stopped mid-sentence."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t say anything."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan looked over. June pointed at him too."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This applies generally."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_b_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan put both hands up. Avery narrowed her eyes. June went back to her lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Boundary set."
+                },
+                {
+                  "style": "normal",
+                  "text": " Much better. Her shoulders came down about an inch."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j02"
+    },
+    {
+      "id": "j02",
+      "title": "J02 — Tuesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j02_t01",
+          "portraits": {
+            "left": "avery",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By Tuesday, her actual birthday, "
+                },
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " was being subtle."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Subtle wasn't one of Avery's strengths. She checked her backpack, glanced across the cafeteria at Rowan, looked away too fast, then did the whole sequence again in a different order like the order was the problem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t02",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June hadn't noticed anything Monday morning. She noticed now. It was hard not to. Avery was hiding something in that backpack, Rowan was in on it, and it was June's birthday. June could do that math without wanting to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A small reddish-brown squirrel climbed onto the empty chair beside Avery and immediately tried to put his face into the open backpack."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t03",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He talked, argued, borrowed things without always asking first, wore no clothes, and carried small objects in fur pockets that June had decided a long time ago weren't her problem to understand. Nobody at Alder Ridge treated him as unusual enough to interrupt lunch over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Right now, YY wanted whatever Avery was hiding."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What’re you hiding?"
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t04",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re holding it like it owes you money."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June lowered her eyes to her food and kept them there. Mostly. If this was a surprise, the polite thing was to not see it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Across the cafeteria, Rowan signaled once. Avery gave him a tiny look back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY leaned farther over the backpack."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“Don’t,” Avery said."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m looking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t05",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "With your whole body?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A "
+                },
+                {
+                  "style": "term",
+                  "text": "folded paper star"
+                },
+                {
+                  "style": "normal",
+                  "text": " from inside the backpack caught in the fur near his shoulder. Avery reached for it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pulled the other way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rip."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked up."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t06",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked at the two pieces of star in his hand."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh man."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery stared at him."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tape."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY dug through a fur pocket with total confidence."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Got it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He produced a "
+                },
+                {
+                  "style": "term",
+                  "text": "peanut"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t07",
+          "portraits": {
+            "left": "avery",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June laughed. Not the polite kind. The kind that got out before she'd approved it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery pointed at the peanut."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not tape."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked down at it."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still useful."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So the suspicious backpack wasn't suspicious anymore. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It was evidence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t08",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Somebody had folded that star by hand, and nobody carried hand-folded stars around for no reason. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "So Avery had probably remembered."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t09",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was very badly hidden evidence, with a "
+                },
+                {
+                  "style": "term",
+                  "text": "torn paper star"
+                },
+                {
+                  "style": "normal",
+                  "text": " on top and a squirrel eating a peanut next to it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j02_ca",
+          "label": "A",
+          "text": "“I saw nothing.”",
+          "set": [
+            "SECRET_PROTECTED"
+          ],
+          "next": "j02_a"
+        },
+        {
+          "id": "j02_cb",
+          "label": "B",
+          "text": "“Is that for my birthday?”",
+          "set": [
+            "BIRTHDAY_ACKNOWLEDGED"
+          ],
+          "next": "j02_b"
+        },
+        {
+          "id": "j02_cc",
+          "label": "C",
+          "text": "“Remember: no production.”",
+          "requires": {
+            "all": [
+              "BOUNDARY_STATED_EARLY"
+            ]
+          },
+          "set": [
+            "BOUNDARY_RESTATED"
+          ],
+          "next": "j02_c"
+        }
+      ]
+    },
+    {
+      "id": "j02_a",
+      "title": "J02 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j02_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June pushed the torn pieces back toward Avery with one finger."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery could keep her surprise."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed at the pieces."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw it break."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re not helping."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_a_t02",
+          "portraits": {
+            "left": "june",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at him. At least he was accurate. She could respect accurate."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j02_b",
+      "title": "J02 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j02_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Is that for my birthday?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery froze with her hand still in the backpack."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That was a yes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_b_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June wanted the question back before it finished leaving her mouth. The answer was fine. The answer was good, actually. But until she asked, it had been a private maybe she could think about by herself. Now it was an actual plan people were carrying around for her, in a bag, at lunch, where anybody could see it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Worse and better at the same time."
+                },
+                {
+                  "style": "normal",
+                  "text": " She was getting a lot of those this week."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j02_c",
+      "title": "J02 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j02_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June pointed at the "
+                },
+                {
+                  "style": "term",
+                  "text": "star"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Remember. No production."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery lowered her voice. “It is not a production.”"
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Which meant it was something, and Avery had just admitted it without noticing. June let that go by."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY ate the peanut."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June decided that counted as one successful outcome, and took it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j03",
+      "title": "J03 — How large is this?",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j03_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The rest of lunch made pretending impossible."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery checked the backpack twice. Rowan signaled once. Neither of them had the discipline for covert operations, and June was a little embarrassed for them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June could live with "
+                },
+                {
+                  "style": "term",
+                  "text": "one paper star"
+                },
+                {
+                  "style": "normal",
+                  "text": ". One paper star was controlled. It had edges, and dimensions, and no known ability to attract an audience."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But nobody made one paper star. The star was part of something, and what she didn't know was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "how big the something was"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Three people? Twenty? Balloons? Singing? A cake big enough to need witnesses?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June had been friends with Avery long enough to know that when Avery cared about somebody, her judgment got worse, not better."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_t03",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Affection had made Avery buy a goldfish once."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j03_ca",
+          "label": "A",
+          "text": "Let the mystery stay mysterious.",
+          "set": [
+            "MYSTERY_ALLOWED"
+          ],
+          "next": "j03_a"
+        },
+        {
+          "id": "j03_cb",
+          "label": "B",
+          "text": "Give Avery one rule: “No singing.”",
+          "set": [
+            "NO_SINGING_RULE"
+          ],
+          "next": "j03_b"
+        },
+        {
+          "id": "j03_cc",
+          "label": "C",
+          "text": "“How many people?”",
+          "requires": {
+            "any": [
+              "BIRTHDAY_ACKNOWLEDGED",
+              "BOUNDARY_RESTATED"
+            ]
+          },
+          "set": [
+            "SIZE_CHECKED"
+          ],
+          "next": "j03_c"
+        }
+      ]
+    },
+    {
+      "id": "j03_a",
+      "title": "J03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j03_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June chose not to ask."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could survive not knowing. Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The fact that she immediately started estimating the maximum number of people Avery could gather on one afternoon, using Avery's known contacts and the size of the courtyard, was unrelated."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j03_b",
+      "title": "J03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j03_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No singing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery looked offended."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was never singing."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You think I’d do that to you?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June glanced at the backpack."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m gathering evidence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery made a face. June felt better. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Rules helped."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j03_c",
+      "title": "J03 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j03_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How many people?"
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Almost none."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not a number."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery sighed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June took it as partial reassurance. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Almost none"
+                },
+                {
+                  "style": "normal",
+                  "text": " was still a dangerous phrase, but at least it ruled out a marching band."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j04",
+      "title": "J04 — Tuesday, 2:56 PM",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j04_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After school, June stood near the lockers with "
+                },
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " while Avery pretended to look for a book. She was stalling, and June let her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery's phone buzzed. She checked it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Her face changed. Barely. The corners of her mouth went flat first. Then her thumb stopped moving. Then she "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "locked the screen too fast"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the way you shut a drawer you don't want anybody seeing into."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June knew Avery's normal face. She also knew Avery's "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "this doesn't matter and therefore I'm behaving very normally"
+                },
+                {
+                  "style": "normal",
+                  "text": " face."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was the second one. June couldn't see the screen and had no idea who it was from or what it said."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_t03",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But whatever it was mattered, and it had mattered fast."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j04_ca",
+          "label": "A",
+          "text": "“What happened?”",
+          "set": [
+            "JUNE_ASKS_WHAT_HAPPENED"
+          ],
+          "next": "j04_a"
+        },
+        {
+          "id": "j04_cb",
+          "label": "B",
+          "text": "Give Avery a moment.",
+          "set": [
+            "JUNE_GIVES_SPACE"
+          ],
+          "next": "j04_b"
+        },
+        {
+          "id": "j04_cc",
+          "label": "C",
+          "text": "“Did the birthday thing break?”",
+          "requires": {
+            "any": [
+              "BIRTHDAY_ACKNOWLEDGED",
+              "SIZE_CHECKED"
+            ]
+          },
+          "set": [
+            "JUNE_NAMES_PLAN_FAILURE"
+          ],
+          "next": "j04_c"
+        }
+      ]
+    },
+    {
+      "id": "j04_a",
+      "title": "J04 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j04_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What happened?"
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June folded her arms."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery lasted maybe two seconds."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. Nothing has stopped working as a word today."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June waited. Pushing made Avery dig in. Waiting was usually the faster method."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j04_b",
+      "title": "J04 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j04_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June said nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery could tell her when she wanted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eleven seconds went by. June counted. Not on purpose."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Mostly not on purpose."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j04_c",
+      "title": "J04 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j04_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did the birthday thing break?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery looked up too fast."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June regretted the wording immediately."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So, yes. Part of the plan had just fallen through. But a broken plan would've made Avery annoyed, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Avery looked hurt"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Whatever was on that phone wasn't only about the birthday. June put that in the drawer for things that weren't hers, and shut it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j05",
+      "title": "J05 — Set the terms",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j05_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A few minutes later Avery walked her out to the courtyard. The plan, whatever size it had started, ended up as "
+                },
+                {
+                  "style": "term",
+                  "text": "sixteen paper stars"
+                },
+                {
+                  "style": "normal",
+                  "text": " on a bench. Sixteen, because June was turning sixteen. She counted them anyway."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No crowd. No singing. No balloons. Nobody hiding behind the one tree with a cake. June checked behind the tree."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She looked over the available evidence and found the situation acceptable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " didn't look acceptable. She was arranging the stars too carefully for somebody who was supposedly winging it, and every few seconds she glanced at the doors like somebody else was supposed to come through them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June knew that kind of disappointed. Not the loud kind."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kind that made a person work harder at the thing still under their control, because that was the only thing left to do with their hands."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t03",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June was pretty sure Avery thought "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "this wasn't enough"
+                },
+                {
+                  "style": "normal",
+                  "text": ". That she'd let June down, on the exact day she'd been trying not to."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j05_ca",
+          "label": "A",
+          "text": "“Keep it small and we're good.”",
+          "set": [
+            "JUNE_SETS_TERMS"
+          ],
+          "next": "j05_a"
+        },
+        {
+          "id": "j05_cb",
+          "label": "B",
+          "text": "Say nothing and let Avery continue.",
+          "set": [
+            "JUNE_WITHHOLDS_REASSURANCE"
+          ],
+          "next": "j05_b"
+        },
+        {
+          "id": "j05_cc",
+          "label": "C",
+          "text": "“This is enough. What was supposed to happen?”",
+          "requires": {
+            "any": [
+              "JUNE_ASKS_WHAT_HAPPENED",
+              "JUNE_NAMES_PLAN_FAILURE"
+            ]
+          },
+          "set": [
+            "AVERY_REASSURED",
+            "ROWAN_ROLE_KNOWN"
+          ],
+          "next": "j05_c"
+        }
+      ]
+    },
+    {
+      "id": "j05_a",
+      "title": "J05 — branch A",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j05_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Keep it small and we’re good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery nodded. “Very small.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June narrowed her eyes."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sounded rehearsed."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It wasn’t."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Worse."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery almost smiled. Good."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j05_b",
+      "title": "J05 — branch B",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j05_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June let the quiet sit."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery kept arranging. June watched her move one star half an inch, stop, and move it back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She thought about saying something nice. Then decided Avery could survive another ten seconds."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j05_c",
+      "title": "J05 — branch C",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j05_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This is enough."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery looked up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June had meant to stop there. Unfortunately, Avery's face made the second sentence come out too."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What was supposed to happen?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery looked down at the stars."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan had the "
+                },
+                {
+                  "style": "term",
+                  "text": "brownie"
+                },
+                {
+                  "style": "normal",
+                  "text": ". And the candle. And tape."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So "
+                },
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " had been part of it. That explained the signals at lunch. It probably explained the phone by the lockers, too, and the doors. Rowan wasn't coming, and he had half the supplies. Avery didn't say why, and June didn't ask."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She looked around at the paper spread over the bench and did the math on what a brownie would've added. Not much."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I promise I can survive without a brownie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_c_t03",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery laughed. Some of the tension went out of her shoulders."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June pretended not to notice that she'd wanted that, and that it had worked."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j06",
+      "title": "J06 — The star",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j06_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery held out the "
+                },
+                {
+                  "style": "term",
+                  "text": "stars"
+                },
+                {
+                  "style": "normal",
+                  "text": " in both hands."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Pick one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This should've been simple. They were folded paper. They had no ranking system. No official criteria existed. Nothing about picking one needed to turn into a feeling."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery was watching. That was the problem. Whichever one June picked, and however long she took, Avery was going to read it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June reached toward the nearest star, stopped, and immediately hated that Avery had probably clocked the hesitation. A person who didn't care would've just grabbed one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_t03",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "She cared which one she kept."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Unacceptable. Also a fact."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j06_ca",
+          "label": "A",
+          "text": "Take the nearest star.",
+          "set": [
+            "STAR_PLAIN"
+          ],
+          "next": "j06_a"
+        },
+        {
+          "id": "j06_cb",
+          "label": "B",
+          "text": "Pick one carefully and refuse to explain why.",
+          "set": [
+            "STAR_CHOSEN"
+          ],
+          "next": "j06_b"
+        },
+        {
+          "id": "j06_cc",
+          "label": "C",
+          "text": "Take the torn star.",
+          "requires": {
+            "all": [
+              "SECRET_PROTECTED"
+            ]
+          },
+          "set": [
+            "STAR_TORN"
+          ],
+          "next": "j06_c"
+        }
+      ]
+    },
+    {
+      "id": "j06_a",
+      "title": "J06 — branch A",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j06_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June took the closest one."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery smiled."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June pointed at her. “Don’t.”"
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t say anything."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your face did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery's smile got worse. June put the star in her "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " and shut it on the smile."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j06_b",
+      "title": "J06 — branch B",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j06_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked through three."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The first fold was crooked. The second had a corner bent backward. The third was almost symmetrical."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She took the third."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery saw the whole process. Of course she saw the whole process. Nobody inspects three paper stars for quality unless the star matters to them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_b_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June got the star into her "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " before Avery could ask one single question about it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j06_c",
+      "title": "J06 — branch C",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j06_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June picked up "
+                },
+                {
+                  "style": "term",
+                  "text": "the torn one"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the one YY had ripped at lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That one’s broken."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I noticed."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You can take another."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The tear was obvious. So was the fact that June had picked it anyway. It was the only one of the sixteen with a story attached, and the story had a "
+                },
+                {
+                  "style": "term",
+                  "text": "peanut"
+                },
+                {
+                  "style": "normal",
+                  "text": " in it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She put it in her binder before Avery could make that into a conversation."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j07",
+      "title": "J07 — How much does Avery get to see?",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j07_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The worst part was that the whole thing had worked. Small, quiet, no singing, and she'd been remembered."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June wanted to get out of the courtyard before anyone could look at her too closely. She also wanted Avery to know the stars mattered."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Normally she could keep a feeling to herself as long as she needed to. That was a lot easier when the feeling wasn't gratitude. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Gratitude leaked."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery was trying not to ask whether June liked them. It would've been more convincing if her face didn't ask every few seconds."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_t03",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June could keep the answer. She could also give Avery "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "exactly one sentence"
+                },
+                {
+                  "style": "normal",
+                  "text": " and survive whatever that cost."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j07_ca",
+          "label": "A",
+          "text": "Let Avery wonder.",
+          "set": [
+            "FEELING_PRIVATE"
+          ],
+          "next": "j07_a"
+        },
+        {
+          "id": "j07_cb",
+          "label": "B",
+          "text": "“I like the stars. Don't make this weird.”",
+          "set": [
+            "FEELING_ADMITTED"
+          ],
+          "next": "j07_b"
+        },
+        {
+          "id": "j07_cc",
+          "label": "C",
+          "text": "“You remembered. That's the part I care about.”",
+          "requires": {
+            "all": [
+              "AVERY_REASSURED"
+            ]
+          },
+          "set": [
+            "REMEMBRANCE_NAMED"
+          ],
+          "next": "j07_c"
+        }
+      ]
+    },
+    {
+      "id": "j07_a",
+      "title": "J07 — branch A",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j07_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June gave Avery nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery could survive not knowing. It built character. Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery had made her sit through a whole day of suspicious backpack-checking. This was partly revenge for that, and June looked away before her face gave it up."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j07_b",
+      "title": "J07 — branch B",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j07_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I like the stars."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery lit up instantly."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Don’t make this weird."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The lighting-up dropped by maybe twelve percent."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Acceptable. June picked up her bag."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Conversation closed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j07_c",
+      "title": "J07 — branch C",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "j07_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You remembered."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery stopped moving."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June nearly stopped too. That sentence was already more exposed than she liked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She finished it anyway."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s the part I care about."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There. Said. What she'd actually wanted since Monday was for one person to "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "remember without being told"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and now Avery knew that. June wanted to climb under the bench."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery didn't joke. A joke would've let them both off the hook. She just took it seriously, which somehow made it worse."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at the stars instead of at her."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j08",
+      "title": "J08 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j08_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June left the "
+                },
+                {
+                  "style": "term",
+                  "text": "star"
+                },
+                {
+                  "style": "normal",
+                  "text": " in the clear pocket on the front of her binder, where anyone looking at the binder could see it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She hadn't displayed it. She hadn't hidden it either. It was just where it was, which she'd decided on purpose in about four minutes that morning and then thought about for another twenty."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery noticed almost immediately. June knew because Avery's eyes landed on the binder and moved off it one fraction too fast."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t02",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Neither of them said anything. Avery knew June had kept it, June knew Avery knew, and no one had to have a conversation about it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Perfect."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then "
+                },
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " arrived late with a convenience-store drink and no real lunch. June hadn't seen him since lunch yesterday. He looked like his morning had gone badly."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hey."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t03",
+          "portraits": {
+            "left": "avery",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery went still. Not dramatically. Just enough. It was the locker face again, the one from when she'd read her phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked from Avery to Rowan and understood exactly one useful thing: whatever had happened yesterday "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "hadn't only been about her birthday"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Something had gone wrong between the two of them, and the birthday had just been where it happened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t04",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everything past that belonged to them unless they chose to tell her. That was a clean boundary, and June liked clean boundaries."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t05",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could stand outside one without touching it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j08_ca",
+          "label": "A",
+          "text": "Give Avery and Rowan room.",
+          "set": [
+            "JUNE_LEAVES_SPACE"
+          ],
+          "next": "j08_a"
+        },
+        {
+          "id": "j08_cb",
+          "label": "B",
+          "text": "Stay until Rowan actually starts talking.",
+          "set": [
+            "JUNE_WAITS_FOR_START"
+          ],
+          "next": "j08_b"
+        },
+        {
+          "id": "j08_cc",
+          "label": "C",
+          "text": "Tell Rowan, “I'm not mad about the birthday.”",
+          "requires": {
+            "all": [
+              "ROWAN_ROLE_KNOWN"
+            ]
+          },
+          "set": [
+            "JUNE_CLEARS_BIRTHDAY"
+          ],
+          "next": "j08_c"
+        }
+      ]
+    },
+    {
+      "id": "j08_a",
+      "title": "J08 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j08_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June stood."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I suddenly need to be somewhere else."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You don’t."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I really do."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June left with her binder. She didn't look back, mostly because looking back would've wrecked the point."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j08_b",
+      "title": "J08 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j08_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June stayed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan sat. For three seconds nobody said anything. June found this unacceptable."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Rowan started."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "About yesterday—"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. Actual words. That was all she'd stayed for."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June stood."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Excellent. Continue without me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_b_t02",
+          "portraits": {
+            "left": "june",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery gave her a look. June ignored it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j08_c",
+      "title": "J08 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j08_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at Rowan."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m not mad about the birthday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan blinked. Avery did too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She didn't know why he hadn't shown up, and she wasn't asking. But if he thought he'd ruined her birthday, he could stop. Whatever was left was between him and Avery."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June picked up her bag."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is all the participation you’re getting from me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She left before either of them could read that as an invitation to explain anything else."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j09",
+      "title": "J09 — Thursday aftermath",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j09_t01",
+          "portraits": {
+            "left": "june",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By Thursday, "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " had renamed Tuesday "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the emergency birthday operation"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo was a kid in their grade who knew everybody and could turn anything into a story, usually a bigger one than what had happened. He was telling this one at lunch, at normal Theo volume, which was the exact kind of attention June had spent all week avoiding."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June stared at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t02a",
+          "portraits": {
+            "left": "june",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was no operation."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were phases."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were absolutely not phases."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t02b",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " was close enough to hear. The look on his face was suspicious. Not guilty."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Pleased."
+                },
+                {
+                  "style": "normal",
+                  "text": " Like somebody hearing his own work get quoted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June turned toward him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t03",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So maybe the phases hadn't come from Theo. That was new information. Potentially terrible information."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Also, if she was being exact about it, potentially funny. The birthday was over. Nobody had sung."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t04",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was a lot easier to laugh at a thing once it couldn't happen to her anymore."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j09_ca",
+          "label": "A",
+          "text": "Shut the retelling down.",
+          "set": [
+            "STORY_SHUT_DOWN"
+          ],
+          "next": "j09_a"
+        },
+        {
+          "id": "j09_cb",
+          "label": "B",
+          "text": "Let Theo have exactly one sentence.",
+          "set": [
+            "STORY_ONE_SENTENCE"
+          ],
+          "next": "j09_b"
+        },
+        {
+          "id": "j09_cc",
+          "label": "C",
+          "text": "Ask Rowan, “There were phases?”",
+          "requires": {
+            "all": [
+              "ROWAN_ROLE_KNOWN"
+            ]
+          },
+          "set": [
+            "PHASES_CONFIRMED"
+          ],
+          "next": "j09_c"
+        },
+        {
+          "id": "j09_cd",
+          "label": "D",
+          "text": "Add one detail herself.",
+          "requires": {
+            "all": [
+              "REMEMBRANCE_NAMED"
+            ]
+          },
+          "set": [
+            "JUNE_OWNS_RETELLING"
+          ],
+          "next": "j09_d"
+        }
+      ]
+    },
+    {
+      "id": "j09_a",
+      "title": "J09 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j09_a_t01",
+          "portraits": {
+            "left": "june",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That wasn’t even my sentence."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was your final one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo opened his mouth. June raised one finger. He closed it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Efficient."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j09_b",
+      "title": "J09 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j09_b_t01",
+          "portraits": {
+            "left": "june",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One sentence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo straightened like somebody had handed him a microphone."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Successful operation."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Done."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June waited. Theo actually stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She was almost impressed. Almost."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j09_c",
+      "title": "J09 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j09_c_t01",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June turned to Rowan."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were phases?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan raised both hands."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They were excellent phases."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery started laughing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at Avery. Then Rowan. Then back at Avery."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I hate this information."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_c_t02",
+          "portraits": {
+            "left": "june",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She didn't. Rowan had sat somewhere and invented official phases for giving her a "
+                },
+                {
+                  "style": "term",
+                  "text": "brownie"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and Avery was laughing, which she hadn't done much of since Tuesday. June liked all of it. That was the annoying part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j09_d",
+      "title": "J09 — branch D",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j09_d_t01",
+          "portraits": {
+            "left": "june",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June looked at Theo."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was one important rule."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo leaned in."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No singing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His face fell."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wow."
+                }
+              ]
+            },
+            {
+              "speaker": "june",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Correct reaction."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery laughed. June let herself have half a smile."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_d_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Only half. She was saving the rest."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j10",
+      "title": "J10 — What happens to the star?",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, June opened her "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " at an empty table in the library after the last bell."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The star was still there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody was watching. That changed the whole problem. All week, every choice about the star had also been a choice about what Avery got to see. Here it was only June and a piece of folded paper."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Keeping it was easy. Keeping it visible, in the clear pocket where Avery and everyone else could see it every day, was a separate decision, and June didn't make those on autopilot."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She ran one finger along the edge of the paper. It had a small dent where the binder rings had pressed it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t03",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She hated public sentiment. She hated being forgotten. Most people who knew one of those things about her assumed the other one couldn't be true. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Avery knew both"
+                },
+                {
+                  "style": "normal",
+                  "text": " and had somehow, mostly, kept them straight."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The star was small enough to keep without explaining."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t04",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was exactly the right size for something that mattered. June had measured."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j10_ca",
+          "label": "A",
+          "text": "Leave it visible in the binder.",
+          "next": "j10_end_visible_star"
+        },
+        {
+          "id": "j10_cb",
+          "label": "B",
+          "text": "Move it into the inside pocket and keep it.",
+          "next": "j10_end_private_star"
+        },
+        {
+          "id": "j10_cc",
+          "label": "C",
+          "text": "Tape the torn star back together.",
+          "requires": {
+            "all": [
+              "STAR_TORN"
+            ]
+          },
+          "next": "j10_end_mended_star"
+        },
+        {
+          "id": "j10_cd",
+          "label": "D",
+          "text": "Write something tiny on the back.",
+          "requires": {
+            "any": [
+              "JUNE_OWNS_RETELLING",
+              "PHASES_CONFIRMED"
+            ]
+          },
+          "next": "j10_end_marked_star"
+        }
+      ]
+    },
+    {
+      "id": "j10_end_visible_star",
+      "title": "Ending — Visible Star",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_visible_star_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June closed the binder."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The star stayed in the "
+                },
+                {
+                  "style": "term",
+                  "text": "clear pocket"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery would probably notice it tomorrow. Fine. Avery would probably also look pleased with herself. Less fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June decided she could put up with the second thing to keep the first."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "VISIBLE_STAR"
+    },
+    {
+      "id": "j10_end_private_star",
+      "title": "Ending — Private Star",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_private_star_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June moved the star into the "
+                },
+                {
+                  "style": "term",
+                  "text": "inside pocket"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the one nobody saw unless she opened the binder all the way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She still had it. Avery didn't need to see it every day to know that. June didn't need anybody to see it to know it was there. She'd kept things in inside pockets her whole life and none of them had gotten less real."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "PRIVATE_STAR"
+    },
+    {
+      "id": "j10_end_mended_star",
+      "title": "Ending — Mended Star",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_mended_star_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June found "
+                },
+                {
+                  "style": "term",
+                  "text": "tape"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Actual tape, borrowed from the library desk. Not a peanut."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She lined up the torn edges carefully and pressed them together. The rip still showed. She thought about trimming the uneven part, then didn't."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_mended_star_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The rip was from lunch, from YY and the peanut and June laughing before she could stop herself. The damage was part of the star now. Irritating. Acceptable."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She put it back in the binder."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "MENDED_STAR"
+    },
+    {
+      "id": "j10_end_marked_star",
+      "title": "Ending — Marked Star",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_marked_star_t01",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "June turned the star over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For several seconds, she did nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then she wrote, very small, in pencil:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "NO SINGING"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She looked at it. Her one rule for the whole birthday, and Avery had kept it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ridiculous. Also accurate, and nobody else was ever going to see it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_marked_star_t02",
+          "portraits": {
+            "left": "june",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She kept it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "MARKED_STAR"
+    }
+  ]
+}

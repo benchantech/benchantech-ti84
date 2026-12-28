@@ -1,0 +1,4791 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C12",
+  "pov": "eli",
+  "title": "Alder Ridge — Week 1: Eli Novak",
+  "speakers": {
+    "eli": {
+      "name": "Eli",
+      "portrait": "eli"
+    },
+    "lena": {
+      "name": "Lena",
+      "portrait": "lena"
+    },
+    "miles": {
+      "name": "Miles",
+      "portrait": "miles"
+    },
+    "jamie": {
+      "name": "Jamie",
+      "portrait": "jamie"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "ELI_LISTENS",
+    "ELI_ASKS",
+    "QUESTIONS_HELD",
+    "CURIOSITY_SHOWN",
+    "OUTSIDER_NAMED",
+    "MISREAD_LEFT",
+    "MISREAD_CORRECTED",
+    "MISREAD_QUESTIONED",
+    "CHARGER_SILENCE",
+    "CHARGER_OBSERVATION_SHARED",
+    "ELI_CORRECTS_RUMOR",
+    "ELI_WRITES_MEMORY",
+    "ELI_LATE_REPORT",
+    "ELI_SILENCE_CONTINUES",
+    "ELI_DEFENDS_UNKNOWN",
+    "ELI_ASKS_SEQUENCE",
+    "CURIOSITY_RELEASED",
+    "CURIOSITY_RESTRAINED",
+    "YY_LOGIC_CHALLENGED",
+    "ELI_REPORTS_THURSDAY",
+    "ELI_WAITS_FOR_OPENING",
+    "ELI_LABELS_UNCERTAINTY",
+    "ELI_FOLLOWS_LEAD",
+    "ELI_STAYS",
+    "ELI_TESTS_INFERENCE"
+  ],
+  "entry_scene_id": "eli01",
+  "scenes": [
+    {
+      "id": "eli01",
+      "title": "ELI 01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli01_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli had been at Alder Ridge long enough to know where everybody sat and not long enough to know why."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the annoying stage. He'd moved here about a year ago, he'd been in that stage ever since, and nobody had told him how long it lasted. Most of the other sophomores had been in school together since they were little. They had about ten years of each other. He had one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_t02",
+          "portraits": {
+            "left": "miles",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At the window tables, "
+                },
+                {
+                  "style": "character",
+                  "text": "Jamie"
+                },
+                {
+                  "style": "normal",
+                  "text": " was telling "
+                },
+                {
+                  "style": "character",
+                  "text": "Miles"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "character",
+                  "text": "Lena"
+                },
+                {
+                  "style": "normal",
+                  "text": " a story. Those were the three Eli sat nearest in advisory. The story had apparently started six years before Eli showed up."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "—and then he actually climbed over the fence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena laughed before Jamie finished, because she already knew how it ended."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles said, “That is not what happened.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_t03",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was close enough."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli ate another fry. He didn't know who "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "he"
+                },
+                {
+                  "style": "normal",
+                  "text": " was. He didn't know which fence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Some conversations at Alder Ridge worked like "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "sequels nobody had labeled"
+                },
+                {
+                  "style": "normal",
+                  "text": ". A name came up. Somebody laughed. Everyone else already owned the first three chapters, had them memorized, and nobody thought to hand them over. They weren't hiding anything. From the inside, it just didn't feel like there was anything to hand."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_t04",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli wanted the chapters. He wanted them the way you want the rest of a song somebody's humming."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_t05",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He just didn't especially want to stop the whole table to announce he was missing them."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli01_ca",
+          "label": "A",
+          "text": "Let the story go by.",
+          "set": [
+            "ELI_LISTENS"
+          ],
+          "next": "eli01_a"
+        },
+        {
+          "id": "eli01_cb",
+          "label": "B",
+          "text": "“Wait. What fence?”",
+          "set": [
+            "ELI_ASKS"
+          ],
+          "next": "eli01_b"
+        }
+      ]
+    },
+    {
+      "id": "eli01_a",
+      "title": "ELI 01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli01_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli listened and tried to build the beginning out of the ending."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end, he'd worked out that the kid hadn't technically climbed the fence. He still didn't know why there'd been a fence, or a kid."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Progress, of a kind. The fry was good, at least."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli02"
+    },
+    {
+      "id": "eli01_b",
+      "title": "ELI 01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli01_b_t01a",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wait. What fence?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stopped."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The baseball field."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What happened at the baseball field?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_b_t01b",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena smiled."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh, you don’t know this?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There it was. She wasn't being mean. She was honestly surprised that anybody at the table hadn't been there for it. Still enough to make Eli feel suddenly lit up, like somebody had switched on "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the lamp over his chair"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_b_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Jamie turned toward him."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. So eighth grade—"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And just like that, the story had a beginning."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli01_b_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One second under the lamp, and he got the whole first chapter for it. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Worth it."
+                },
+                {
+                  "style": "normal",
+                  "text": " He filed that away, because next time his brain would only remember the lamp."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli02"
+    },
+    {
+      "id": "eli02",
+      "title": "ELI 02 — The question after the question",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli02_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie's explanation made three more questions."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli asked none of them right away."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the problem with answers. They showed you the shape of what you still didn't know, and the shape was always bigger than you'd guessed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When Eli had first gotten to Alder Ridge, he'd asked everything. Who used to be friends? Why did those two stop talking? What did everybody mean by "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "that thing last year"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli02_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd learned fast that questions changed people once they realized you didn't have the shared history. Some answered normally. Some simplified. Some got careful. Some "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "looked at each other before they answered"
+                },
+                {
+                  "style": "normal",
+                  "text": ", a quick check, like they were deciding how much the new kid was allowed to have."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He hated that last one. It made the question feel less like curiosity and more like stepping on a floorboard everybody else knew was loose."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli02_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So he'd started asking less. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He hadn't started wondering less."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli02_ca",
+          "label": "A",
+          "text": "Leave the rest alone.",
+          "set": [
+            "QUESTIONS_HELD"
+          ],
+          "next": "eli02_a"
+        },
+        {
+          "id": "eli02_cb",
+          "label": "B",
+          "text": "Ask Jamie one more thing.",
+          "set": [
+            "CURIOSITY_SHOWN"
+          ],
+          "next": "eli02_b"
+        },
+        {
+          "id": "eli02_cc",
+          "label": "C",
+          "text": "Admit, “I still don’t know half the old stories here.”",
+          "requires": {
+            "all": [
+              "ELI_ASKS"
+            ]
+          },
+          "set": [
+            "OUTSIDER_NAMED"
+          ],
+          "next": "eli02_c"
+        }
+      ]
+    },
+    {
+      "id": "eli02_a",
+      "title": "ELI 02 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli02_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli finished lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could live without knowing everything. He'd had a lot of practice."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Practice didn't mean he liked it. It meant he was good at it, and those weren't the same, and he knew the difference better than most people."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli03"
+    },
+    {
+      "id": "eli02_b",
+      "title": "ELI 02 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli02_b_t01a",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So why was he even there?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "See, that’s the important part."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli02_b_t01b",
+          "portraits": {
+            "left": "eli",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles groaned."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It absolutely is not."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli leaned in."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better. This was the part he'd actually wanted. And "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody had looked at anybody before answering"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli03"
+    },
+    {
+      "id": "eli02_c",
+      "title": "ELI 02 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli02_c_t01a",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I still don’t know half the old stories here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena looked surprised."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’ve been here, what, a year?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Which is less than ten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli02_c_t01b",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ten was about how long the rest of them had known each other. Jamie considered that."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay, that’s fair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli almost smiled. It was nice when the math finally worked out in his favor."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli03"
+    },
+    {
+      "id": "eli03",
+      "title": "ELI 03 — Tuesday",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli03_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By Tuesday, Eli had noticed something else."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People sometimes "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "mistook quiet for not being there"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A teacher paired him with "
+                },
+                {
+                  "style": "character",
+                  "text": "Jamie"
+                },
+                {
+                  "style": "normal",
+                  "text": " for five minutes to compare answers. Jamie pointed at one line on his own page and tapped it twice."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You probably don’t care about this part."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I do."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli03_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was it. No insult. Nothing big enough to complain about."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Just a wrong conclusion that had apparently been sitting in Jamie's head for a while."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli didn't talk much, so Jamie had decided Eli wasn't interested."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli03_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli hadn't filled the silence himself, so somebody had filled it for him with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the cheapest thing available"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli03_ca",
+          "label": "A",
+          "text": "Let it pass.",
+          "set": [
+            "MISREAD_LEFT"
+          ],
+          "next": "eli03_a"
+        },
+        {
+          "id": "eli03_cb",
+          "label": "B",
+          "text": "“I’m quiet. I’m not asleep.”",
+          "set": [
+            "MISREAD_CORRECTED"
+          ],
+          "next": "eli03_b"
+        },
+        {
+          "id": "eli03_cc",
+          "label": "C",
+          "text": "Ask Jamie why he thought that.",
+          "requires": {
+            "any": [
+              "CURIOSITY_SHOWN",
+              "OUTSIDER_NAMED"
+            ]
+          },
+          "set": [
+            "MISREAD_QUESTIONED"
+          ],
+          "next": "eli03_c"
+        }
+      ]
+    },
+    {
+      "id": "eli03_a",
+      "title": "ELI 03 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli03_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli went back to the work."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie had said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "oh"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was sort of correcting himself. Maybe that was enough. Maybe what people thought about you was the kind of thing that fixed itself if you let it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He wasn't sure he believed that. He let it anyway."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli04"
+    },
+    {
+      "id": "eli03_b",
+      "title": "ELI 03 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli03_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m quiet. I’m not asleep."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. Fair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli smiled despite himself. One short sentence, and Jamie's picture of him had changed. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Short worked."
+                },
+                {
+                  "style": "normal",
+                  "text": " Short didn't need an audience."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli04"
+    },
+    {
+      "id": "eli03_c",
+      "title": "ELI 03 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli03_c_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why’d you think I didn’t care?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked honestly confused."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know. You weren’t saying anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There it was. Wrong, and simple. From the other chair, quiet just looked like a kid who didn't care. Now he knew exactly "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "what his silence looked like from over there"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was useful in a way that also stung."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli04"
+    },
+    {
+      "id": "eli04",
+      "title": "ELI 04 — Wednesday, 7:59 AM",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli04_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Before advisory started, Eli heard the window latch click."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A staff member leaned over the low sill, adjusted something on the window, and straightened up with "
+                },
+                {
+                  "style": "term",
+                  "text": "a dark rectangular object"
+                },
+                {
+                  "style": "normal",
+                  "text": " in one hand."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli looked up, because movement near the window always caught him. He sat with his back to the room and his side to the glass. The window was the one thing in there he could watch without watching anybody."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He got maybe a second of it, from the side. Dark gray or black. Palm-sized. Thick."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then the staff member left, and whatever it was left with them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli went back to his notebook. It hadn't seemed like anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Six minutes later "
+                },
+                {
+                  "style": "character",
+                  "text": "Lena"
+                },
+                {
+                  "style": "normal",
+                  "text": " said:"
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Where’s the "
+                },
+                {
+                  "style": "term",
+                  "text": "charger"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_t03",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She meant the classroom's shared one, "
+                },
+                {
+                  "style": "term",
+                  "text": "the brick"
+                },
+                {
+                  "style": "normal",
+                  "text": " everybody plugged into at the side table by the window. Her battery was almost dead."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Jamie"
+                },
+                {
+                  "style": "normal",
+                  "text": " looked toward the window."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I put it on the sill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The sill was empty. Eli stopped writing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The picture came right back. Staff member. Window. Dark rectangle."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His first thought was: "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "That might matter."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_t04",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His second was: "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "You didn't see the charger."
+                },
+                {
+                  "style": "normal",
+                  "text": " He'd seen a dark thing in a hand for one second. It could've been a charger. It could've been a lot of things."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Both thoughts were true. If he said it out loud, everybody would hear "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "staff took the charger"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and he hadn't seen that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If he kept quiet, the only possible clue in the room stayed inside his head."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_t05",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the whole problem in two sentences, and he was the only one in the room who had either of them."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli04_ca",
+          "label": "A",
+          "text": "Wait. He didn’t actually see the charger.",
+          "set": [
+            "CHARGER_SILENCE"
+          ],
+          "next": "eli04_a"
+        },
+        {
+          "id": "eli04_cb",
+          "label": "B",
+          "text": "“I saw a staff member by the window. They left carrying something dark.”",
+          "set": [
+            "CHARGER_OBSERVATION_SHARED"
+          ],
+          "next": "eli04_b"
+        }
+      ]
+    },
+    {
+      "id": "eli04_a",
+      "title": "ELI 04 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli04_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli said nothing. A "
+                },
+                {
+                  "style": "term",
+                  "text": "dark rectangle"
+                },
+                {
+                  "style": "normal",
+                  "text": " wasn't a charger. He'd wait until he had something surer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie searched the floor and under the table. Miles checked the power strip. Lena's battery kept dropping."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli looked once at the window."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_a_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The memory didn't get any clearer just because it had gotten more important. Memory didn't work like that, unfortunately, and he'd have appreciated it if it did."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli05_silence"
+    },
+    {
+      "id": "eli04_b",
+      "title": "ELI 04 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli04_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw a staff member by the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Three people looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli kept going before they could finish it for him and turn it into a bigger sentence than the one he had."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They left carrying something dark."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“The charger?” Lena asked."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I couldn’t tell."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli04_b_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There. What he saw, and where it stopped, in that order."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He still didn't like the audience. He never would."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli05"
+    },
+    {
+      "id": "eli05",
+      "title": "ELI 05 — What happens next (observation shared)",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "eli05_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end of advisory, Eli heard his sentence come back to him, passed from kid to kid, and it had "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "mutated twice"
+                },
+                {
+                  "style": "normal",
+                  "text": " on the way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "First:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli saw staff near the charger."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli thinks staff took it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stopped in the hallway with his bag half on."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli05_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Neither of those was what he'd said. He'd said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "near the window"
+                },
+                {
+                  "style": "normal",
+                  "text": ", not "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "near the charger"
+                },
+                {
+                  "style": "normal",
+                  "text": ". He'd said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "something dark"
+                },
+                {
+                  "style": "normal",
+                  "text": ". He'd said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I couldn't tell"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "that part was gone completely"
+                },
+                {
+                  "style": "normal",
+                  "text": ". It had happened fast. Apparently uncertainty was the first thing people trimmed when a story needed to travel light."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That bothered him more than being wrong would've. Being wrong was his to fix. This was a sentence with his name on it that he'd never said."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli05_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "danger",
+                  "text": "Somebody else's version of him"
+                },
+                {
+                  "style": "normal",
+                  "text": ", walking around the building without him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli05_ca",
+          "label": "A",
+          "text": "Correct it. “I didn’t see anybody take the charger.”",
+          "set": [
+            "ELI_CORRECTS_RUMOR"
+          ],
+          "next": "eli05_a"
+        },
+        {
+          "id": "eli05_cb",
+          "label": "B",
+          "text": "Write down exactly what he remembers before the wording changes again.",
+          "set": [
+            "ELI_WRITES_MEMORY"
+          ],
+          "next": "eli05_b"
+        }
+      ]
+    },
+    {
+      "id": "eli05_a",
+      "title": "ELI 05 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "eli05_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t see anybody take the charger."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid repeating it frowned."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But you saw somebody take something."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "From the window."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So maybe—"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli05_a_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid was waiting for him to upgrade it to "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "probably"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and Eli let the word stay exactly that size. He'd measured it. It was the right size."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli06"
+    },
+    {
+      "id": "eli05_b",
+      "title": "ELI 05 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "eli05_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli opened his phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "7:59-ish. Staff at window. Left with dark rectangular object. Did not identify object."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He reread it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. That was what he'd seen, in his own words, with a time on it. Everything after that could get labeled separately, by other people, without touching this part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli06"
+    },
+    {
+      "id": "eli05_silence",
+      "title": "ELI 05 — What happens next (charger silence)",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli05_silence_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end of advisory, the "
+                },
+                {
+                  "style": "term",
+                  "text": "charger"
+                },
+                {
+                  "style": "normal",
+                  "text": " was still gone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody was talking about staff. Of course not. Eli hadn't told anybody."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie searched the same spots again. Miles kept staring at the setup. Lena's battery got worse."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli still had the same picture in his head. Staff member, window, dark rectangle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli05_silence_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd been waiting for it to turn into something he could say for sure."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It hadn't gotten more certain. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Only older."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli05_silence_ca",
+          "label": "A",
+          "text": "Say it now, before everybody leaves.",
+          "set": [
+            "ELI_LATE_REPORT"
+          ],
+          "next": "eli05_silence_a"
+        },
+        {
+          "id": "eli05_silence_cb",
+          "label": "B",
+          "text": "Write down exactly what he remembers and keep quiet for now.",
+          "set": [
+            "ELI_WRITES_MEMORY",
+            "ELI_SILENCE_CONTINUES"
+          ],
+          "next": "eli05_silence_b"
+        }
+      ]
+    },
+    {
+      "id": "eli05_silence_a",
+      "title": "ELI 05 — charger silence, branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli05_silence_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wait."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everybody stopped. Eli immediately wished he'd used a smaller word."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw a staff member near the window earlier. They left carrying something dark and rectangular."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie turned."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charger?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli05_silence_a_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That answer still felt incomplete in his mouth. It was also still true, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "true was the only version he had"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli06"
+    },
+    {
+      "id": "eli05_silence_b",
+      "title": "ELI 05 — charger silence, branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli05_silence_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli opened his phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "7:59-ish. Staff at window. Left with dark rectangular object. Did not identify object."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he locked the screen and said nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By tomorrow his brain would want to help. It'd add a cord, or a label. At least now tomorrow's memory wouldn't get to rewrite today's. Tomorrow's memory would try."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli06"
+    },
+    {
+      "id": "eli06",
+      "title": "ELI 06 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli06_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At lunch, "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " was crouched beside the vending machine with his face almost on the glass."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli had needed a few days after arriving at Alder Ridge to understand that everyone else genuinely treated the small reddish-brown talking squirrel as normal. By now YY himself was less surprising than whatever project he'd decided mattered today."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No clothes, fur pockets full of miscellaneous things, and right now he was studying a stuck packet of "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " like it had personally lied to him."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You think those are stuck?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY brightened, like a plain yes was all he'd wanted from anybody today."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_t03",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli looked again. The packet was tilted against the spiral, held up by nothing he could see. He couldn't actually tell from out here."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY's face fell."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why’d you change it?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I looked closer."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That made it worse."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_t04",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It made the answer better."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY leaned in until his nose almost touched the glass."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What if I buy another one?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY turned."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "You say that a lot."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli looked at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_t05",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When people said that, they usually meant "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "just pick an answer already."
+                },
+                {
+                  "style": "normal",
+                  "text": " YY wasn't making fun of him. He was genuinely counting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_t06",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes, then probably, then I don't know. Eli could see him doing it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli06_ca",
+          "label": "A",
+          "text": "“Only when I don’t know.”",
+          "set": [
+            "ELI_DEFENDS_UNKNOWN"
+          ],
+          "next": "eli06_a"
+        },
+        {
+          "id": "eli06_cb",
+          "label": "B",
+          "text": "“What happened before this?”",
+          "set": [
+            "ELI_ASKS_SEQUENCE"
+          ],
+          "next": "eli06_b"
+        }
+      ]
+    },
+    {
+      "id": "eli06_a",
+      "title": "ELI 06 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli06_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Only when I don’t know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY thought about that."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he pointed again."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you know now?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_a_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the whole argument. No sigh, no "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "come on, just guess"
+                },
+                {
+                  "style": "normal",
+                  "text": ". "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Nobody had looked at anybody."
+                },
+                {
+                  "style": "normal",
+                  "text": " Eli liked him a little more for it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli07"
+    },
+    {
+      "id": "eli06_b",
+      "title": "ELI 06 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli06_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What happened before this?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY counted on his fingers."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Dollar. Button. Nothing. Dollar. Button. Worse."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You paid twice?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was helping."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The machine?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli06_b_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then asked which button he'd pressed first. Then what happened after the second dollar. Then whether the packet had moved at all."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was no old story here that Eli had missed. Nobody had been there for the first dollar except YY. The questions came fast once nobody treated asking like "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "evidence of not belonging"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli07"
+    },
+    {
+      "id": "eli07",
+      "title": "ELI 07 — A different kind of quiet",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli07_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stayed with YY longer than he'd meant to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not because the vending machine mattered much. Because YY answered questions weirdly cleanly."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If he knew, he said what he knew. If he didn't, he said he didn't. If he was guessing, the guess showed up with enough confidence to be dangerous, but at least nobody could mistake it for a careful report."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli07_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was something relaxing about that. It was like talking to somebody with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "no loose floorboards anywhere"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Eli could ask anything and YY never once looked around to check whether he was allowed to answer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli caught himself. Somewhere in the last year, every question had turned into knocking on a door and hoping the people inside would let the new kid in. He'd been treating questions like requests for admission into other people's history."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli07_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Maybe sometimes they were just questions."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Almost embarrassingly obvious, standing next to a squirrel and a vending machine."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli07_t04",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd have preferred to figure it out somewhere with better lighting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli07_ca",
+          "label": "A",
+          "text": "Ask YY another completely unnecessary question.",
+          "set": [
+            "CURIOSITY_RELEASED"
+          ],
+          "next": "eli07_a"
+        },
+        {
+          "id": "eli07_cb",
+          "label": "B",
+          "text": "Leave before this becomes an afternoon project.",
+          "set": [
+            "CURIOSITY_RESTRAINED"
+          ],
+          "next": "eli07_b"
+        },
+        {
+          "id": "eli07_cc",
+          "label": "C",
+          "text": "“You really paid twice because the first dollar didn’t work?”",
+          "requires": {
+            "all": [
+              "ELI_ASKS_SEQUENCE"
+            ]
+          },
+          "set": [
+            "YY_LOGIC_CHALLENGED"
+          ],
+          "next": "eli07_c"
+        }
+      ]
+    },
+    {
+      "id": "eli07_a",
+      "title": "ELI 07 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli07_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How long have the "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " been stuck?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked at the clock."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I dunno. Emotionally? Forever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli laughed hard enough that two people looked over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Normally two people looking over would've shut him right up. He didn't care. That was new, and he noticed it, and then he didn't care about that either."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli08"
+    },
+    {
+      "id": "eli07_b",
+      "title": "ELI 07 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli07_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m going."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If you learn vending machines, come back."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m not learning vending machines."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Could."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli kept walking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli07_b_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Annoyingly, now he wanted to know how vending machines worked. He'd probably look it up tonight. He'd definitely look it up tonight."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli08"
+    },
+    {
+      "id": "eli07_c",
+      "title": "ELI 07 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli07_c_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You really paid twice because the first dollar didn’t work?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I thought it needed another one."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That is the opposite of evidence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY squinted at him."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was evidence I wanted crackers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli07_c_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Which was, technically, true. Eli had nothing useful to say to that. He had several useless things and kept them."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli08"
+    },
+    {
+      "id": "eli08",
+      "title": "ELI 08 — Thursday morning",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The "
+                },
+                {
+                  "style": "term",
+                  "text": "charger"
+                },
+                {
+                  "style": "normal",
+                  "text": " was still missing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "In advisory, Miles and Jamie were rebuilding the power setup at the side table again, going back over who'd moved what and when, with more pointing than Wednesday. Lena was on day two of no charger and looked one inconvenience away from throwing the whole table out the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli still had the same memory. It hadn't gotten better overnight."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the important part. It was still a staff member, a window, and a dark rectangle, and sure wasn't coming. Waiting hadn't made the object clearer. It had only made the observation older, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "older wasn't a kind of better"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_reported_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "requires": {
+            "any": [
+              "CHARGER_OBSERVATION_SHARED",
+              "ELI_LATE_REPORT"
+            ]
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People knew he'd seen staff near the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What they didn't have was a cleaner version than the one he'd already given, because a cleaner version didn't exist."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_reported_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "requires": {
+            "any": [
+              "CHARGER_OBSERVATION_SHARED",
+              "ELI_LATE_REPORT"
+            ]
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was still "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one second, one hand, and one dark shape"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_silence_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "requires": {
+            "all": [
+              "ELI_SILENCE_CONTINUES"
+            ]
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody knew about the staff member yet. The one thing that might point somewhere was still only in Eli's head."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli knew that if he waited until somebody asked "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "him"
+                },
+                {
+                  "style": "normal",
+                  "text": " specifically, he might wait forever. Nobody asked the quiet kid about the window. They asked the kid who was already talking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_silence_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "requires": {
+            "all": [
+              "ELI_SILENCE_CONTINUES"
+            ]
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That didn't make quiet more accurate. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It only made it quieter."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli08_ca",
+          "label": "A",
+          "text": "Tell the whole small observation again, from the beginning.",
+          "requires": {
+            "none": [
+              "ELI_SILENCE_CONTINUES"
+            ]
+          },
+          "set": [
+            "ELI_REPORTS_THURSDAY"
+          ],
+          "next": "eli08_a"
+        },
+        {
+          "id": "eli08_cb",
+          "label": "B",
+          "text": "Wait until Miles asks, “Can you walk us through exactly what you saw?”",
+          "requires": {
+            "none": [
+              "ELI_SILENCE_CONTINUES"
+            ]
+          },
+          "set": [
+            "ELI_WAITS_FOR_OPENING"
+          ],
+          "next": "eli08_b"
+        },
+        {
+          "id": "eli08_cc",
+          "label": "C",
+          "text": "Read from the exact note instead of trusting memory.",
+          "requires": {
+            "all": [
+              "ELI_WRITES_MEMORY"
+            ],
+            "none": [
+              "ELI_SILENCE_CONTINUES"
+            ]
+          },
+          "set": [
+            "ELI_LABELS_UNCERTAINTY"
+          ],
+          "next": "eli08_c"
+        },
+        {
+          "id": "eli08_silence_ca",
+          "label": "A",
+          "text": "Tell them now.",
+          "requires": {
+            "none": [
+              "CHARGER_OBSERVATION_SHARED",
+              "ELI_LATE_REPORT"
+            ]
+          },
+          "set": [
+            "ELI_REPORTS_THURSDAY"
+          ],
+          "next": "eli08_silence_a"
+        },
+        {
+          "id": "eli08_silence_cb",
+          "label": "B",
+          "text": "Wait until somebody asks whether anyone saw something near the window.",
+          "requires": {
+            "none": [
+              "CHARGER_OBSERVATION_SHARED",
+              "ELI_LATE_REPORT"
+            ]
+          },
+          "set": [
+            "ELI_WAITS_FOR_OPENING"
+          ],
+          "next": "eli08_silence_b"
+        },
+        {
+          "id": "eli08_silence_cc",
+          "label": "C",
+          "text": "Read from the note when he finally speaks.",
+          "requires": {
+            "all": [
+              "ELI_WRITES_MEMORY"
+            ],
+            "none": [
+              "CHARGER_OBSERVATION_SHARED",
+              "ELI_LATE_REPORT"
+            ]
+          },
+          "set": [
+            "ELI_LABELS_UNCERTAINTY"
+          ],
+          "next": "eli08_silence_c"
+        }
+      ]
+    },
+    {
+      "id": "eli08_a",
+      "title": "ELI 08 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw a staff member near the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everybody stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli kept going."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They left with something dark and rectangular. I couldn’t tell what it was."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He didn't apologize for it, and he didn't make it sound surer than it was. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Same size as before."
+                },
+                {
+                  "style": "normal",
+                  "text": " That was the point of it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli08_b",
+      "title": "ELI 08 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles finally looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Can you walk us through exactly what you saw?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There. A precise question, with room in it for "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I don't know"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli could work with that. He'd been waiting for somebody else to ask it, when he could've just started talking, and that was its own problem. But he could work with it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli08_c",
+      "title": "ELI 08 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_c_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli opened the note."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Staff at window. Left with dark rectangular object. Did not identify object."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena looked up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Plain wording. Good. It had been plain yesterday too. He'd typed it while the picture was fresh, so yesterday's version hadn't had a chance to drift the way a memory would've."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli08_silence_a",
+      "title": "ELI 08 — silence continues, branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_silence_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw something yesterday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everyone looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Something"
+                },
+                {
+                  "style": "normal",
+                  "text": " was too big. People could fit anything they wanted inside "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "something"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Eli corrected himself right away."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A staff member. Near the window. They left with something dark and rectangular."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“The charger?” Lena asked."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli08_silence_a_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody groaned at that. They were already turning it over, the window, the staff member, the dark thing. He didn't know, and it had helped anyway. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Useful didn't need certain."
+                },
+                {
+                  "style": "normal",
+                  "text": " That was taking Eli longer to learn than it should've, and he was learning it out loud, in front of people, which was the worst way."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli08_silence_b",
+      "title": "ELI 08 — silence continues, branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_silence_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked around."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did anybody see anything near the window before advisory?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli raised his hand."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Not high. Enough."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli08_silence_c",
+      "title": "ELI 08 — silence continues, branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli08_silence_c_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli opened his phone."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I wrote it down yesterday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He read the note exactly, including the "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "-ish."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For once nobody had to guess how sure he was. It was right there in the punctuation."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli09"
+    },
+    {
+      "id": "eli09",
+      "title": "ELI 09 — Follow the question",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli09_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Once Eli spoke, the room asked questions he could actually answer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Where was the staff member? Near the sill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When? Just before advisory."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How big was the object? About the size of "
+                },
+                {
+                  "style": "term",
+                  "text": "the missing brick"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did he see a label? No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did he see where the staff member went? Toward the hall."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli09_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Each answer sharpened one edge and left another blurry. Eli liked that. Not the charger being gone. The method. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "No"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I don't know"
+                },
+                {
+                  "style": "normal",
+                  "text": " counted as answers. Nobody needed him to pretend the blurry parts were sharp, and nobody looked at anybody before asking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli09_t03",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then somebody mentioned the front office. It kept "
+                },
+                {
+                  "style": "term",
+                  "text": "a drawer for found electronics"
+                },
+                {
+                  "style": "normal",
+                  "text": ", stuff people left lying around the building. A place where staff might reasonably put a brick that looked abandoned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli09_t04",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That wasn't proof. It was something you could go check."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Much better. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Checkable"
+                },
+                {
+                  "style": "normal",
+                  "text": " was his favorite category."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli09_ca",
+          "label": "A",
+          "text": "Go check with Miles.",
+          "set": [
+            "ELI_FOLLOWS_LEAD"
+          ],
+          "next": "eli09_a"
+        },
+        {
+          "id": "eli09_cb",
+          "label": "B",
+          "text": "Let somebody else check; his part is done.",
+          "set": [
+            "ELI_STAYS"
+          ],
+          "next": "eli09_b"
+        },
+        {
+          "id": "eli09_cc",
+          "label": "C",
+          "text": "Ask one more question first: “Would staff normally take loose electronics there?”",
+          "requires": {
+            "any": [
+              "CURIOSITY_RELEASED",
+              "ELI_LABELS_UNCERTAINTY"
+            ]
+          },
+          "set": [
+            "ELI_TESTS_INFERENCE"
+          ],
+          "next": "eli09_c"
+        }
+      ]
+    },
+    {
+      "id": "eli09_a",
+      "title": "ELI 09 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli09_a_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’ll go."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It came out before Eli could decide whether volunteering was a thing he did. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It was his maybe."
+                },
+                {
+                  "style": "normal",
+                  "text": " He wanted to see what it turned into."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe not. Fine. He was already standing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli10"
+    },
+    {
+      "id": "eli09_b",
+      "title": "ELI 09 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli09_b_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stayed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd given what he had. The next step didn't turn into his job just because he'd helped make it exist."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He went back to his notebook and let somebody else head for the office. He didn't go back over what he'd seen one more time to check he'd said it right. He wanted to. He didn't."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli10"
+    },
+    {
+      "id": "eli09_c",
+      "title": "ELI 09 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli09_c_t01",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Would staff normally take loose electronics there?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Somebody said yes. Somebody else said their earbuds had ended up there once."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. That moved it from a guess to a thing that actually happened here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stood."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then it’s worth checking."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "eli10"
+    },
+    {
+      "id": "eli10",
+      "title": "ELI 10 — The drawer",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "eli10_t01",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The "
+                },
+                {
+                  "style": "term",
+                  "text": "charger"
+                },
+                {
+                  "style": "normal",
+                  "text": " was in the front office."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Same classroom label. Same brick. It had been sitting in a drawer for a day and a half being nobody's mystery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_t02",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For a few seconds, every louder explanation from the last two days collapsed into something boring. Nobody had stolen anything. Jamie had moved the brick to the sill. Miles had changed the setup around it, so it sat there alone, looking like nobody's. A staff member had apparently taken the stranded brick for abandoned electronics."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So the dark rectangle had been the charger after all. Eli looked at it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Relief first. Then, under it, annoyed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_t03a",
+          "portraits": {
+            "left": "eli",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not because he'd been right. He hadn't been right. He'd never once known what was in that hand. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He'd been useful before he was sure."
+                },
+                {
+                  "style": "normal",
+                  "text": " The maybe had been the useful part the whole time, and he'd spent all that worry guarding it like it was made of glass."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_t03b",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That afternoon, he was back near the window tables when "
+                },
+                {
+                  "style": "character",
+                  "text": "Jamie"
+                },
+                {
+                  "style": "normal",
+                  "text": " started another old story halfway through, full of names from before Eli's time."
+                }
+              ]
+            }
+          ],
+          "background": "cafeteria"
+        },
+        {
+          "id": "eli10_t04",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Again."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Same missing first chapter as Monday. Eli knew exactly what he wanted to ask."
+                }
+              ]
+            }
+          ],
+          "background": "cafeteria"
+        }
+      ],
+      "choices": [
+        {
+          "id": "eli10_ca",
+          "label": "A",
+          "text": "Ask the question.",
+          "next": "eli10_end_ask_anyway"
+        },
+        {
+          "id": "eli10_cb",
+          "label": "B",
+          "text": "Listen first, then ask when there is a gap.",
+          "next": "eli10_end_choose_the_moment"
+        },
+        {
+          "id": "eli10_cc",
+          "label": "C",
+          "text": "Tell Jamie, “I’m not quiet because I don’t care.”",
+          "requires": {
+            "any": [
+              "MISREAD_QUESTIONED",
+              "ELI_LABELS_UNCERTAINTY"
+            ]
+          },
+          "next": "eli10_end_seen_more_clearly"
+        },
+        {
+          "id": "eli10_cd",
+          "label": "D",
+          "text": "Go find YY and see whether the crackers ever came down.",
+          "requires": {
+            "any": [
+              "CURIOSITY_RELEASED",
+              "YY_LOGIC_CHALLENGED"
+            ]
+          },
+          "next": "eli10_end_one_more_question"
+        }
+      ]
+    },
+    {
+      "id": "eli10_end_ask_anyway",
+      "title": "Ending — Ask Anyway",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli10_end_ask_anyway_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie said:"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And then somebody threw the—"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wait."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everybody looked at Eli."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A month ago that might've been enough to kill the question. Not today. He'd said a maybe out loud in front of everybody this week and lived."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why was that kid even there?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_end_ask_anyway_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie leaned back."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh. Okay. You need the beginning."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Right."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "And this time they started there."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ASK_ANYWAY"
+    },
+    {
+      "id": "eli10_end_choose_the_moment",
+      "title": "Ending — Choose the Moment",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli10_end_choose_the_moment_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli listened until the first pause. He didn't wait for a perfect one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he asked who the story was even about."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not every question had to wait until it was perfect. Not every quiet was caution. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Sometimes a pause was just a door"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and he could walk through a door."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He walked through it. Jamie started over."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CHOOSE_THE_MOMENT"
+    },
+    {
+      "id": "eli10_end_seen_more_clearly",
+      "title": "Ending — Seen More Clearly",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli10_end_seen_more_clearly_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie was packing up when Eli stopped him."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m not quiet because I don’t care."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli nearly took it back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Jamie nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A beat."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I didn’t before."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_end_seen_more_clearly_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "jamie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli nodded back. On Tuesday Jamie had looked at him and seen a kid who probably didn't care about this part. Now Jamie saw a quiet kid who did. That was more accurate than it had been on Tuesday, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "accurate was his favorite thing to live inside"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "SEEN_MORE_CLEARLY"
+    },
+    {
+      "id": "eli10_end_one_more_question",
+      "title": "Ending — One More Question",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "eli10_end_one_more_question_t01",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " was back near the vending machine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " were gone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stopped."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You got them?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then where are they?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Guy opened the machine."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And gave them to you?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_end_one_more_question_t02",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli stared."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed down the hall."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They were expired."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were at least six questions inside that sentence. What guy? Expired since when? Did anybody give him his money back?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli smiled. He didn't have to pick one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eli10_end_one_more_question_t03",
+          "portraits": {
+            "left": "eli",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "What happened?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY started from the beginning without being asked twice."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ONE_MORE_QUESTION"
+    }
+  ]
+}

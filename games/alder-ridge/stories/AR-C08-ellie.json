@@ -1,0 +1,3980 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C08",
+  "pov": "ellie",
+  "title": "Alder Ridge — Week 1: Ellie Carter",
+  "speakers": {
+    "ellie": {
+      "name": "Ellie",
+      "portrait": "ellie"
+    },
+    "devon": {
+      "name": "Devon",
+      "portrait": "devon"
+    },
+    "theo": {
+      "name": "Theo",
+      "portrait": "theo"
+    },
+    "kai": {
+      "name": "Kai",
+      "portrait": "kai"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "EASY_DEFAULT",
+    "PREFERENCE_STATED",
+    "WHEREVER_USED",
+    "SEAT_PREFERENCE_USED",
+    "PREFERENCE_NEGOTIATED",
+    "YY_HELPED",
+    "SPECIFIC_CHOICE_NOTICED",
+    "YY_REDIRECTED",
+    "SPECIFICITY_MATTERS",
+    "SPECIFICITY_DISMISSED",
+    "INTERCHANGEABLE_QUESTION_OPEN",
+    "ELLIE_WAITS",
+    "ELLIE_CLAIMS_SEAT",
+    "ELLIE_YIELDS_SEAT",
+    "ELLIE_MINIMIZES",
+    "BOTH_FACTS_HELD",
+    "VOLUNTARY_ROOM_MADE",
+    "FINE_USED",
+    "THEO_MUST_SPEAK",
+    "HURT_NAMED",
+    "ELLIE_ACCEPTS_INVITATION",
+    "ELLIE_CHOOSES_ELSEWHERE",
+    "THEO_SPECIFICITY_CONFIRMED",
+    "SPACE_CLAIMED",
+    "PREFERENCE_VOICED",
+    "LATE_DISCLOSURE"
+  ],
+  "entry_scene_id": "e01",
+  "scenes": [
+    {
+      "id": "e01",
+      "title": "E01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e01_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie was good at "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "making things easy"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That wasn't a complaint. Mostly. Teachers had been writing some version of it on her report cards since second grade, in the comments box, the one they filled in fast for kids they didn't have to worry about."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Monday at lunch she had her bag on the chair next to her, and a kid she didn't really know put a hand on the back of it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e01_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you mind if I take that "
+                },
+                {
+                  "style": "term",
+                  "text": "chair"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The answer was already halfway out before Ellie checked whether she did mind."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No, go ahead."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid took it. Ellie slid to the end of the table and tucked her bag under her knees, which was where her bag ended up most days."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e01_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing bad happened. Nobody was rude. Nobody ignored her. The whole thing took maybe "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "four seconds"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still, Ellie looked at the spot where the chair had been and got the weird feeling she'd agreed to something before she'd actually decided anything."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e01_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Had she even wanted that chair? Her mouth had signed for it "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "before she got a vote"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e01_ca",
+          "label": "A",
+          "text": "Let the chair go.",
+          "set": [
+            "EASY_DEFAULT"
+          ],
+          "next": "e01_a"
+        },
+        {
+          "id": "e01_cb",
+          "label": "B",
+          "text": "Say, “Actually, I was using it.”",
+          "set": [
+            "PREFERENCE_STATED"
+          ],
+          "next": "e01_b"
+        }
+      ]
+    },
+    {
+      "id": "e01_a",
+      "title": "E01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e01_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie moved over and let it go. It was a chair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No problem. She was really good at "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "no problem"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She had a whole voice for it, and the voice was pleasant, and she could do it in her sleep."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e02"
+    },
+    {
+      "id": "e01_b",
+      "title": "E01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e01_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Actually, I was using it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid stopped. “Oh. Sorry.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They grabbed a chair from the next table and dragged it over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was it. No tension. No weird silence. Ellie stared at the recovered chair like it might have an opinion about what had just happened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e01_b_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd apparently been braced for a fight, or at least a look, and what she'd gotten was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "oh, sorry."
+                },
+                {
+                  "style": "normal",
+                  "text": " "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "All that bracing, for a chair."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e02"
+    },
+    {
+      "id": "e02",
+      "title": "E02 — Tuesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e02_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The next day, the kid she'd walked into the cafeteria with stopped, tray in hand, and asked:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Where do you want to sit?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Two open spots. One by "
+                },
+                {
+                  "style": "term",
+                  "text": "the window"
+                },
+                {
+                  "style": "normal",
+                  "text": ", where the light came in and the table didn't wobble. One wedged next to the trash cans, where it smelled like every lunch at once."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie wanted the window. Anybody would."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e02_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She almost said, “"
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Wherever"
+                },
+                {
+                  "style": "normal",
+                  "text": ".” The word had done great work for years. It was flexible and friendly, and nobody could argue with it, because it didn't ask for anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It also meant nobody ever found out what Ellie would've picked. Including Ellie, most of the time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e02_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After yesterday's chair, she noticed that part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e02_ca",
+          "label": "A",
+          "text": "Say, “Wherever.”",
+          "set": [
+            "WHEREVER_USED"
+          ],
+          "next": "e02_a"
+        },
+        {
+          "id": "e02_cb",
+          "label": "B",
+          "text": "Pick the seat she actually wants.",
+          "set": [
+            "SEAT_PREFERENCE_USED"
+          ],
+          "next": "e02_b"
+        },
+        {
+          "id": "e02_cc",
+          "label": "C",
+          "text": "Ask, “Do you care?” before giving hers up.",
+          "requires": {
+            "all": [
+              "PREFERENCE_STATED"
+            ]
+          },
+          "set": [
+            "PREFERENCE_NEGOTIATED"
+          ],
+          "next": "e02_c"
+        }
+      ]
+    },
+    {
+      "id": "e02_a",
+      "title": "E02 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e02_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wherever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The other person picked. Ellie followed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They sat next to the trash cans. "
+                },
+                {
+                  "style": "term",
+                  "text": "The window seat"
+                },
+                {
+                  "style": "normal",
+                  "text": " stayed empty for another thirty seconds, right where Ellie could see it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Mildly annoying. One word would've gotten her the window, and she'd done it to herself, which was the annoying part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e03"
+    },
+    {
+      "id": "e02_b",
+      "title": "E02 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e02_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie pointed at "
+                },
+                {
+                  "style": "term",
+                  "text": "the window seat"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The other person shrugged. “Sure.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat. The light was nice. Nobody treated it like she'd made a speech."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Huh."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e03"
+    },
+    {
+      "id": "e02_c",
+      "title": "E02 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e02_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you care?"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not really."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then I want that one."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Also easy. Just like the chair yesterday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat by the window and wondered how many arguments she'd spent years preventing that "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody else had been planning to have"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e03"
+    },
+    {
+      "id": "e03",
+      "title": "E03 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e03_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A small reddish-brown squirrel was glaring at the "
+                },
+                {
+                  "style": "term",
+                  "text": "vending machine"
+                },
+                {
+                  "style": "normal",
+                  "text": " like it had insulted his family."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He talked like everybody else, wore no clothes, kept small things in fur pockets, and had been around Alder Ridge long enough that most people only noticed him when he was in their way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Today he was in everybody's way. He'd parked himself in front of the machine like a bouncer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She looked behind herself."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed harder."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No. You."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I need the person who saw it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stopped. She had seen it, actually. A minute ago she'd been standing right there while he fed the machine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY jabbed a finger at the machine, where a pack of "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " hung stuck behind the glass."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I paid. It got stuck. Then I paid again."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You paid twice?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I thought the first one needed help."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not how vending machines work."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. I know now."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie laughed. YY didn't. He looked genuinely offended by the crackers, personally, like they'd promised him something."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The whole thing was ridiculous."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But he hadn't asked for "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "someone."
+                },
+                {
+                  "style": "normal",
+                  "text": " The cafeteria was full of someones. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He'd asked for her."
+                },
+                {
+                  "style": "normal",
+                  "text": " Because she'd been standing three feet away when it happened, and she'd seen it, and nobody else had."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_t05",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That landed harder than it had any business landing. People were usually glad to have Ellie around. They didn't usually "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "need it to be Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e03_ca",
+          "label": "A",
+          "text": "Help him reconstruct what happened.",
+          "set": [
+            "YY_HELPED",
+            "SPECIFIC_CHOICE_NOTICED"
+          ],
+          "next": "e03_a"
+        },
+        {
+          "id": "e03_cb",
+          "label": "B",
+          "text": "Tell him to get cafeteria staff.",
+          "set": [
+            "YY_REDIRECTED"
+          ],
+          "next": "e03_b"
+        }
+      ]
+    },
+    {
+      "id": "e03_a",
+      "title": "E03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e03_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Show me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed at the buttons in order, narrating each one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie checked the return slot. Nothing. The machine had kept his money, both times, and "
+                },
+                {
+                  "style": "term",
+                  "text": "the crackers too"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You tell staff you paid twice. I’ll tell them I saw it."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And the crackers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_a_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes. And the crackers."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Mostly the crackers."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Obviously."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY nodded. Deal made. He walked toward the lunch counter like a person who'd just hired a lawyer."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e04"
+    },
+    {
+      "id": "e03_b",
+      "title": "E03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e03_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Get cafeteria staff."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked at the machine, then at her."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But you saw it."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So come."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie laughed. She'd tried to hand him off, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "he'd handed himself right back"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Staff hadn't seen it. She had."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e03_b_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You do the talking."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I tell them what I saw."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And you stop paying it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY frowned."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That part’s unreasonable."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e04"
+    },
+    {
+      "id": "e04",
+      "title": "E04 — After YY",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e04_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie went back to lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She should've forgotten the whole thing immediately. "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " needed a witness for a vending-machine dispute. That was the entire event."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still, one sentence kept playing while she unwrapped her sandwich."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I need the person who saw it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e04_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He hadn't said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "can anybody help."
+                },
+                {
+                  "style": "normal",
+                  "text": " He hadn't said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "whoever's free."
+                },
+                {
+                  "style": "normal",
+                  "text": " Those were the jobs Ellie usually got, the ones any nice person could fill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd wanted her. For a reason. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "A crackers reason"
+                },
+                {
+                  "style": "normal",
+                  "text": ", but a reason."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie picked up her drink and looked across the cafeteria at the machine."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e04_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why did that feel so good? This was "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She wasn't going to get emotionally complicated over crackers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e04_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That would be humiliating, and there'd be nobody to even tell."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e04_ca",
+          "label": "A",
+          "text": "Admit she liked being picked for a reason.",
+          "set": [
+            "SPECIFICITY_MATTERS"
+          ],
+          "next": "e04_a"
+        },
+        {
+          "id": "e04_cb",
+          "label": "B",
+          "text": "Laugh at herself and move on.",
+          "set": [
+            "SPECIFICITY_DISMISSED"
+          ],
+          "next": "e04_b"
+        },
+        {
+          "id": "e04_cc",
+          "label": "C",
+          "text": "Decide she wants to notice when “whoever” is actually not what she wants.",
+          "requires": {
+            "any": [
+              "SEAT_PREFERENCE_USED",
+              "PREFERENCE_NEGOTIATED"
+            ]
+          },
+          "set": [
+            "INTERCHANGEABLE_QUESTION_OPEN"
+          ],
+          "next": "e04_c"
+        }
+      ]
+    },
+    {
+      "id": "e04_a",
+      "title": "E04 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e04_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. It mattered a little. She'd liked being "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the only person who would do"
+                },
+                {
+                  "style": "normal",
+                  "text": ", even for a squirrel."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody needed to know. Especially YY, who'd ask why, and then ask why again, and then ask about the crackers."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e05"
+    },
+    {
+      "id": "e04_b",
+      "title": "E04 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e04_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Crackers. A machine. Two lost dollars."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the full story. Ellie wasn't turning it into anything about herself."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Absolutely not."
+                },
+                {
+                  "style": "normal",
+                  "text": " She ate her sandwich and it was a normal sandwich."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e05"
+    },
+    {
+      "id": "e04_c",
+      "title": "E04 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e04_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe the problem wasn't that she made room for people. She liked making room. It was one of the actually good things about her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe the problem was how often she said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "whoever, wherever, whatever"
+                },
+                {
+                  "style": "normal",
+                  "text": " "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "like it cost her nothing"
+                },
+                {
+                  "style": "normal",
+                  "text": ", so nobody, including her, ever found out the times it did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was a way more annoying thought, and it didn't go away with the sandwich."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e05"
+    },
+    {
+      "id": "e05",
+      "title": "E05 — Bus 17",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e05_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wednesday afternoon, Ellie boarded "
+                },
+                {
+                  "style": "term",
+                  "text": "Bus 17"
+                },
+                {
+                  "style": "normal",
+                  "text": ". The routes had changed that week, so it was a mix of kids who didn't usually ride together."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " was already toward the back. "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " was nearby, bag on the seat beside him. "
+                },
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": " got on just ahead of her. The back, near them, was where she'd been hoping to sit. She hadn't said so to anybody."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e05_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Only a few decent seats left back there. Ellie saw one, "
+                },
+                {
+                  "style": "term",
+                  "text": "the spot next to Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and started toward it. Theo was looking at the same seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Except he was looking at it for somebody else. He'd seen Kai first."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yo, Kai. Back here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He slapped the seat beside him. Kai turned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e05_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie slowed in the aisle with one hand on a seat back. That was the seat she'd been walking to, and it had just been "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "given away out loud"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody said she couldn't sit there. Nobody told her to move. Nobody did anything wrong enough to point at."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e05_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was almost the worst part. If someone had been rude, she could've been mad at something real. Instead there was just a seat, and a half-second, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the old reflex"
+                },
+                {
+                  "style": "normal",
+                  "text": " showing up right on time in its usual friendly voice:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e05_t05",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "It’s fine. Take another one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e05_ca",
+          "label": "A",
+          "text": "Wait and see what happens.",
+          "set": [
+            "ELLIE_WAITS"
+          ],
+          "next": "e05_a"
+        },
+        {
+          "id": "e05_cb",
+          "label": "B",
+          "text": "Say, “I was taking that seat.”",
+          "set": [
+            "ELLIE_CLAIMS_SEAT"
+          ],
+          "next": "e05_b"
+        },
+        {
+          "id": "e05_cc",
+          "label": "C",
+          "text": "Pick another seat before anyone has to solve it.",
+          "requires": {
+            "any": [
+              "EASY_DEFAULT",
+              "WHEREVER_USED"
+            ]
+          },
+          "set": [
+            "ELLIE_YIELDS_SEAT"
+          ],
+          "next": "e05_c"
+        }
+      ]
+    },
+    {
+      "id": "e05_a",
+      "title": "E05 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e05_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie waited, right where she was."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo noticed her standing there and started shifting bags. Kai stopped in the aisle. Devon looked up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. Now there was officially a seating problem, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "with an audience"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai took the offered seat beside Theo. Ellie took the next open seat across the aisle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e05_a_t02",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She wished she'd either claimed the first seat or walked past it before the whole bus found out there were sides."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e06"
+    },
+    {
+      "id": "e05_b",
+      "title": "E05 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e05_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was taking that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked over right away."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh. Yeah. Sorry."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He moved his bag. He looked like somebody who honestly hadn't seen her there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That simple."
+                },
+                {
+                  "style": "normal",
+                  "text": " Ellie sat down."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Relief first. Then she was annoyed that she'd needed relief for a bus seat. Then a little proud, which she kept to herself."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e06"
+    },
+    {
+      "id": "e05_c",
+      "title": "E05 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e05_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stepped sideways and took the nearest other seat before anybody had to look at her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Solved. Nobody had to ask. Nobody had to choose between her and Kai. Nobody had to notice she'd wanted anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She was excellent at making herself "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "easy to place"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "On Monday that had sounded like a compliment. From this seat, the one she hadn't picked, it sounded different."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e06"
+    },
+    {
+      "id": "e06",
+      "title": "E06 — Kai and Devon",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e06_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": " looked at "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Something shifted. Not loudly. As far as Ellie knew, those two barely talked, and suddenly the whole back of the bus seemed to rearrange itself around a history she hadn't known was there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e06_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then the "
+                },
+                {
+                  "style": "term",
+                  "text": "red-bike story"
+                },
+                {
+                  "style": "normal",
+                  "text": " came out, the two of them talking over each other. One working brake. A hill. A bush. Some park from years ago, when they were little, and the two of them arguing over whose fault the bush was."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie listened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e06_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end she got it. Theo hadn't called Kai back because Kai was more fun than her. Nobody had quietly decided Ellie was swappable. Theo had seen a guy he knew and yelled, and Kai and Devon had an old friendship that had nothing to do with her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So the explanation changed. The feeling didn't get the memo. Whether she'd gotten the seat or not, she'd still had to find out in public whether there was a place for her. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "That still stung."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e06_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie thought that was unfair, and kept looking out the window, and let the feeling sit there being unfair."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e06_ca",
+          "label": "A",
+          "text": "Let the new context erase the whole thing.",
+          "set": [
+            "ELLIE_MINIMIZES"
+          ],
+          "next": "e06_a"
+        },
+        {
+          "id": "e06_cb",
+          "label": "B",
+          "text": "Keep both facts: nobody meant to exclude her, and it still stung.",
+          "set": [
+            "BOTH_FACTS_HELD"
+          ],
+          "next": "e06_b"
+        },
+        {
+          "id": "e06_cc",
+          "label": "C",
+          "text": "Make room because she wants to, not because she assumes she should.",
+          "requires": {
+            "all": [
+              "ELLIE_CLAIMS_SEAT"
+            ]
+          },
+          "set": [
+            "VOLUNTARY_ROOM_MADE"
+          ],
+          "next": "e06_c"
+        }
+      ]
+    },
+    {
+      "id": "e06_a",
+      "title": "E06 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e06_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Old friends. Nobody's fault. So, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "no problem"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie could use that. If nobody meant it, there was nothing to feel bad about, right? She filed the sting under "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "silly"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She was really good at no problem. She'd been doing it since second grade."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e07"
+    },
+    {
+      "id": "e06_b",
+      "title": "E06 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e06_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody meant to leave her out. Having to wonder whether there was a place for her still stung."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She kept waiting for the first one to cancel the second, and it didn't. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Both stayed true"
+                },
+                {
+                  "style": "normal",
+                  "text": " even after the bike story, which was annoying, but cleaner than pretending one of them had gotten off the bus."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e07"
+    },
+    {
+      "id": "e06_c",
+      "title": "E06 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "e06_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie had the seat she'd asked for, and there was room in it for one more if she made some. She shifted toward the window."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked at her. “Thanks.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was the same thing she always did, scooting over. This time the moving felt different. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "She'd decided first, and then moved."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e06_c_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd made room because she wanted to, and she'd said so with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a whole word"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better. She'd take better."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e07"
+    },
+    {
+      "id": "e07",
+      "title": "E07 — After the bus",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "e07_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After they got off, "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " caught Ellie before they split up at the corner."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hey."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hey."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He had the face people got when they were about to apologize and were still hoping the other person would rescue them from it. So he'd noticed the seat thing after all."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e07_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie knew exactly how to "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "rescue him"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Smile. Joke. Say it was fine before he even had to bring it up. Four seconds, tops. She'd had years of practice."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e07_ca",
+          "label": "A",
+          "text": "Say, “It’s fine.”",
+          "set": [
+            "FINE_USED"
+          ],
+          "next": "e07_a"
+        },
+        {
+          "id": "e07_cb",
+          "label": "B",
+          "text": "Wait and make Theo finish his sentence.",
+          "set": [
+            "THEO_MUST_SPEAK"
+          ],
+          "next": "e07_b"
+        },
+        {
+          "id": "e07_cc",
+          "label": "C",
+          "text": "Say, “That actually bothered me a little.”",
+          "requires": {
+            "all": [
+              "BOTH_FACTS_HELD"
+            ]
+          },
+          "set": [
+            "HURT_NAMED"
+          ],
+          "next": "e07_c"
+        }
+      ]
+    },
+    {
+      "id": "e07_a",
+      "title": "E07 — branch A",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "e07_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It’s fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo relaxed. Right away, all at once, shoulders and everything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie saw it. Of course he relaxed. She'd handed him exactly the answer he wanted in exactly the no-problem voice, before he'd even said what he was sorry for. It had cost what it always cost. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The true answer stayed with her"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and he'd never know there'd been one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e08"
+    },
+    {
+      "id": "e07_b",
+      "title": "E07 — branch B",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "e07_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie waited."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo waited too. Normally this was where she'd jump in and finish the hard part for him. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "She didn't help him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Finally:"
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t mean to make you feel like you didn’t have a spot."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e07_b_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She did know. But the words felt different when she was answering his apology instead of writing it for him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e08"
+    },
+    {
+      "id": "e07_c",
+      "title": "E07 — branch C",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "e07_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That actually bothered me a little."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. I figured that out late."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Very late."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Like... after the bus started moving."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is late."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo winced."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e07_c_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie smiled anyway. It was hard to stay bothered at somebody that bad at defending himself."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e08"
+    },
+    {
+      "id": "e08",
+      "title": "E08 — Thursday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e08_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " was at a table with one open seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When Ellie walked by, he moved his bag."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "One word."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He didn't wave vaguely at the table. He didn't say "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "wherever."
+                },
+                {
+                  "style": "normal",
+                  "text": " He didn't wait for Ellie to work out the seating herself, the way she always did."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e08_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He meant that seat. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "For her."
+                },
+                {
+                  "style": "normal",
+                  "text": " Yesterday he'd called out a seat for Kai without even seeing her. Today he'd seen her coming and called this one for her, before she had to slow down."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e08_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie hated how fast she noticed, and how much of her did the noticing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e08_ca",
+          "label": "A",
+          "text": "Take the seat.",
+          "set": [
+            "ELLIE_ACCEPTS_INVITATION"
+          ],
+          "next": "e08_a"
+        },
+        {
+          "id": "e08_cb",
+          "label": "B",
+          "text": "Sit somewhere else because she actually wants to.",
+          "set": [
+            "ELLIE_CHOOSES_ELSEWHERE"
+          ],
+          "next": "e08_b"
+        },
+        {
+          "id": "e08_cc",
+          "label": "C",
+          "text": "Ask, “You saving that specifically for me?”",
+          "requires": {
+            "any": [
+              "HURT_NAMED",
+              "THEO_MUST_SPEAK"
+            ]
+          },
+          "set": [
+            "THEO_SPECIFICITY_CONFIRMED"
+          ],
+          "next": "e08_c"
+        }
+      ]
+    },
+    {
+      "id": "e08_a",
+      "title": "E08 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e08_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No speech. Theo didn't make it a moment. He kept talking about whatever he'd been talking about."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. That was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the right amount"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e09"
+    },
+    {
+      "id": "e08_b",
+      "title": "E08 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e08_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Thanks. I’m sitting over there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo shrugged. “Okay.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie walked off with her tray to the table she'd actually been heading for."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She just wanted to sit somewhere else today. And the invitation still counted even though she hadn't used it. He'd saved a seat and meant her. That felt weirdly important, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "like a receipt she was going to keep"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e09"
+    },
+    {
+      "id": "e08_c",
+      "title": "E08 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e08_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You saving that specifically for me?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Correct answer."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What was the wrong answer?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Whoever. It's just an empty seat."
+                },
+                {
+                  "style": "normal",
+                  "text": " “Don’t worry about it.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e08_c_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo stared at her. Ellie smiled and opened her drink."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e09"
+    },
+    {
+      "id": "e09",
+      "title": "E09 — The same old reflex",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "e09_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later that day, somebody moved a backpack off an "
+                },
+                {
+                  "style": "term",
+                  "text": "empty chair"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For half a second she stood there waiting for someone to tell her she could sit in it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The habit was so small she might never have caught it before this week. This week she caught it the way you catch a hangnail on a sleeve."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e09_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY had wanted "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "her"
+                },
+                {
+                  "style": "normal",
+                  "text": " because she'd seen what happened. Theo had missed her on the bus, then noticed her. Kai and Devon had a history no random person could walk into. In every one of those, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "it had mattered which person it was"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And Ellie had spent years being pleasantly movable. You could seat her anywhere. You could swap her in. You could include her almost anywhere and she'd make it work."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e09_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She still liked that about herself. If she fit anywhere, did it matter which chair had Ellie in it?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e09_t04",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She just didn't want "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "almost anywhere"
+                },
+                {
+                  "style": "normal",
+                  "text": " to turn into "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nowhere in particular"
+                },
+                {
+                  "style": "normal",
+                  "text": " while she wasn't looking."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e09_ca",
+          "label": "A",
+          "text": "Sit where she wants without asking.",
+          "set": [
+            "SPACE_CLAIMED"
+          ],
+          "next": "e09_a"
+        },
+        {
+          "id": "e09_cb",
+          "label": "B",
+          "text": "Ask first, but give a real preference.",
+          "set": [
+            "PREFERENCE_VOICED"
+          ],
+          "next": "e09_b"
+        },
+        {
+          "id": "e09_cc",
+          "label": "C",
+          "text": "Tell Theo, “Yesterday actually bothered me.”",
+          "requires": {
+            "all": [
+              "ELLIE_ACCEPTS_INVITATION",
+              "FINE_USED"
+            ]
+          },
+          "set": [
+            "LATE_DISCLOSURE"
+          ],
+          "next": "e09_c"
+        }
+      ]
+    },
+    {
+      "id": "e09_a",
+      "title": "E09 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "e09_a_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat, without asking anybody."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing blew up. Nobody objected. The chair didn't need a permit."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Promising."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e10"
+    },
+    {
+      "id": "e09_b",
+      "title": "E09 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "e09_b_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Anybody using this?"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Good. I want it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She sat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I want it"
+                },
+                {
+                  "style": "normal",
+                  "text": ", about a chair, in her regular voice. The sentence was almost comically ordinary. She liked that about it. It didn't need to be a speech to be true."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e10"
+    },
+    {
+      "id": "e09_c",
+      "title": "E09 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "e09_c_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd told him it was fine, and it hadn't been. The true answer was still sitting in her, so she said it."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yesterday actually bothered me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo nodded. “Yeah.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie frowned."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You already knew?"
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eventually."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e09_c_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Very eventually."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo took that without arguing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. She'd said it "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a day late"
+                },
+                {
+                  "style": "normal",
+                  "text": ", in a normal voice, and both of those turned out to be allowed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "e10"
+    },
+    {
+      "id": "e10",
+      "title": "E10 — What counts as being chosen?",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e10_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end of the week, Ellie hadn't turned into a different person."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She still moved over sometimes. Still made things easier. Still didn't care enough about most decisions to turn them into negotiations."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That was real."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So was the fact that sometimes she "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "did"
+                },
+                {
+                  "style": "normal",
+                  "text": " care. She'd cared about the window seat, and the back of the bus, and whether a saved seat was saved for her."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e10_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The difference was smaller than she'd expected. She didn't have to get louder, or make everybody prove they wanted her."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e10_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She just had to stop long enough to "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "check whether she had an answer"
+                },
+                {
+                  "style": "normal",
+                  "text": " before her mouth said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "whatever"
+                },
+                {
+                  "style": "normal",
+                  "text": " for her."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "e10_ca",
+          "label": "A",
+          "text": "Keep being easy, but say what she wants when it matters.",
+          "next": "e10_end_easy_not_invisible"
+        },
+        {
+          "id": "e10_cb",
+          "label": "B",
+          "text": "Stop treating every preference like it needs permission.",
+          "next": "e10_end_claim_space"
+        },
+        {
+          "id": "e10_cc",
+          "label": "C",
+          "text": "Keep Theo's invitation small and real, not proof of everything.",
+          "requires": {
+            "any": [
+              "THEO_SPECIFICITY_CONFIRMED",
+              "ELLIE_ACCEPTS_INVITATION"
+            ]
+          },
+          "next": "e10_end_specific_not_total",
+          "canon_text": "Keep the invitation from Theo small and real instead of turning it into proof of everything."
+        },
+        {
+          "id": "e10_cd",
+          "label": "D",
+          "text": "Go ask YY if he ever got the same crackers.",
+          "requires": {
+            "all": [
+              "YY_HELPED"
+            ]
+          },
+          "next": "e10_end_crackers"
+        }
+      ]
+    },
+    {
+      "id": "e10_end_easy_not_invisible",
+      "title": "Ending — Easy, Not Invisible",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e10_end_easy_not_invisible_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie still moved over when she wanted to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The difference was she noticed the second before she moved. Was she choosing to give this up? Or had she just left the decision before anybody asked her?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sometimes she checked, and the answer was still "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "move."
+                },
+                {
+                  "style": "normal",
+                  "text": " Fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At least now "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the answer was hers"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "EASY_NOT_INVISIBLE"
+    },
+    {
+      "id": "e10_end_claim_space",
+      "title": "Ending — Claim Space",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e10_end_claim_space_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At the next table, somebody shifted a backpack."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie didn't wait to be told. She sat in the empty chair she wanted, by the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody objected. Nobody even looked surprised. Apparently wanting a chair "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "didn't require a hearing"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful information. She'd have liked it a few years ago."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CLAIM_SPACE"
+    },
+    {
+      "id": "e10_end_specific_not_total",
+      "title": "Ending — Specific, Not Total",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e10_end_specific_not_total_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo had saved one seat for her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Part of her wanted to make it mean everything, like she'd never be standing in an aisle again. One seat didn't prove he'd always notice. It didn't prove every group needed her. It didn't prove anything huge."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It proved "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one small thing"
+                },
+                {
+                  "style": "normal",
+                  "text": ". He'd looked at that seat and meant Ellie."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She let one thing be one thing, and sat in it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "SPECIFIC_NOT_TOTAL"
+    },
+    {
+      "id": "e10_end_crackers",
+      "title": "Ending — Crackers",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "e10_end_crackers_t01",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie found "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " near the cafeteria."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did you ever get your "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked offended."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They refunded you."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I wanted crackers."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You can buy different crackers."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY stared at her."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e10_end_crackers_t02",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That’s not the same."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stopped. He'd gotten his money back and he was still mad. He hadn't wanted money. He'd wanted those crackers, the ones he'd picked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then she laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No. I guess it isn’t."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked back at the machine."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Think it remembers me?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e10_end_crackers_t03",
+          "portraits": {
+            "left": "ellie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Absolutely."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He seemed satisfied with that. He wanted the machine to know it was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "him, specifically"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and not just some customer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie got it more than she wanted to."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CRACKERS"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "benchantech-ti84",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A TI-84 Plus CE simulator page, the Story engine it shares with the calculator, and a kit for making story games.",
+  "scripts": {
+    "build:web": "WASM_OPT=node_modules/.bin/wasm-opt sh tools/build-web.sh",
+    "build:check": "sh tools/build-check.sh 'cc -O1' driver-ccO1",
+    "site:data": "node tools/make-site-data.cjs",
+    "check:frames": "node tools/check-frames.cjs",
+    "check:page": "node tools/check-page.cjs",
+    "build:checker": "WASM_OPT=node_modules/.bin/wasm-opt sh tools/build-checker.sh",
+    "kit": "node tools/build-kit.cjs",
+    "check:player": "node tools/check-player.cjs"
+  },
+  "devDependencies": {
+    "binaryen": "134.0.0",
+    "jsdom": "31.3.0"
+  }
+}

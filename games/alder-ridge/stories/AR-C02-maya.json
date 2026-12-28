@@ -1,0 +1,4112 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C02",
+  "pov": "maya",
+  "title": "Alder Ridge — Week 1: Maya Ortiz",
+  "speakers": {
+    "maya": {
+      "name": "Maya",
+      "portrait": "maya"
+    },
+    "sophie": {
+      "name": "Sophie",
+      "portrait": "sophie"
+    },
+    "naomi": {
+      "name": "Naomi",
+      "portrait": "naomi"
+    },
+    "lucas": {
+      "name": "Lucas",
+      "portrait": "lucas"
+    }
+  },
+  "facts": [
+    "MAYA_INITIATES",
+    "MAYA_WAITS",
+    "PROJECT_ONLY",
+    "WORK_TOGETHER_OFFERED",
+    "OLD_JOKE_TRIED",
+    "COMMENT_DROPPED",
+    "SOPHIE_ASKED",
+    "NAOMI_CHECKED_AT_LUNCH",
+    "PROFESSIONAL_REPLY",
+    "OLD_RHYTHM_NAMED",
+    "EXTRA_HELP_OFFERED",
+    "MAYA_OFFERS_REHEARSAL",
+    "MAYA_WAITS_FOR_REHEARSAL",
+    "OLD_MEMORY_OPENED",
+    "LUCAS_REHEARSAL_ACCEPTED",
+    "NAOMI_PRIORITIZED",
+    "REHEARSAL_CLARIFIED",
+    "LUCAS_FACT_CORRECTED",
+    "REPLACEMENT_ASKED",
+    "DISTANCE_ASSUMPTION_NAMED",
+    "LEDGER_PRIVATE",
+    "ONE_HURT_CHOSEN",
+    "NO_SINGLE_BREAK_NAMED",
+    "PROFESSIONAL_END",
+    "SMALL_OPENING",
+    "ONE_HURT_SHARED",
+    "DRIFT_ACKNOWLEDGED"
+  ],
+  "entry_scene_id": "m01",
+  "scenes": [
+    {
+      "id": "m01",
+      "title": "M01 — Monday advisory",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m01_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ms. Alvarez put the partner list for Thursday's presentation up on the screen. Maya saw "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": "'s name before she finished reading her own."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Maya Ortiz + Naomi Reyes"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Of course. Out of the whole class, of course it was the one person she didn't know how to talk to anymore."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A year ago this would've been easy. A year ago Naomi was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "her best friend"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Naomi would've looked over. Maya would've made a face. One of them would've said something dumb about carrying the other one through the project, and Ms. Alvarez would've pretended not to hear it, because Ms. Alvarez would've known they'd get it done anyway."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Instead Maya looked at her desk. And across the room, Naomi looked at hers, at almost the same second, which was somehow the worst part. They were still in sync. They were just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "in sync at being weird"
+                },
+                {
+                  "style": "normal",
+                  "text": " now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There'd never been one thing to point at, no day when they'd stopped being close. No fight. No big betrayal Maya could've told someone about. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Just smaller stuff."
+                },
+                {
+                  "style": "normal",
+                  "text": " A plan that didn't happen. A text answered the next day. A few weeks where one of them was busy, then the other one was, then both, and then it was just how things were."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_t05",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya had gotten really good at making each one of those reasonable. She probably forgot. She was probably tired. People get busy. She could've written a fair explanation for every single one, and had, in her head, at night."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Apparently reasonable things could still "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "add up to something"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Enough of them in a row, and now she couldn't look at Naomi across a classroom."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_t06",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She hadn't done that math on purpose. It had done itself."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m01_ca",
+          "label": "A",
+          "text": "Look up and say, “Works for me.”",
+          "set": [
+            "MAYA_INITIATES"
+          ],
+          "next": "m01_a"
+        },
+        {
+          "id": "m01_cb",
+          "label": "B",
+          "text": "Wait for Naomi to say something.",
+          "set": [
+            "MAYA_WAITS"
+          ],
+          "next": "m01_b"
+        }
+      ]
+    },
+    {
+      "id": "m01_a",
+      "title": "M01 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m01_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Works for me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi smiled. “Yeah. Me too.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Easy. Professional. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Almost normal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m01_a_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya immediately started thinking about the project, because the project had headings and a due date and she knew exactly what to do with those. She didn't know what to do with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the smile"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Was it a real one, or the kind you give a partner you got stuck with? She couldn't tell, so she put it somewhere to look at later and moved on."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m02"
+    },
+    {
+      "id": "m01_b",
+      "title": "M01 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m01_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya waited."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi eventually looked over. “So... Thursday.”"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Thursday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. Thursday was the due date, and everybody in the room already knew that. They'd successfully "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "agreed that Thursday existed"
+                },
+                {
+                  "style": "normal",
+                  "text": ". That was the whole conversation. Maya wrote it in her planner anyway, in the neat handwriting she used when she needed her hands to be doing something."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m02"
+    },
+    {
+      "id": "m02",
+      "title": "M02 — After advisory",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m02_t01",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People started packing up. Chairs scraped. Somebody's water bottle rolled under a desk and three people watched it go."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya already knew how she wanted to split the assignment. Naomi probably did too. They'd always been annoyingly good at working together, and whatever else had gone wrong between them, that part hadn't broken. Maya could already see the outline on the back of the handout: who researched what, where the handoff went, which slide would need tightening on Wednesday night."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Concrete work."
+                },
+                {
+                  "style": "normal",
+                  "text": " Thank goodness."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Naomi zipped her bag, and the sound was so ordinary that Maya wasn't ready for it. It was the sound of Naomi about to leave, and it brought back a Saturday last spring when Naomi had said she'd text after practice. She hadn't. Maya had kept her phone next to her all afternoon. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Not a big deal."
+                },
+                {
+                  "style": "normal",
+                  "text": " Then the movie Naomi went to, the one Maya only heard about afterward, from somebody else, the way you hear about weather. Also not a big deal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then the week Maya had stopped asking first, because she was tired of wondering whether Naomi would be busy, and had told herself that was just being efficient."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Still not a big deal."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya hated how fast the examples showed up. She hadn't gone looking for them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_t05",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They were just there, filed, in order, with dates, like she'd been keeping a "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " on Naomi without ever deciding to."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_t06",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Every small time Naomi hadn't shown up, one page each."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m02_ca",
+          "label": "A",
+          "text": "Keep it practical. “Want to split it now?”",
+          "set": [
+            "PROJECT_ONLY"
+          ],
+          "next": "m02_a"
+        },
+        {
+          "id": "m02_cb",
+          "label": "B",
+          "text": "“Want to work on it together later?”",
+          "set": [
+            "WORK_TOGETHER_OFFERED"
+          ],
+          "next": "m02_b"
+        },
+        {
+          "id": "m02_cc",
+          "label": "C",
+          "text": "If Maya spoke first in advisory: “Still have my number?”",
+          "requires": {
+            "all": [
+              "MAYA_INITIATES"
+            ]
+          },
+          "set": [
+            "OLD_JOKE_TRIED"
+          ],
+          "next": "m02_c"
+        }
+      ]
+    },
+    {
+      "id": "m02_a",
+      "title": "M02 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m02_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Want to split it now?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi nodded, and they divided the work standing between two desks in under a minute. Naomi took the section Maya would've handed her. Maya took the one Naomi would've handed over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still good at this. Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya held onto that and walked to her next class before her brain could add another page to the "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m03"
+    },
+    {
+      "id": "m02_b",
+      "title": "M02 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m02_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Want to work on it together later?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi hesitated. Barely. About as long as it took to shift a bag from one shoulder to the other."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. Sure."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_b_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya caught the pause. She wished she hadn't. Did Naomi not want to? Or was she just surprised to be asked? One second wasn't enough to tell. So Maya started talking about sources, fast, before her brain could turn that one second into "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a case with tabs"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m03"
+    },
+    {
+      "id": "m02_c",
+      "title": "M02 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m02_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still have my number?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was a joke. Mostly. It was the kind of dumb thing they used to say to each other all day, and Maya wanted to see if it still worked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi stared at her."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya shrugged."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Checking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m02_c_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi smiled a little. And for half a second "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the old rhythm"
+                },
+                {
+                  "style": "normal",
+                  "text": " was back in the room, like somebody had opened a door to a hallway they used to use every day."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya let it be there without asking it to prove anything. It took actual effort. She counted it as exercise."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m03"
+    },
+    {
+      "id": "m03",
+      "title": "M03 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m03_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "sophie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya sat with "
+                },
+                {
+                  "style": "character",
+                  "text": "Lucas"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "character",
+                  "text": "Sophie"
+                },
+                {
+                  "style": "normal",
+                  "text": " at their usual table. These were her lunch people now. "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " was one table over, close enough that Maya could've heard her laugh if she laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie glanced across at Naomi, then back at Maya."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I honestly didn’t expect you two to get paired."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked at her tray."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m03_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "sophie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "So it was visible."
+                },
+                {
+                  "style": "normal",
+                  "text": " She'd thought the distance between her and Naomi was private, something only the two of them could feel. But the drift had gotten big enough for other people to see, which meant big enough for other people to say things about, which was a whole different and worse size."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“It’s fine,” she said."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie shrugged. “I didn’t mean anything.”"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m03_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "sophie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And she did know. Sophie wasn't stirring anything. Sophie just said what she saw, out loud, at lunch. That was almost the entire problem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m03_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody had meant for any of this, not Sophie, not Naomi, not Maya. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It had happened anyway"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and now it was a thing you could say at a table."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m03_ca",
+          "label": "A",
+          "text": "Change the subject.",
+          "set": [
+            "COMMENT_DROPPED"
+          ],
+          "next": "m03_a"
+        },
+        {
+          "id": "m03_cb",
+          "label": "B",
+          "text": "Ask Sophie, “Why didn’t you expect it?”",
+          "set": [
+            "SOPHIE_ASKED"
+          ],
+          "next": "m03_b"
+        },
+        {
+          "id": "m03_cc",
+          "label": "C",
+          "text": "Look over at Naomi.",
+          "requires": {
+            "all": [
+              "WORK_TOGETHER_OFFERED"
+            ]
+          },
+          "set": [
+            "NAOMI_CHECKED_AT_LUNCH"
+          ],
+          "next": "m03_c"
+        }
+      ]
+    },
+    {
+      "id": "m03_a",
+      "title": "M03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m03_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "lucas"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya reached for her drink."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So are we pretending the cafeteria pizza is food today?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas said, “Bold assumption.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The subject moved, away from Naomi and onto pizza. Maya let it go wherever it wanted. That was what a subject change was for."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m04"
+    },
+    {
+      "id": "m03_b",
+      "title": "M03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m03_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "sophie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why didn’t you expect it?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie looked surprised to be asked."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know. You guys just don’t really hang out anymore."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m03_b_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Simple answer. Maya had wanted something more complicated, something with a reason in it she could argue with. If Sophie had said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I heard you two had a fight,"
+                },
+                {
+                  "style": "normal",
+                  "text": " Maya could've said no, we didn't. Instead she got the plain version, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the plain version was correct"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Unfortunate."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m04"
+    },
+    {
+      "id": "m03_c",
+      "title": "M03 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m03_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Naomi was already looking in their direction."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They both looked away at once, like two people reaching for the same door handle."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So Naomi had been checking on her, too. Maya almost laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Almost."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m04"
+    },
+    {
+      "id": "m04",
+      "title": "M04 — Tuesday",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m04_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " sent her part of the slides at 9:14 that night."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was good. Of course it was good. The headings matched Maya's without either of them discussing headings. Naomi had picked the source Maya would've picked. The transition into Maya's section landed almost exactly where Maya had left a blank line for it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m04_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya sat on her bed with the laptop on her knees and stared at the slides for a lot longer than checking them took."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were people she'd spent more time with lately than Naomi. Lucas, for one. Other friends. Other groups. All of them fine. None of them worked with Maya like this, where somebody built a thing and you could feel where they'd put the next piece before they put it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "She'd missed this."
+                },
+                {
+                  "style": "normal",
+                  "text": " Working with Naomi, at least."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m04_t03",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "That didn't mean anything by itself."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya was starting to hate that phrase. She used it constantly."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m04_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Every time something about Naomi started to feel big, she said it to herself and pressed down. She used it "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "like a lid"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m04_ca",
+          "label": "A",
+          "text": "Reply: `looks good`",
+          "set": [
+            "PROFESSIONAL_REPLY"
+          ],
+          "next": "m04_a"
+        },
+        {
+          "id": "m04_cb",
+          "label": "B",
+          "text": "Reply: `we're annoyingly still good at this`",
+          "set": [
+            "OLD_RHYTHM_NAMED"
+          ],
+          "next": "m04_b"
+        },
+        {
+          "id": "m04_cc",
+          "label": "C",
+          "text": "Ask if Naomi wants Maya to check anything else.",
+          "requires": {
+            "all": [
+              "PROJECT_ONLY"
+            ]
+          },
+          "set": [
+            "EXTRA_HELP_OFFERED"
+          ],
+          "next": "m04_c"
+        }
+      ]
+    },
+    {
+      "id": "m04_a",
+      "title": "M04 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m04_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "looks good"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi reacted with a thumbs-up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Efficient. Done. Maya closed the laptop and refused to think about whether a thumbs-up was warm or cold, friendly or just finished with her, because a thumbs-up was a thumbs-up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She thought about it for four minutes."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m05"
+    },
+    {
+      "id": "m04_b",
+      "title": "M04 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m04_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "we're annoyingly still good at this"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She stared at it. Without "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "annoyingly"
+                },
+                {
+                  "style": "normal",
+                  "text": " it was a compliment, and a compliment felt like too much. With it, it was a joke she could back out of. She sent it before she could delete the word, which was doing most of the work."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi replied:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "lol yeah"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m04_b_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya smiled. Then she wondered if "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "lol yeah"
+                },
+                {
+                  "style": "normal",
+                  "text": " was warm enough, and then she heard herself wondering that, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "grading a two-word text"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and put the phone face down on the blanket like it had said something rude."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ridiculous. She was being ridiculous."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m05"
+    },
+    {
+      "id": "m04_c",
+      "title": "M04 — branch C",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m04_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "want me to check anything else?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi answered:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "if you want"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya did. She checked the next slide, fixed one comma, and felt better in the specific way fixing a comma made her feel better."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Work was easier than guessing what "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "if you want"
+                },
+                {
+                  "style": "normal",
+                  "text": " meant. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Work had a right answer at the end."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m05"
+    },
+    {
+      "id": "m05",
+      "title": "M05 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m05_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The presentation was tomorrow. Maya had her notes out on the lunch table, the ones with the "
+                },
+                {
+                  "style": "term",
+                  "text": "colored tabs"
+                },
+                {
+                  "style": "normal",
+                  "text": ", because she didn't trust herself to remember the order without them even though she absolutely would."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Lucas"
+                },
+                {
+                  "style": "normal",
+                  "text": " was across the cafeteria in the line. "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " was one table over with her own notes. One page, no tabs. Very Naomi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She needed to run through it out loud with somebody. Maya could wait for Lucas. He'd helped her rehearse before. He was good at it. He listened, he pointed at the slide that dragged, he didn't make it a whole thing. Reliable. Easy."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The harder option was ten feet away, chewing a pen cap. And the harder option was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "her actual partner"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the person she'd be standing next to tomorrow."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked down at her notes. Maya wondered if she was waiting to be asked too, then got annoyed at herself for wondering. If Naomi wanted to rehearse, she could ask. Maya could ask too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Which was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "uncomfortably even"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Neither of them had a reason not to."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_t04",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Both of them were sitting there anyway, ten feet apart, each waiting for the other one to go first."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m05_ca",
+          "label": "A",
+          "text": "Ask Naomi, “Want to run it once?”",
+          "set": [
+            "MAYA_OFFERS_REHEARSAL"
+          ],
+          "next": "m05_a"
+        },
+        {
+          "id": "m05_cb",
+          "label": "B",
+          "text": "Wait. Naomi can ask if she wants to.",
+          "set": [
+            "MAYA_WAITS_FOR_REHEARSAL"
+          ],
+          "next": "m05_b"
+        },
+        {
+          "id": "m05_cc",
+          "label": "C",
+          "text": "If Maya named the old rhythm: text Naomi, `this is weirdly like eighth grade`",
+          "requires": {
+            "all": [
+              "OLD_RHYTHM_NAMED"
+            ]
+          },
+          "set": [
+            "OLD_MEMORY_OPENED"
+          ],
+          "next": "m05_c"
+        }
+      ]
+    },
+    {
+      "id": "m05_a",
+      "title": "M05 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m05_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Want to run it once?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked up. “Now?”"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If you want."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi nodded. “Okay.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_a_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Relief hit first, and then Maya was annoyed at the relief, because since when was she scared of asking Naomi a four-word question? Then they rehearsed anyway and it was fine. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Better than fine."
+                },
+                {
+                  "style": "normal",
+                  "text": " Naomi caught a slide that dragged before Maya said a word about it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m06"
+    },
+    {
+      "id": "m05_b",
+      "title": "M05 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m05_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya kept reading her notes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas eventually came over with his tray. Naomi stayed where she was. Nothing happened. Nobody moved a chair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya's brain tried to turn "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nothing happened"
+                },
+                {
+                  "style": "normal",
+                  "text": " into evidence, the way it had turned a zipped bag into evidence on Monday. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "See? She didn't ask. She doesn't want to."
+                },
+                {
+                  "style": "normal",
+                  "text": " Except Maya hadn't asked either."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_b_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She refused to help it. She read the same tab three times instead and retained none of it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m06"
+    },
+    {
+      "id": "m05_c",
+      "title": "M05 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m05_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "this is weirdly like eighth grade"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eighth grade was back when they were Maya-and-Naomi, basically one word. Texting it was easier than walking ten feet."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked at her phone. Then up, across the ten feet."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She smiled. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Small. Real."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m05_c_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya smiled back and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "didn't measure it"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She didn't ask herself how warm it was or what it meant."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For once."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m06"
+    },
+    {
+      "id": "m06",
+      "title": "M06 — Lucas",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m06_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "lucas"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A little later, "
+                },
+                {
+                  "style": "character",
+                  "text": "Lucas"
+                },
+                {
+                  "style": "normal",
+                  "text": " turned to Maya."
+                }
+              ]
+            },
+            {
+              "speaker": "lucas",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You want to run it later?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Normal question. Lucas had helped her rehearse before. There was nothing weird about it, and Maya almost said yes on autopilot, the way she said yes to most useful offers."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then she saw Naomi glance over."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m06_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She wasn't glaring or anything. Just looking, the way you look up when you hear your name in a room and then realize nobody said it. But she'd probably heard Lucas ask. And if Maya said yes to him, with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "her actual partner"
+                },
+                {
+                  "style": "normal",
+                  "text": " sitting right there, what would that look like from one table over?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m06_t03",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya's brain handed her "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "three old moments"
+                },
+                {
+                  "style": "normal",
+                  "text": " at once, in order. Times Naomi had picked somebody else. Times Maya had told herself it was fine. Times Maya had picked somebody else back, on purpose, and called it being busy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m06_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "All that, over whether to practice some slides. She hadn't even eaten yet and she was already tired."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m06_ca",
+          "label": "A",
+          "text": "Accept Lucas’s help.",
+          "set": [
+            "LUCAS_REHEARSAL_ACCEPTED"
+          ],
+          "next": "m06_a"
+        },
+        {
+          "id": "m06_cb",
+          "label": "B",
+          "text": "“I’m probably running it with Naomi.”",
+          "set": [
+            "NAOMI_PRIORITIZED"
+          ],
+          "next": "m06_b"
+        },
+        {
+          "id": "m06_cc",
+          "label": "C",
+          "text": "Ask Naomi directly, “Are we rehearsing?”",
+          "requires": {
+            "any": [
+              "MAYA_OFFERS_REHEARSAL",
+              "OLD_MEMORY_OPENED"
+            ]
+          },
+          "set": [
+            "REHEARSAL_CLARIFIED"
+          ],
+          "next": "m06_c"
+        }
+      ]
+    },
+    {
+      "id": "m06_a",
+      "title": "M06 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m06_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "lucas"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. Maybe later."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas nodded. “Cool.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Simple. Then Maya caught "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Naomi looking away"
+                },
+                {
+                  "style": "normal",
+                  "text": ", right after the "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and wished, not for the first time this week, that she could unsee things on purpose."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m07"
+    },
+    {
+      "id": "m06_b",
+      "title": "M06 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m06_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "lucas"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m probably running it with Naomi."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas nodded. “Okay.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was it. No weird scene. No consequences. Lucas sat down and started eating like she'd told him the time."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas didn't care who she rehearsed with. Maya had apparently been bracing for "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a problem nobody else was having"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m07"
+    },
+    {
+      "id": "m06_c",
+      "title": "M06 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m06_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked at Naomi."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Are we rehearsing?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah?"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "One actual answer"
+                },
+                {
+                  "style": "normal",
+                  "text": ", with a question mark on it, but still an answer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m06_c_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better than six imagined ones. She'd had six ready, and in most of them Naomi said no."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m07"
+    },
+    {
+      "id": "m07",
+      "title": "M07 — The question",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m07_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, while they were packing up the notes, Naomi asked without looking at her:"
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you still tell Lucas everything?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya stared. Lucas? Where had that come from?"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi immediately looked like she wanted the sentence back. That made Maya more curious, not less."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What do you think I tell Lucas?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m07_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi shrugged. She picked at the corner of her one page of notes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not an answer. But nobody asks that question out of nowhere."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m07_t03",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Maya got it, standing there with a stack of colored tabs in her hand. Naomi had been one table over all this time, watching Maya eat lunch with Lucas most days, and maybe wondering what got said over there. Maybe wondering if any of it was about her. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Naomi had her own version of the story."
+                },
+                {
+                  "style": "normal",
+                  "text": " Different examples. Different dates. Same feeling of not knowing where she stood."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That changed the shape of everything. Maya had been picturing a wall that Naomi put up."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m07_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was more like two people standing on opposite sides of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the same wall"
+                },
+                {
+                  "style": "normal",
+                  "text": ", each one sure the other one built it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m07_ca",
+          "label": "A",
+          "text": "“I don’t talk to him about you.”",
+          "set": [
+            "LUCAS_FACT_CORRECTED"
+          ],
+          "next": "m07_a"
+        },
+        {
+          "id": "m07_cb",
+          "label": "B",
+          "text": "Ask, “Do you think I replaced you with Lucas?”",
+          "set": [
+            "REPLACEMENT_ASKED"
+          ],
+          "next": "m07_b"
+        },
+        {
+          "id": "m07_cc",
+          "label": "C",
+          "text": "Admit, “I thought you wanted the distance.”",
+          "requires": {
+            "any": [
+              "OLD_MEMORY_OPENED",
+              "NAOMI_PRIORITIZED"
+            ]
+          },
+          "set": [
+            "DISTANCE_ASSUMPTION_NAMED"
+          ],
+          "next": "m07_c"
+        }
+      ]
+    },
+    {
+      "id": "m07_a",
+      "title": "M07 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m07_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t talk to him about you."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya shrugged. “I don’t.” It was just true. Lucas got presentation stuff and pizza complaints. He'd never gotten one word about Naomi."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi's face changed, like she'd been carrying that question around for a while and could finally put it down. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Small. Enough."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m08"
+    },
+    {
+      "id": "m07_b",
+      "title": "M07 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m07_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you think I replaced you with Lucas?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked horrified."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then, quieter: “Maybe.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So that was what the Lucas question had been about. Maya almost laughed. Not because it was funny. Because "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "maybe"
+                },
+                {
+                  "style": "normal",
+                  "text": " was somehow more honest than anything either of them had said all week."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m08"
+    },
+    {
+      "id": "m07_c",
+      "title": "M07 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m07_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I thought you wanted the distance."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi went still."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m07_c_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tiny word. Big problem, because if Naomi hadn't wanted the distance and Maya hadn't either, then "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody had"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and they'd ended up with it anyway. Still better than guessing, which Maya had been doing for months and calling it being reasonable."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m08"
+    },
+    {
+      "id": "m08",
+      "title": "M08 — Wednesday night",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m08_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya went home and opened the presentation."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The work was basically done. Naturally. She adjusted one font size that didn't need adjusting and closed the laptop."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So her brain moved on to the thing without a checklist. Naomi. "
+                },
+                {
+                  "style": "term",
+                  "text": "The binder."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m08_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She went through it again, except tonight the pages wouldn't stay in their usual order. Naomi forgetting to call. But then Maya assuming Naomi was busy and not inviting her. Naomi sitting with other people. But then Maya doing the same, and making sure Naomi saw. A message Maya had left on read because she was annoyed. And "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a birthday gift"
+                },
+                {
+                  "style": "normal",
+                  "text": " Naomi had remembered perfectly, down to the color, which didn't fit anywhere in a binder about Naomi not caring."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m08_t03",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The memories wouldn't line up into a clean verdict. That was new."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya had been treating the whole collection like proof that Naomi stopped caring first. Looking at it now, spread across her bed like a project nobody had assigned, she could see "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "her own moves"
+                },
+                {
+                  "style": "normal",
+                  "text": " in there too. The invitations she hadn't sent. The text she hadn't answered. She'd only ever been filing Naomi's."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m08_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Some of it was hers."
+                },
+                {
+                  "style": "normal",
+                  "text": " Not half. Not a clean split she could write down."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m08_t05",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Enough that being mad at Naomi had stopped feeling like a full-time job, and she hadn't noticed when."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m08_ca",
+          "label": "A",
+          "text": "Keep the ledger to herself. It is too much to dump on Naomi.",
+          "set": [
+            "LEDGER_PRIVATE"
+          ],
+          "next": "m08_a"
+        },
+        {
+          "id": "m08_cb",
+          "label": "B",
+          "text": "Pick one actual thing and bring it up tomorrow.",
+          "set": [
+            "ONE_HURT_CHOSEN"
+          ],
+          "next": "m08_b"
+        },
+        {
+          "id": "m08_cc",
+          "label": "C",
+          "text": "Text Naomi: `I don't think either of us did one big thing`",
+          "requires": {
+            "any": [
+              "DISTANCE_ASSUMPTION_NAMED",
+              "REPLACEMENT_ASKED"
+            ]
+          },
+          "set": [
+            "NO_SINGLE_BREAK_NAMED"
+          ],
+          "next": "m08_c"
+        }
+      ]
+    },
+    {
+      "id": "m08_a",
+      "title": "M08 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m08_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya closed the messages."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She wasn't sending six months of evidence at 10:41 PM, the night before they had to stand up together in front of a class. Absolutely not. Nobody deserved that, including her. The "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " could stay where it was, in her head, where it couldn't hurt anybody else."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m09"
+    },
+    {
+      "id": "m08_b",
+      "title": "M08 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m08_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One thing. Not the whole binder. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "One page."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The movie. Or the missed call. Something small enough to actually talk about instead of prosecute. Something Naomi could answer with a sentence instead of a defense."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That felt possible. Maya wrote "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "movie"
+                },
+                {
+                  "style": "normal",
+                  "text": " on the back of her hand so she couldn't talk herself out of it by morning."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m09"
+    },
+    {
+      "id": "m08_c",
+      "title": "M08 — branch C",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m08_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I don't think either of us did one big thing"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Three dots."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "yeah"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "that's kind of the problem"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya stared at that for a long time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m08_c_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Exactly. If one of them had done one big thing, the other one could've been mad, and somebody could've said sorry, and it would've been over by now. How were you supposed to say sorry for "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a hundred small nothings"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m09"
+    },
+    {
+      "id": "m09",
+      "title": "M09 — Thursday morning",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m09_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya's "
+                },
+                {
+                  "style": "term",
+                  "text": "collar"
+                },
+                {
+                  "style": "normal",
+                  "text": " was folded wrong."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She didn't notice until "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": "'s eyes dropped to it while they stood at the front of the room and Ms. Alvarez found the right file. That used to be the kind of thing Naomi fixed without a word, just reached over and flipped it. Now even one crooked piece of fabric came with a question Maya couldn't answer: were they still allowed to do small things like that for each other?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi caught Maya noticing where she was looking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m09_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your collar."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya fixed it. Or maybe Naomi reached over first. Later, Maya honestly couldn't remember which, which probably meant it had gone fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Either way, they ended up standing beside each other in front of the room, and then the presentation started."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "And it was good."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m09_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "good considering everything."
+                },
+                {
+                  "style": "normal",
+                  "text": " Just good. Naomi handed off, and Maya picked it up without looking at the slide. Maya lost her place once, halfway through the second section, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Naomi covered it so smoothly"
+                },
+                {
+                  "style": "normal",
+                  "text": " that Ms. Alvarez probably thought it was planned."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The old working rhythm was still there. A good presentation didn't fix the friendship."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But you couldn't cover for somebody that smoothly unless you still knew them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m09_t04",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So it did prove the thing between them "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "hadn't gone anywhere"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and on Monday Maya hadn't been sure of that."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m09_ca",
+          "label": "A",
+          "text": "Afterward: “Good job.” Keep it simple.",
+          "set": [
+            "PROFESSIONAL_END"
+          ],
+          "next": "m09_a"
+        },
+        {
+          "id": "m09_cb",
+          "label": "B",
+          "text": "“That was actually fun.”",
+          "set": [
+            "SMALL_OPENING"
+          ],
+          "next": "m09_b"
+        },
+        {
+          "id": "m09_cc",
+          "label": "C",
+          "text": "Bring up the one hurt Maya chose.",
+          "requires": {
+            "all": [
+              "ONE_HURT_CHOSEN"
+            ]
+          },
+          "set": [
+            "ONE_HURT_SHARED"
+          ],
+          "next": "m09_c"
+        },
+        {
+          "id": "m09_cd",
+          "label": "D",
+          "text": "“I didn’t mean for us to stop being us.”",
+          "requires": {
+            "any": [
+              "NO_SINGLE_BREAK_NAMED",
+              "DISTANCE_ASSUMPTION_NAMED"
+            ]
+          },
+          "set": [
+            "DRIFT_ACKNOWLEDGED"
+          ],
+          "next": "m09_d"
+        }
+      ]
+    },
+    {
+      "id": "m09_a",
+      "title": "M09 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m09_a_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good job."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Four words total, and that was all either of them said about it. Maya smiled. Small didn't have to mean failed. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Small was a size."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m10"
+    },
+    {
+      "id": "m09_b",
+      "title": "M09 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m09_b_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was actually fun."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi smiled. “Yeah.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya didn't push. She didn't ask what the "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah"
+                },
+                {
+                  "style": "normal",
+                  "text": " meant or try to turn it into a plan. She gathered her tabs and let the smile stay where it was."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "It stayed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m10"
+    },
+    {
+      "id": "m09_c",
+      "title": "M09 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m09_c_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was one thing that bothered me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya told her. One thing. No list. No dates. Just the movie, and how she'd heard about it, and that it had been small and had stuck anyway."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Naomi listened."
+                },
+                {
+                  "style": "normal",
+                  "text": " She didn't explain it away, and she didn't fall apart either. She just let it be a thing that had happened and had hurt."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That mattered more than Maya had budgeted for."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m10"
+    },
+    {
+      "id": "m09_d",
+      "title": "M09 — branch D",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "m09_d_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t mean for us to stop being us."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked down."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Me neither."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing snapped back into place. They didn't hug. They weren't suddenly best friends again. Good. That would've been fake, and Maya would've distrusted it by lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But the sentence was finally outside her head, where somebody else could "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "hold half of it"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "m10"
+    },
+    {
+      "id": "m10",
+      "title": "M10 — Thursday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m10_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya sat with "
+                },
+                {
+                  "style": "character",
+                  "text": "Lucas"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "character",
+                  "text": "Sophie"
+                },
+                {
+                  "style": "normal",
+                  "text": ". "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " was one table over. Same tables as Monday, same pizza that still wasn't food."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Different atmosphere."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked over. Naomi looked back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "term",
+                  "text": "Lucas's bag"
+                },
+                {
+                  "style": "normal",
+                  "text": " was on the empty chair beside Maya, where it always was."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya could wave. Could do nothing. Could make this another invisible test, the kind she'd been running for months."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "If Naomi wants to sit here, she will."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And if Naomi didn't come over, that went in the "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": " as one more time she hadn't. Except Naomi had no idea there was a test. All she could see from over there was a chair with a bag on it, which looked a lot like a full table."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10_t03",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya was tired of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "tests nobody knew they were taking"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She'd been grading them alone, and she'd been a hard grader."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "m10_ca",
+          "label": "A",
+          "text": "Wave Naomi over.",
+          "next": "m10_end_make_an_opening"
+        },
+        {
+          "id": "m10_cb",
+          "label": "B",
+          "text": "Smile and leave the next move to Naomi.",
+          "next": "m10_end_leave_room"
+        },
+        {
+          "id": "m10_cc",
+          "label": "C",
+          "text": "Text Naomi later: `not fixed. still glad we talked.`",
+          "requires": {
+            "any": [
+              "DRIFT_ACKNOWLEDGED",
+              "ONE_HURT_SHARED"
+            ]
+          },
+          "next": "m10_end_honest_not_fixed"
+        },
+        {
+          "id": "m10_cd",
+          "label": "D",
+          "text": "Ask Naomi after school if she wants to hang out sometime.",
+          "requires": {
+            "all": [
+              "SMALL_OPENING"
+            ]
+          },
+          "next": "m10_end_try_again_small"
+        }
+      ]
+    },
+    {
+      "id": "m10_end_make_an_opening",
+      "title": "Ending — Make an Opening",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m10_end_make_an_opening_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya waved."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tiny. Two fingers off the table."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked surprised. Then she picked up her drink. Lucas moved "
+                },
+                {
+                  "style": "term",
+                  "text": "his bag"
+                },
+                {
+                  "style": "normal",
+                  "text": " to the floor without being asked, and Naomi sat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody said anything important. Sophie talked about a quiz. Lucas stole a fry."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10_end_make_an_opening_t02",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya let it stay exactly that size. A quiz and a stolen fry were plenty. Naomi had come over, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "all it had taken was asking"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good enough for lunch."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "MAKE_AN_OPENING"
+    },
+    {
+      "id": "m10_end_leave_room",
+      "title": "Ending — Leave Room",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "m10_end_leave_room_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya smiled."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi smiled back. Then they both went back to their own tables' conversations."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A month ago Maya would've filed that in the "
+                },
+                {
+                  "style": "term",
+                  "text": "binder"
+                },
+                {
+                  "style": "normal",
+                  "text": ", with a date."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Didn't come over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Today she didn't. Naomi had smiled at her, and that was the whole event. She ate her lunch. Maybe some moments were just lunch."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "LEAVE_ROOM"
+    },
+    {
+      "id": "m10_end_honest_not_fixed",
+      "title": "Ending — Honest, Not Fixed",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "m10_end_honest_not_fixed_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Maya typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "not fixed. still glad we talked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She read it twice. It was accurate, and accurate helped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi replied:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "me too"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10_end_honest_not_fixed_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The friendship was still weird. At least now the weirdness "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "belonged to both of them"
+                },
+                {
+                  "style": "normal",
+                  "text": " instead of living in two separate heads, getting bigger in the dark."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "HONEST_NOT_FIXED"
+    },
+    {
+      "id": "m10_end_try_again_small",
+      "title": "Ending — Try Again Small",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "m10_end_try_again_small_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After school, Maya caught Naomi near the doors."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Want to do something sometime?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Like when?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know. I got this far."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi smiled."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. Okay."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m10_end_try_again_small_t02",
+          "portraits": {
+            "left": "maya",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No giant plan. No promise to turn back into the eighth-grade versions of themselves."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a next time"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was more than the calendar had held on Monday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya could work with a next time."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "TRY_AGAIN_SMALL"
+    }
+  ]
+}

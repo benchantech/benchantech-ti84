@@ -1,0 +1,107 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "route_id": "LS-01",
+  "title": "The Lost Sock",
+  "speakers": {
+    "mo": { "name": "Mo", "portrait": null },
+    "pip": { "name": "Pip", "portrait": null }
+  },
+  "facts": ["LOOKED_UNDER_BED", "ASKED_PIP"],
+  "entry_scene_id": "start",
+  "scenes": [
+    {
+      "id": "start",
+      "turns": [
+        {
+          "id": "start_t1",
+          "paragraphs": [
+            { "spans": [ { "style": "normal", "text": "It was almost time for school, and Mo had " }, { "style": "term", "text": "one sock" }, { "style": "normal", "text": "." } ] },
+            { "spans": [ { "style": "normal", "text": "One sock is not enough socks." } ] }
+          ]
+        },
+        {
+          "id": "start_t2",
+          "paragraphs": [
+            { "speaker": "mo", "spans": [ { "style": "normal", "text": "Where did the other one go?" } ] },
+            { "spans": [ { "style": "normal", "text": "Pip the dog looked at the ceiling, which is what Pip does when Pip knows something." } ] }
+          ]
+        }
+      ],
+      "choices": [
+        { "id": "c_bed", "text": "Look under the bed.", "set": ["LOOKED_UNDER_BED"], "next": "bed" },
+        { "id": "c_pip", "text": "Ask Pip, very politely.", "set": ["ASKED_PIP"], "next": "pip" }
+      ]
+    },
+    {
+      "id": "bed",
+      "turns": [
+        {
+          "id": "bed_t1",
+          "paragraphs": [
+            { "spans": [ { "style": "normal", "text": "Under the bed: a puzzle piece, three crayons, and a great deal of " }, { "style": "emphasis", "text": "dust" }, { "style": "normal", "text": "." } ] },
+            { "spans": [ { "style": "normal", "text": "No sock." } ] }
+          ]
+        }
+      ],
+      "next": "decide"
+    },
+    {
+      "id": "pip",
+      "turns": [
+        {
+          "id": "pip_t1",
+          "paragraphs": [
+            { "speaker": "mo", "spans": [ { "style": "normal", "text": "Pip. Have you seen my sock?" } ] },
+            { "spans": [ { "style": "normal", "text": "Pip wagged once and trotted toward the back door." } ] }
+          ]
+        }
+      ],
+      "next": "decide"
+    },
+    {
+      "id": "decide",
+      "turns": [
+        {
+          "id": "decide_t1",
+          "requires": { "all": ["LOOKED_UNDER_BED"] },
+          "paragraphs": [ { "spans": [ { "style": "normal", "text": "Mo sneezed from the dust. The clock said five minutes." } ] } ]
+        },
+        {
+          "id": "decide_t2",
+          "requires": { "all": ["ASKED_PIP"] },
+          "paragraphs": [ { "spans": [ { "style": "normal", "text": "Pip sat by the back door and stared at the garden. The clock said five minutes." } ] } ]
+        }
+      ],
+      "choices": [
+        { "id": "c_garden", "text": "Follow Pip into the garden.", "requires": { "all": ["ASKED_PIP"] }, "next": "end_found" },
+        { "id": "c_odd", "text": "Wear two different socks and call it a style.", "next": "end_style" },
+        { "id": "c_pip_late", "text": "Ask Pip after all.", "requires": { "none": ["ASKED_PIP"] }, "set": ["ASKED_PIP"], "next": "pip" }
+      ]
+    },
+    {
+      "id": "end_found",
+      "turns": [
+        {
+          "id": "end_found_t1",
+          "paragraphs": [
+            { "spans": [ { "style": "normal", "text": "The sock was in the flower bed, slightly chewed and very proud of itself." } ] },
+            { "speaker": "pip", "spans": [ { "style": "normal", "text": "Woof." } ] }
+          ]
+        }
+      ],
+      "ending": "SOCK FOUND"
+    },
+    {
+      "id": "end_style",
+      "turns": [
+        {
+          "id": "end_style_t1",
+          "paragraphs": [
+            { "spans": [ { "style": "normal", "text": "One striped, one spotted. By lunch, three other kids were doing it too." } ] }
+          ]
+        }
+      ],
+      "ending": "A NEW STYLE"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "starter",
+  "title": "The Lost Sock",
+  "by": "Ben Chan Tech",
+  "kind": "Story",
+  "program": "STORY",
+  "blurb": "A two-minute starter game, made with the maker kit.",
+  "release": "release/starter",
+  "readme": "release/starter-README.txt",
+  "browser_program": "build/web/story-player.wasm",
+  "zip": "starter-ti84ce.zip",
+  "proof": "Built by the maker kit and played here by the STORY program. STORY has not been run on a calculator yet.",
+  "start": "design",
+  "keys": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "enter",
+    "clear",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "key_help": [
+    [
+      "arrows",
+      "Move"
+    ],
+    [
+      "enter",
+      "Open, next, confirm"
+    ],
+    [
+      "1 to 9",
+      "Pick a choice"
+    ],
+    [
+      "clear",
+      "Back, then quit"
+    ]
+  ],
+  "label": {
+    "press": [],
+    "crop": [
+      40,
+      8,
+      240,
+      120
+    ]
+  },
+  "recorded": {
+    "LS01S.8xv": "06f5720ced24f431da9b677fcc6c981509eab51fdbd565756d7e6692c714764f",
+    "LSCART.8xv": "794669d678834ddd2bd31f73f3219ed2a0e93ed4d02ffcd180f25174860ffdfe",
+    "STORY.8xp": "f79b64b939309a00db934a992a36a03bf111c403f97a425bc460f466476bc31f"
+  },
+  "order": 2
+}

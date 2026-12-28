@@ -1,0 +1,3651 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C09",
+  "pov": "devon",
+  "title": "Alder Ridge — Week 1: Devon Brooks",
+  "speakers": {
+    "devon": {
+      "name": "Devon",
+      "portrait": "devon"
+    },
+    "avery": {
+      "name": "Avery",
+      "portrait": "avery"
+    },
+    "rowan": {
+      "name": "Rowan",
+      "portrait": "rowan"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "PRIVACY_RULE_STRICT",
+    "PRIVACY_RULE_FLEXIBLE",
+    "AVERY_MENTIONED",
+    "DEVON_STAYS_OUT",
+    "ROWAN_ENCOURAGED_TO_EXPLAIN",
+    "ROWAN_PRIVACY_RESPECTED",
+    "COMMUNICATION_NUDGED",
+    "AVERY_ENCOUNTER",
+    "AVERY_AVOIDED",
+    "GENERAL_REASSURANCE",
+    "PRIVACY_HELD",
+    "LEGITIMACY_CONFIRMED",
+    "WAIT_FOR_ROWAN",
+    "DEVON_PUSHES_ROWAN",
+    "AVERY_REASSURED_TWICE",
+    "ROWAN_NUDGED",
+    "DEVON_WITHDRAWS",
+    "ROWAN_DIRECTLY_PROMPTED",
+    "MESSAGE_CRITIQUE_GIVEN",
+    "ROWAN_LEFT_TO_OWN_IT",
+    "MESSENGER_BOUNDARY_NAMED",
+    "MINIMUM_CONTEXT_GIVEN",
+    "BOUNDARY_REPEATED",
+    "ENOUGH_CONTEXT_USED"
+  ],
+  "entry_scene_id": "d01",
+  "scenes": [
+    {
+      "id": "d01",
+      "title": "D01 — Before Tuesday",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d01_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " had a habit of not asking "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the second question"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The first question was the normal one. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "How's it going. You okay."
+                },
+                {
+                  "style": "normal",
+                  "text": " The second was the one that dug. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Why? What happened? Who said that?"
+                },
+                {
+                  "style": "normal",
+                  "text": " Devon skipped that one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People noticed. Some of them liked it. A few of them found it annoying, which was fair."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d01_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If somebody said they were tired, Devon didn't ask why. If somebody mentioned a family thing, he didn't lean in. If somebody stopped halfway through a story, he let the missing half stay missing unless they went back for it themselves."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d01_t03",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd probably picked it up at his family's shop. Saturdays at the register, bagging stuff for people who talked while he bagged. Customers told you the strangest things when you weren't looking at them. Somebody's knee. Somebody's ex. Somebody's kid who wasn't doing great. You nodded, you handed over "
+                },
+                {
+                  "style": "term",
+                  "text": "the receipt"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and you didn't repeat any of it at dinner, because it was theirs and they'd only set it down for a second."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d01_t04",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So people at school told him things too, probably for the same reason. He didn't dig, so they kept talking. Often more than he wanted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon had never written down a rule for what to do with all of it. He just knew there was something gross about treating somebody's information like a prize you'd won by being trusted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Most of the time, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "if it wasn't his story, he left it alone"
+                },
+                {
+                  "style": "normal",
+                  "text": ". That had worked for years."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d01_t05",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tuesday was the first time leaving it alone felt "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "less clean"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d01_ca",
+          "label": "A",
+          "text": "Keep the rule exactly as it is.",
+          "set": [
+            "PRIVACY_RULE_STRICT"
+          ],
+          "next": "d01_a"
+        },
+        {
+          "id": "d01_cb",
+          "label": "B",
+          "text": "Admit there are probably exceptions.",
+          "set": [
+            "PRIVACY_RULE_FLEXIBLE"
+          ],
+          "next": "d01_b"
+        }
+      ]
+    },
+    {
+      "id": "d01_a",
+      "title": "D01 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d01_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Simple rules were useful. That was why people made them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon preferred not to look at how fast a simple rule got complicated once real people touched it. About five minutes, usually."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d02"
+    },
+    {
+      "id": "d01_b",
+      "title": "D01 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d01_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were probably exceptions."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon could admit that in theory, the way you could admit a storm was probably coming while the sky was still blue and you had nowhere to be."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd have liked the exceptions to land "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "in somebody else's week"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d02"
+    },
+    {
+      "id": "d02",
+      "title": "D02 — Tuesday, 2:52 PM",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d02_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " came around the corner too fast."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not running. Close. Bag on one shoulder, phone already out. Devon and Rowan weren't best friends or anything. They just got along, the easy way you get along with somebody you've never once had a problem with."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "My mom's stuck at work. I have to get my brother."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon stepped aside."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d02_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So his little brother needed picking up, and apparently it had to be Rowan. Devon didn't ask from where, or why there wasn't anybody else. That would've been "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the second question"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’ve gotta go."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d02_t03",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan was already checking the screen again. Devon fell in beside him toward the front corridor, because that was the way they were both going and because walking next to somebody was easier than watching them leave."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "It sounded ordinary."
+                },
+                {
+                  "style": "normal",
+                  "text": " That was part of why Devon believed it. People made up dramatic excuses. They didn't usually make up somebody else's pickup schedule."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d02_t04",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The only loose end Devon could see was "
+                },
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Rowan had something going with her after school. Devon didn't know what."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d02_t05",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He just knew she'd be expecting a guy who was currently leaving the building."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d02_ca",
+          "label": "A",
+          "text": "“You tell Avery?”",
+          "set": [
+            "AVERY_MENTIONED"
+          ],
+          "next": "d02_a"
+        },
+        {
+          "id": "d02_cb",
+          "label": "B",
+          "text": "Don't ask. Rowan will handle his own messages.",
+          "set": [
+            "DEVON_STAYS_OUT"
+          ],
+          "next": "d02_b"
+        }
+      ]
+    },
+    {
+      "id": "d02_a",
+      "title": "D02 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d02_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You tell Avery?"
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m texting her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan's thumb moved. Stopped. Moved again."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon nodded and looked at the lockers instead of the phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So it was handled. That should've been enough information for him. It almost was. The thumb just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "kept stopping"
+                },
+                {
+                  "style": "normal",
+                  "text": " a lot, for a simple text."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d03"
+    },
+    {
+      "id": "d02_b",
+      "title": "D02 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d02_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon said nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan had a phone. Avery had a phone. Whole systems existed to keep Devon from being necessary here, and none of them needed him to say her name."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He planned to respect them."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d03"
+    },
+    {
+      "id": "d03",
+      "title": "D03 — The exit",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d03_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan typed as they walked. Stopped. Deleted something. Typed again."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon couldn't see the screen. He made sure of that. He watched the exit doors get bigger instead."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You good?"
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon glanced at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d03_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There were at least nine kinds of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah."
+                },
+                {
+                  "style": "normal",
+                  "text": " This one meant: "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I'm moving too fast to explain myself and I'd like everybody to cooperate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d03_t03",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair. Not necessarily smart, if whoever was on the other end of that phone got the same "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d03_ca",
+          "label": "A",
+          "text": "“Maybe tell her why.”",
+          "set": [
+            "ROWAN_ENCOURAGED_TO_EXPLAIN"
+          ],
+          "next": "d03_a"
+        },
+        {
+          "id": "d03_cb",
+          "label": "B",
+          "text": "Let Rowan decide what stays private.",
+          "set": [
+            "ROWAN_PRIVACY_RESPECTED"
+          ],
+          "next": "d03_b"
+        },
+        {
+          "id": "d03_cc",
+          "label": "C",
+          "text": "“At least give her more than two words.”",
+          "requires": {
+            "all": [
+              "AVERY_MENTIONED"
+            ]
+          },
+          "set": [
+            "COMMUNICATION_NUDGED"
+          ],
+          "next": "d03_c"
+        }
+      ]
+    },
+    {
+      "id": "d03_a",
+      "title": "D03 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d03_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe tell her why."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan shoved the phone into his pocket."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t want to explain all that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon nodded. He got not wanting to explain "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "all that."
+                },
+                {
+                  "style": "normal",
+                  "text": " Nobody wants to type out their family in a hallway. But there was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a lot of room between all of it and none of it"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and whatever Rowan ended up sending instead was turning into its own problem. It was walking out the door with the phone."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d04"
+    },
+    {
+      "id": "d03_b",
+      "title": "D03 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d03_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon left it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The family thing was real. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Real didn't make it public."
+                },
+                {
+                  "style": "normal",
+                  "text": " Rowan could decide how much of it went in a text. That part wasn't Devon's call."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d04"
+    },
+    {
+      "id": "d03_c",
+      "title": "D03 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d03_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At least give her more than two words."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It’s fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked at him. Rowan kept walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“Sure,” Devon said."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing had ever gotten more fine because somebody said it was while heading for an exit."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d04"
+    },
+    {
+      "id": "d04",
+      "title": "D04 — YY at the courtyard door",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d04_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan peeled off toward the main entrance, and Devon turned around. On the way back, he found "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " at the courtyard door with "
+                },
+                {
+                  "style": "term",
+                  "text": "two apples"
+                },
+                {
+                  "style": "normal",
+                  "text": " pressed against his chest."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_t02",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY was a small reddish-brown talking squirrel who moved through Alder Ridge like the building had been designed around him personally. No clothes, fur pockets for things nobody expected, and right now he was losing an argument with a "
+                },
+                {
+                  "style": "term",
+                  "text": "push bar"
+                },
+                {
+                  "style": "normal",
+                  "text": ", because push bars didn't care how many apples you had."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He looked at the door. Then at the apples. Then at Devon."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Door."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_t03",
+          "portraits": {
+            "left": "devon",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon stopped."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s the whole request?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon pushed it open."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY tried to slip through sideways. "
+                },
+                {
+                  "style": "term",
+                  "text": "One apple"
+                },
+                {
+                  "style": "normal",
+                  "text": " rolled out of his arms. Devon caught it before it hit the floor, which was the first useful thing he'd done all afternoon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY stared at the apple in Devon's hand."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_t04",
+          "portraits": {
+            "left": "devon",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That one tried to leave."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You dropped it."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Same result."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon handed it back. YY tucked his chin over both apples like they were prisoners."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The whole thing cost maybe "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "ten seconds"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Without it, he'd have been around the corner already."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_t05",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When Devon looked up, "
+                },
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " was coming down the hall. Her face already had a question on it, and he had a pretty good idea whose name was in it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_t06",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Of course it did."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d04_ca",
+          "label": "A",
+          "text": "Keep walking toward Avery.",
+          "set": [
+            "AVERY_ENCOUNTER"
+          ],
+          "next": "d04_a"
+        },
+        {
+          "id": "d04_cb",
+          "label": "B",
+          "text": "Give YY the apple and take the longer route.",
+          "set": [
+            "AVERY_AVOIDED"
+          ],
+          "next": "d04_b"
+        }
+      ]
+    },
+    {
+      "id": "d04_a",
+      "title": "D04 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d04_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon kept walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery saw him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Too late to be anywhere else now."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d05"
+    },
+    {
+      "id": "d04_b",
+      "title": "D04 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d04_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Try not to lose that one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY tightened both arms."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No promises."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not reassuring."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon took the long way, past the gym."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d04_b_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Avery had a question about Rowan, she had Rowan's number. Rowan's problem stayed Rowan's "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "for a few more minutes"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Devon was fine with that arrangement."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d05"
+    },
+    {
+      "id": "d05",
+      "title": "D05 — What does Devon say?",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d05_t01a",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery reached him. She skipped the opening. No hey. No how's it going."
+                }
+              ]
+            }
+          ],
+          "requires": {
+            "all": [
+              "AVERY_ENCOUNTER"
+            ]
+          }
+        },
+        {
+          "id": "d05_t01b",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery reached him anyway. She skipped the opening. No hey. No how's it going."
+                }
+              ]
+            }
+          ],
+          "requires": {
+            "all": [
+              "AVERY_AVOIDED"
+            ]
+          }
+        },
+        {
+          "id": "d05_t01c",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did you see Rowan leave?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Her eyes stayed on him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon knew that look. Customers had it. She'd asked one question out loud, and she was waiting to see if he'd throw in the answer to the real one for free. The real one was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "why."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d05_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He knew why Rowan had left. He also knew Rowan hadn't told him so Devon could run customer support."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d05_t03",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan had told him because Devon "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "happened to be standing in the hallway"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d05_ca",
+          "label": "A",
+          "text": "“Yeah. He had to go.”",
+          "set": [
+            "GENERAL_REASSURANCE"
+          ],
+          "next": "d05_a"
+        },
+        {
+          "id": "d05_cb",
+          "label": "B",
+          "text": "“You should ask Rowan.”",
+          "set": [
+            "PRIVACY_HELD"
+          ],
+          "next": "d05_b"
+        },
+        {
+          "id": "d05_cc",
+          "label": "C",
+          "text": "“It was real. He wasn't ditching you.”",
+          "requires": {
+            "any": [
+              "ROWAN_ENCOURAGED_TO_EXPLAIN",
+              "COMMUNICATION_NUDGED"
+            ]
+          },
+          "set": [
+            "LEGITIMACY_CONFIRMED"
+          ],
+          "next": "d05_c"
+        }
+      ]
+    },
+    {
+      "id": "d05_a",
+      "title": "D05 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d05_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. He had to go."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon glanced toward the doors."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s his thing to tell."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery's face tightened."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd expected that. He still didn't like it. It felt like handing somebody "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a receipt for nothing"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Proof that something had happened, and not one thing she could use."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d06"
+    },
+    {
+      "id": "d05_b",
+      "title": "D05 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d05_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You should ask Rowan."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery frowned."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sounds terrible."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It’s not."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then why can’t you tell me?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Because he should."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery stared at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d05_b_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon let it stand. Everything else he knew belonged to Rowan. It was the only sentence he had that was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "both true and his"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d06"
+    },
+    {
+      "id": "d05_c",
+      "title": "D05 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d05_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was real. He wasn’t ditching you."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A little of the sharpness went out of Avery's face. Not much."
+                }
+              ]
+            },
+            {
+              "speaker": "avery",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then what happened?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ask him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could give her one fact without handing over the rest. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He had a reason"
+                },
+                {
+                  "style": "normal",
+                  "text": " was one thing. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Here's the reason"
+                },
+                {
+                  "style": "normal",
+                  "text": " was Rowan's. He hoped that line meant something to somebody besides him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d06"
+    },
+    {
+      "id": "d06",
+      "title": "D06 — Did he do enough?",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d06_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Devon replayed the hallway without meaning to, the way you replay a customer you might've shortchanged."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan leaving fast. Avery trying not to look hurt."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The stupid part was that Devon had "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "exactly one piece of information"
+                },
+                {
+                  "style": "normal",
+                  "text": " that could stop Avery from telling herself the worst version, the one where Rowan just hadn't felt like showing up. He also had details Rowan hadn't asked him to share, the stuff about his mom and work and his brother."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d06_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Two different piles."
+                },
+                {
+                  "style": "normal",
+                  "text": " Devon knew that. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It was real"
+                },
+                {
+                  "style": "normal",
+                  "text": " went in one. Everything after that went in the other."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What he didn't know was where the line went when the quiet itself started doing damage."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d06_t03",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If he kept his mouth shut and Avery went home thinking she'd been ditched, was that still him staying out of it?"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d06_ca",
+          "label": "A",
+          "text": "Trust Rowan to explain Wednesday.",
+          "set": [
+            "WAIT_FOR_ROWAN"
+          ],
+          "next": "d06_a"
+        },
+        {
+          "id": "d06_cb",
+          "label": "B",
+          "text": "Tell Rowan later, “You should actually explain.”",
+          "set": [
+            "DEVON_PUSHES_ROWAN"
+          ],
+          "next": "d06_b"
+        },
+        {
+          "id": "d06_cc",
+          "label": "C",
+          "text": "Send Avery: `he had a real reason`",
+          "requires": {
+            "all": [
+              "GENERAL_REASSURANCE"
+            ]
+          },
+          "set": [
+            "AVERY_REASSURED_TWICE"
+          ],
+          "next": "d06_c"
+        }
+      ]
+    },
+    {
+      "id": "d06_a",
+      "title": "D06 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d06_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon left it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan would explain. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He didn't love how much work that one word was doing. It was carrying the whole afternoon by itself."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d07"
+    },
+    {
+      "id": "d06_b",
+      "title": "D06 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d06_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon sent:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "you should actually explain"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan replied:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "yeah"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked at it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not exactly a breakthrough. Still. Nine kinds of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah,"
+                },
+                {
+                  "style": "normal",
+                  "text": " and this one at least had a direction in it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d07"
+    },
+    {
+      "id": "d06_c",
+      "title": "D06 — branch C",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "d06_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "he had a real reason"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No details. No family stuff. Nothing Avery could pass along even if she wanted to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He sent it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe that was still too much. Maybe it was exactly enough."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d06_c_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon was starting to dislike the word "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "exactly."
+                },
+                {
+                  "style": "normal",
+                  "text": " Nobody could tell him where exactly enough was."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d07"
+    },
+    {
+      "id": "d07",
+      "title": "D07 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "d07_t01",
+          "portraits": {
+            "left": "rowan",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " showed up late with a convenience-store drink and no real lunch."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Avery"
+                },
+                {
+                  "style": "normal",
+                  "text": " was already there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon, two tables over, watched Rowan see her. Then watched the smallest hesitation. Rowan's body did one thing. His face did another. For half a second it looked like he might keep walking to the far side of the cafeteria."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon almost laughed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d07_t02",
+          "portraits": {
+            "left": "rowan",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not because it was funny."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Because apparently this whole mess had reached the point where two people who already knew what the problem was still needed "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a traffic signal"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d07_t03",
+          "portraits": {
+            "left": "rowan",
+            "right": "avery"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan knew he owed her an explanation. Avery knew she was owed one. And they were both just standing at the intersection."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d07_ca",
+          "label": "A",
+          "text": "Give Rowan a look that means: go talk to her.",
+          "set": [
+            "ROWAN_NUDGED"
+          ],
+          "next": "d07_a"
+        },
+        {
+          "id": "d07_cb",
+          "label": "B",
+          "text": "Stay out of it.",
+          "set": [
+            "DEVON_WITHDRAWS"
+          ],
+          "next": "d07_b"
+        },
+        {
+          "id": "d07_cc",
+          "label": "C",
+          "text": "Say quietly, “Now would be good.”",
+          "requires": {
+            "all": [
+              "DEVON_PUSHES_ROWAN"
+            ]
+          },
+          "set": [
+            "ROWAN_DIRECTLY_PROMPTED"
+          ],
+          "next": "d07_c"
+        }
+      ]
+    },
+    {
+      "id": "d07_a",
+      "title": "D07 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "d07_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon caught Rowan's eye. Then looked at Avery. Then back at Rowan."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing subtle about it. He had the subtlety of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a crossing guard"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan rolled his eyes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. He got it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d08"
+    },
+    {
+      "id": "d07_b",
+      "title": "D07 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "d07_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon opened his drink."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Two people talking didn't need a committee. He'd already spent too much of the week standing near the committee."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d08"
+    },
+    {
+      "id": "d07_c",
+      "title": "D07 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "d07_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan passed close enough to hear."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Now would be good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon shrugged."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re already here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan gave him a look that promised retaliation. Then went."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon took the risk and ate his lunch."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d08"
+    },
+    {
+      "id": "d08",
+      "title": "D08 — After they talk",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d08_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, "
+                },
+                {
+                  "style": "character",
+                  "text": "Rowan"
+                },
+                {
+                  "style": "normal",
+                  "text": " found Devon by the lockers."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I told her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The actual reason, Devon figured. His mom, his brother, all of it, or at least enough of it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon nodded."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. That should've ended it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan stayed there. Devon waited, because waiting was free."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d08_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Finally:"
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She was mad about the text."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon laughed once. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Of course it was the text."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan frowned."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You had a private reason."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Right."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d08_t03",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And a terrible message."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan looked away."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Two piles again."
+                },
+                {
+                  "style": "normal",
+                  "text": " The reason, which was Rowan's to keep. The message, which was just bad."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d08_t04",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was apparently the theme of Devon's week, whether he'd signed up for one or not."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d08_ca",
+          "label": "A",
+          "text": "“Your reason was private. Your message was terrible.”",
+          "set": [
+            "MESSAGE_CRITIQUE_GIVEN"
+          ],
+          "next": "d08_a"
+        },
+        {
+          "id": "d08_cb",
+          "label": "B",
+          "text": "“You handled it. That's enough.”",
+          "set": [
+            "ROWAN_LEFT_TO_OWN_IT"
+          ],
+          "next": "d08_b"
+        },
+        {
+          "id": "d08_cc",
+          "label": "C",
+          "text": "“Next time, don't make me the guy who knows.”",
+          "requires": {
+            "any": [
+              "ROWAN_DIRECTLY_PROMPTED",
+              "DEVON_PUSHES_ROWAN"
+            ]
+          },
+          "set": [
+            "MESSENGER_BOUNDARY_NAMED"
+          ],
+          "next": "d08_c"
+        }
+      ]
+    },
+    {
+      "id": "d08_a",
+      "title": "D08 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d08_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your reason was private."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your message was terrible."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan sighed."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Also yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon took a drink. Progress. Slow, but it stuck."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d09"
+    },
+    {
+      "id": "d08_b",
+      "title": "D08 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d08_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You told her."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then it’s yours."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon meant it kindly. Mostly. He also meant he was done carrying it around for him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d09"
+    },
+    {
+      "id": "d08_c",
+      "title": "D08 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d08_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Next time, don’t make me the guy who knows."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon stared at him."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You told me the whole reason and gave her basically none of it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan thought about that. It took a second to land."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d08_c_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Use more words."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d09"
+    },
+    {
+      "id": "d09",
+      "title": "D09 — Thursday",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d09_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "On Thursday, somebody in the hall asked Devon:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So what actually happened with Rowan Tuesday?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There it was again. Somebody wanting Rowan's reason and asking Devon for it. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Same shape as Tuesday."
+                },
+                {
+                  "style": "normal",
+                  "text": " Different person."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d09_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This one didn't look hurt. Didn't need reassuring. Didn't have any stake in the answer. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "They wanted the story"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the way people wanted the story about anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Different. Avery had been waiting on Rowan. This kid hadn't been waiting on anybody. This was a customer asking what the person ahead of them had bought."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d09_t03",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon had no trouble seeing the line this time. It was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "practically painted"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d09_ca",
+          "label": "A",
+          "text": "“Family thing. Ask Rowan.”",
+          "set": [
+            "MINIMUM_CONTEXT_GIVEN"
+          ],
+          "next": "d09_a"
+        },
+        {
+          "id": "d09_cb",
+          "label": "B",
+          "text": "“Not mine to tell.”",
+          "set": [
+            "BOUNDARY_REPEATED"
+          ],
+          "next": "d09_b"
+        },
+        {
+          "id": "d09_cc",
+          "label": "C",
+          "text": "“He had a real reason. That's enough.”",
+          "requires": {
+            "any": [
+              "PRIVACY_RULE_FLEXIBLE",
+              "LEGITIMACY_CONFIRMED"
+            ]
+          },
+          "set": [
+            "ENOUGH_CONTEXT_USED"
+          ],
+          "next": "d09_c"
+        }
+      ]
+    },
+    {
+      "id": "d09_a",
+      "title": "D09 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d09_a_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Family thing. Ask Rowan."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid looked disappointed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon survived. So did the kid, probably."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d10"
+    },
+    {
+      "id": "d09_b",
+      "title": "D09 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d09_b_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not mine to tell."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That ended it fast."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful. Devon kept walking."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d10"
+    },
+    {
+      "id": "d09_c",
+      "title": "D09 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d09_c_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He had a real reason."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What reason?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the part that isn’t yours"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It came out before Devon had to think about it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He liked that. It sounded like something he'd decided a while ago and only just heard himself say."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "d10"
+    },
+    {
+      "id": "d10",
+      "title": "D10 — The next time someone asks",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d10_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By Thursday afternoon, Devon's rule had "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "changed less than he'd expected"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He still thought trust meant something. He still thought knowing a story didn't buy you the right to tell it. He still hated the way information turned into entertainment the second it left the person it belonged to."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d10_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What had changed was the empty space between "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "tell everything"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "say nothing."
+                },
+                {
+                  "style": "normal",
+                  "text": " It turned out there was a lot of room in there, and people stood in different parts of it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Avery had needed one kind of answer. The hallway kid had needed none. Rowan had needed to speak for himself, and eventually had, with Devon standing slightly too close the whole time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d10_t03",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon had spent most of the week trying not to end up responsible for anybody else's communication. That still seemed right."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He was just less sure that "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "quiet automatically kept his hands clean"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d10_t04",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd said almost nothing on Tuesday, and "
+                },
+                {
+                  "style": "danger",
+                  "text": "somebody had still gotten hurt in the gap"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "d10_ca",
+          "label": "A",
+          "text": "Keep the hard boundary: if it isn't his, don't tell it.",
+          "next": "d10_end_boundary"
+        },
+        {
+          "id": "d10_cb",
+          "label": "B",
+          "text": "Give only enough context to prevent a false story.",
+          "next": "d10_end_context"
+        },
+        {
+          "id": "d10_cc",
+          "label": "C",
+          "text": "Tell Rowan directly what Devon will and won't carry next time.",
+          "requires": {
+            "all": [
+              "MESSENGER_BOUNDARY_NAMED"
+            ]
+          },
+          "next": "d10_end_rowan_boundary"
+        },
+        {
+          "id": "d10_cd",
+          "label": "D",
+          "text": "Decide case by case instead of pretending one rule solves everything.",
+          "requires": {
+            "any": [
+              "ENOUGH_CONTEXT_USED",
+              "MESSAGE_CRITIQUE_GIVEN"
+            ]
+          },
+          "next": "d10_end_case_by_case"
+        }
+      ]
+    },
+    {
+      "id": "d10_end_boundary",
+      "title": "Ending — Boundary",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d10_end_boundary_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon kept the rule."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If it wasn't his story, he didn't tell it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Simple. Not perfect. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Still useful."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could live with a rule that knew it wasn't the whole world. Most of the rules at the shop were like that too, and the shop was still open."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "BOUNDARY"
+    },
+    {
+      "id": "d10_end_context",
+      "title": "Ending — Context",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d10_end_context_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The next time somebody asked about somebody else's business, Devon gave them "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "only what they actually needed"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not what they wanted. Enough that they wouldn't walk off with a wrong story, and no more. Then he stopped, and let the quiet after it be a normal quiet."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That felt solid enough to keep."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CONTEXT"
+    },
+    {
+      "id": "d10_end_rowan_boundary",
+      "title": "Ending — Rowan Boundary",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d10_end_rowan_boundary_t01",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon caught Rowan later."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Next time, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "tell me less or tell them more"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Those are my options?"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yep."
+                }
+              ]
+            },
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Harsh."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Efficient."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Rowan thought about it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d10_end_rowan_boundary_t02",
+          "portraits": {
+            "left": "devon",
+            "right": "rowan"
+          },
+          "paragraphs": [
+            {
+              "speaker": "rowan",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. Devon had no interest in being the middleman again. The job didn't pay."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ROWAN_BOUNDARY"
+    },
+    {
+      "id": "d10_end_case_by_case",
+      "title": "Ending — Case by Case",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "d10_end_case_by_case_t01",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon gave up on the idea that one sentence could solve privacy forever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Some of it needed quiet. Some of it needed a little context. Some of it needed the actual person to open their actual mouth."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Annoyingly, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "that meant judgment"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Every time. Forever, probably."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d10_end_case_by_case_t02",
+          "portraits": {
+            "left": "devon",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon could handle that. He'd have preferred problems with fewer humans in them, but the shop had taught him there weren't many of those left."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CASE_BY_CASE"
+    }
+  ]
+}

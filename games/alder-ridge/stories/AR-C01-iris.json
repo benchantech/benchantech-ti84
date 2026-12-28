@@ -1,0 +1,3426 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C01",
+  "pov": "iris",
+  "title": "Alder Ridge — Week 1: Iris Bell",
+  "speakers": {
+    "iris": {
+      "name": "Iris",
+      "portrait": "iris"
+    },
+    "ellie": {
+      "name": "Ellie",
+      "portrait": "ellie"
+    },
+    "devon": {
+      "name": "Devon",
+      "portrait": "devon"
+    },
+    "theo": {
+      "name": "Theo",
+      "portrait": "theo"
+    },
+    "kai": {
+      "name": "Kai",
+      "portrait": "kai"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "KAI_DEVON_DETAIL_FILED",
+    "OLD_HISTORY_QUESTIONED",
+    "SOCIAL_READ_TRUSTED",
+    "DIRECT_CHECK_SUGGESTED",
+    "YY_INTERPRETED",
+    "YY_SEQUENCE_ASKED",
+    "BUS_THEORY_HELD",
+    "ELLIE_CHECKED",
+    "THEO_WARNED",
+    "DEVON_CAUSE_ASSUMED",
+    "MULTIPLE_THEORIES",
+    "KAI_ASKED_DIRECTLY",
+    "HISTORY_CLARIFIED",
+    "IRIS_LISTENS",
+    "ELLIE_RECHECKED",
+    "ASK_MORE",
+    "READ_DEFENDED",
+    "ELLIE_FOLLOWUP",
+    "THEORY_ADMITTED",
+    "THEO_ASKED_ABOUT_ELLIE",
+    "SELF_CHECK_USED",
+    "ELLIE_DIRECT_QUESTION",
+    "ELLIE_SPACE_GIVEN",
+    "FOLLOWUP_NARROWED"
+  ],
+  "entry_scene_id": "i01",
+  "scenes": [
+    {
+      "id": "i01",
+      "title": "I01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i01_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris ate lunch facing the room. Always had. Sitting with your back to a cafeteria was like watching a movie with your eyes closed and then asking somebody how it ended."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody had to be psychic for this, whatever "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " said. People leaked. Somebody laughed half a second early, so they hadn't actually heard the joke. Somebody said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yeah, totally"
+                },
+                {
+                  "style": "normal",
+                  "text": " while their foot was already pointed at the door. She'd grown up around most of the kids in this room, and after fifteen years the leaks sorted themselves into piles whether she asked them to or not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Today she was peeling an "
+                },
+                {
+                  "style": "term",
+                  "text": "orange"
+                },
+                {
+                  "style": "normal",
+                  "text": " and watching the back tables. Theo, the one who liked to call her psychic, was telling a story badly and using a fork to do it. "
+                },
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": " showed up halfway through, dropped into a chair, and laughed in the right places without knowing what the places were. Kai could do that at any table in the cafeteria. It was such a Kai move that Iris almost laughed too. "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " mostly listened. Devon usually did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Kai looked at Devon. And Devon looked back."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was all. Nobody said anything, nobody else at the table even noticed, and the look was over in about a second. But Iris put the "
+                },
+                {
+                  "style": "term",
+                  "text": "orange"
+                },
+                {
+                  "style": "normal",
+                  "text": " down."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was something easy in that look. Not new-friend easy, where you're still being polite about it. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Old easy"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the kind where you don't have to explain the joke. As far as Iris knew, Kai and Devon barely talked. Six weeks of sophomore year didn't get you a look like that. Six years might."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_t05",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And she hadn't known. That was the part that itched."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_t06",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fifteen years in this town, a file in her head on basically everybody, and apparently those two had "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a whole page together that she'd never read"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i01_ca",
+          "label": "A",
+          "text": "File it away.",
+          "set": [
+            "KAI_DEVON_DETAIL_FILED"
+          ],
+          "next": "i01_a"
+        },
+        {
+          "id": "i01_cb",
+          "label": "B",
+          "text": "Ask Theo later, “Were Kai and Devon ever close?”",
+          "set": [
+            "OLD_HISTORY_QUESTIONED"
+          ],
+          "next": "i01_b"
+        }
+      ]
+    },
+    {
+      "id": "i01_a",
+      "title": "I01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i01_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One look was one look. It didn't prove anything yet. Iris shelved it. She had a "
+                },
+                {
+                  "style": "term",
+                  "text": "shelf"
+                },
+                {
+                  "style": "normal",
+                  "text": " in her head for stuff that wasn't evidence yet, and it was getting crowded, and that was fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could wait for a second clue. She was excellent at waiting. Ask anyone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay, don't ask Theo. Theo would laugh for a full minute."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i02"
+    },
+    {
+      "id": "i01_b",
+      "title": "I01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i01_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She caught Theo at the trash cans."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai and Devon ever close?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at her like she'd asked him to name a planet. He'd been sitting right next to both of them and he obviously hadn't seen a thing."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I dunno."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re welcome."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i01_b_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He dumped his tray and left, and Iris stood there holding a perfectly good question with nobody to answer it. Which was rude of him, honestly, considering how good the question was."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i02"
+    },
+    {
+      "id": "i02",
+      "title": "I02 — Tuesday",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i02_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Between second and third period, a kid she half knew grabbed Iris's sleeve by the lockers. This happened a lot. People brought Iris their worries the way they brought a weird noise to somebody who knew cars. This one had the face people got when they'd been rehearsing one sentence since first period."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you think she’s mad at me?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i02_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris followed their eyes down the hall. The girl in question was leaning on a locker talking to somebody else, laughing at normal volume, one backpack strap sliding off her shoulder and staying there."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How do you know?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i02_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Because I have eyes."
+                },
+                {
+                  "style": "normal",
+                  "text": " Iris didn't say it. She pointed things out instead, quietly, one at a time. Look, her shoulders are loose. That's her real laugh, not the one she does for show. She waved at you two minutes ago, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "mad people don't wave"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Nobody's running a secret hate campaign between second and third, there isn't time, there's barely time to get to the bathroom."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end, the kid looked like somebody had lifted a backpack off them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i02_t04",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris liked that. She liked it a lot, honestly."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People asked her because she noticed things, and usually she was right, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "being right"
+                },
+                {
+                  "style": "normal",
+                  "text": " felt almost as good as being asked. Almost."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i02_t05",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Being asked"
+                },
+                {
+                  "style": "normal",
+                  "text": " was the part she'd never say out loud."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i02_ca",
+          "label": "A",
+          "text": "Give the read. “No. I think you’re fine.”",
+          "set": [
+            "SOCIAL_READ_TRUSTED"
+          ],
+          "next": "i02_a"
+        },
+        {
+          "id": "i02_cb",
+          "label": "B",
+          "text": "Add, “But ask her if you actually need to know.”",
+          "set": [
+            "DIRECT_CHECK_SUGGESTED"
+          ],
+          "next": "i02_b"
+        }
+      ]
+    },
+    {
+      "id": "i02_a",
+      "title": "I02 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i02_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No. I think you’re fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They left happy. So did Iris. One problem gone before it turned into a whole thing, nobody made it weird, and she still had four minutes to get to class."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Excellent day so far."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i03"
+    },
+    {
+      "id": "i02_b",
+      "title": "I02 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i02_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Just ask her."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s awkward."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Less awkward than asking me to guess forever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They groaned and left. Iris smiled at the lockers."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She was still right about the girl not being mad. She'd just handed out the read and the homework at the same time."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i03"
+    },
+    {
+      "id": "i03",
+      "title": "I03 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i03_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " had both hands flat on the vending-machine glass like he was trying to make the "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " feel guilty."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY was a small reddish-brown talking squirrel. No clothes, fur pockets full of who knew what, and he'd been around Alder Ridge so long that nobody blinked at a squirrel arguing with a snack machine. Iris had known him for years. She'd never once seen him wait for anything."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i03_t02",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Today he wanted "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": ". The crackers were wedged sideways behind the glass, half off the spiral, going nowhere."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He saw her. “Hey.”"
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You don’t know what I’m asking."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re staring at a vending machine like it insulted your family."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It took my money."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i03_t03",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How many times?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY paused."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That pause was the most interesting thing that had happened all day, and Iris felt herself lean in like a dog hearing a bag open."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How many times?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Two."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i03_t04",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There it was. He'd paid twice for one pack of crackers and he wasn't saying why. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "A story with a hole in it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i03_ca",
+          "label": "A",
+          "text": "“So you paid twice and then they got stuck.”",
+          "set": [
+            "YY_INTERPRETED"
+          ],
+          "next": "i03_a"
+        },
+        {
+          "id": "i03_cb",
+          "label": "B",
+          "text": "“Start from the beginning.”",
+          "set": [
+            "YY_SEQUENCE_ASKED"
+          ],
+          "next": "i03_b"
+        }
+      ]
+    },
+    {
+      "id": "i03_a",
+      "title": "I03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i03_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So you paid twice and then they got stuck."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY shook his whole head. “No. They got stuck. Then I paid again.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris stared at him. “Why?”"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I thought it needed help."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i03_a_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Terrible plan. Also, annoyingly, a completely different story from the one she'd just told him. She'd had the right facts, two payments and one stuck pack, and she'd put them "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "in the wrong order"
+                },
+                {
+                  "style": "normal",
+                  "text": " without even asking. And she'd said it like she was reading it off a card."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i04"
+    },
+    {
+      "id": "i03_b",
+      "title": "I03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i03_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Start from the beginning."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY counted on his fingers, which took a while, because he kept losing his place and starting over."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Money. Button. Stuck. Money. Button. More stuck."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You paid again after they were already stuck?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was helping."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i03_b_t02",
+          "portraits": {
+            "left": "iris",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The machine?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris looked through the glass at the crackers. She'd have guessed he paid twice and then they got stuck. Same facts. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Different order."
+                },
+                {
+                  "style": "normal",
+                  "text": " Whole different story, and all it had cost her to find out was one dumb sentence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She hated how satisfying that was. She was going to think about it all through fifth period."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i04"
+    },
+    {
+      "id": "i04",
+      "title": "I04 — Wednesday, before Bus 17",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i04_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The school had shuffled the bus routes that week, which put Iris on "
+                },
+                {
+                  "style": "term",
+                  "text": "Bus 17"
+                },
+                {
+                  "style": "normal",
+                  "text": " with "
+                },
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": ", "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": ", "
+                },
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": ". They didn't normally ride together, and it was already more people than she liked to keep track of on one bus."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon was near the back with one earbud in and one out. Theo was two rows up from him, bag on the seat beside him, talking to nobody in particular, or possibly the bus. Kai got on just ahead of Iris. Ellie got on right behind her."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i04_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The back was filling up. Really there was one good spot left, "
+                },
+                {
+                  "style": "term",
+                  "text": "the seat under Theo's bag"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Iris watched Ellie's eyes go to it and stay there a second, the way you look at something you're about to walk toward. Then Theo saw Kai."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yo, Kai. Back here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He slapped the seat next to him. Kai turned. Ellie slowed down in the aisle. Devon looked up."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i04_t03",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Four tiny movements"
+                },
+                {
+                  "style": "normal",
+                  "text": ", all inside about two seconds, none of them dramatic. Exactly the kind of thing Iris lived for."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Had Theo just given away the seat Ellie wanted? Did he know he had?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i04_t04",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Her brain had already dumped the pieces out on a table and started sliding them toward each other."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i04_ca",
+          "label": "A",
+          "text": "Keep watching.",
+          "set": [
+            "BUS_THEORY_HELD"
+          ],
+          "next": "i04_a"
+        },
+        {
+          "id": "i04_cb",
+          "label": "B",
+          "text": "Ask Ellie quietly, “You were heading back there, right?”",
+          "set": [
+            "ELLIE_CHECKED"
+          ],
+          "next": "i04_b"
+        },
+        {
+          "id": "i04_cc",
+          "label": "C",
+          "text": "Tell Theo, “I think Ellie was taking that seat.”",
+          "requires": {
+            "all": [
+              "YY_SEQUENCE_ASKED"
+            ]
+          },
+          "set": [
+            "THEO_WARNED"
+          ],
+          "next": "i04_c"
+        }
+      ]
+    },
+    {
+      "id": "i04_a",
+      "title": "I04 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i04_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris stayed quiet and watched. She didn't say one word to anybody."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For almost a full minute."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Personal best."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i05"
+    },
+    {
+      "id": "i04_b",
+      "title": "I04 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i04_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You were heading back there, right?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at the seat, then at Iris, then at the seat."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Maybe."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris hated "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "maybe."
+                },
+                {
+                  "style": "normal",
+                  "text": " It could mean yes-but-don't-make-it-a-thing, or it could mean no. You couldn't build on it. It just sat there being a word."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i05"
+    },
+    {
+      "id": "i04_c",
+      "title": "I04 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i04_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I think Ellie was taking that seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked around like somebody had told him there was a second bus."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He moved right away. Bag off the seat, knee out of the aisle, no argument. So he hadn't been saving that seat on purpose. He just hadn't seen Ellie standing there. No secret seating conspiracy."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Huh."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i05"
+    },
+    {
+      "id": "i05",
+      "title": "I05 — The easy explanation",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i05_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai headed toward Theo. Then he saw Devon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon's face did something small. Not a smile. The half-second before one. Kai's did the same thing back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris remembered Monday. That look across the back table at lunch. Same signal, twice now, and she had a rule about twice. Once was an accident. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Twice was a pattern."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i05_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay, so. Maybe Kai had been aiming for a seat near Devon from the start. Maybe Theo knew that, and calling Kai back there was him helping. Maybe Ellie had just walked into something that got arranged before the doors even opened, and that was why she'd ended up stuck in the aisle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i05_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It fit. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It fit beautifully."
+                },
+                {
+                  "style": "normal",
+                  "text": " Every piece clicked against the piece next to it, and she got a little rush off it, the good kind, the kind she got from a finished puzzle. She didn't stop to ask whether she'd trimmed a couple of the pieces herself to make them fit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i05_t04",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why would she. They fit."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i05_ca",
+          "label": "A",
+          "text": "Decide Kai came back mainly for Devon.",
+          "set": [
+            "DEVON_CAUSE_ASSUMED"
+          ],
+          "next": "i05_a"
+        },
+        {
+          "id": "i05_cb",
+          "label": "B",
+          "text": "Keep two explanations alive.",
+          "set": [
+            "MULTIPLE_THEORIES"
+          ],
+          "next": "i05_b"
+        },
+        {
+          "id": "i05_cc",
+          "label": "C",
+          "text": "Ask Kai, “Were you trying to sit by Devon?”",
+          "requires": {
+            "all": [
+              "ELLIE_CHECKED"
+            ]
+          },
+          "set": [
+            "KAI_ASKED_DIRECTLY"
+          ],
+          "next": "i05_c"
+        }
+      ]
+    },
+    {
+      "id": "i05_a",
+      "title": "I05 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i05_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai came back here for Devon, and Theo's yell was just the cover. Done. It made sense."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Usually when things made sense, that was good news."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Usually."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i06"
+    },
+    {
+      "id": "i05_b",
+      "title": "I05 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i05_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Or maybe not. Maybe Theo yelling was the whole reason Kai walked back there, and Devon was a bonus. Or Devon mattered too. Or both, in some ratio she couldn't work out from three rows away."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Two explanations"
+                },
+                {
+                  "style": "normal",
+                  "text": " open at once, and she wasn't allowed to close either one yet. Iris hated that. It was like two tabs playing different songs."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i06"
+    },
+    {
+      "id": "i05_c",
+      "title": "I05 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i05_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Were you trying to sit by Devon?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great opening, Iris. Really strong. It had sounded so much more normal inside her head."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No, you already asked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Too late to take it back. Now he was waiting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i06"
+    },
+    {
+      "id": "i06",
+      "title": "I06 — The red bike",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i06_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A few minutes later, once everybody had landed somewhere, Devon said something about "
+                },
+                {
+                  "style": "term",
+                  "text": "a bike"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai was on it before the sentence ended. “It worked.”"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You hit a bush."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After it worked."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not how working works."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i06_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo nearly folded in half. Then it all came out, both of them talking over each other. "
+                },
+                {
+                  "style": "term",
+                  "text": "A red bike."
+                },
+                {
+                  "style": "normal",
+                  "text": " A bad hill. One brake. A park by the creek Iris hadn't thought about since she was maybe eight."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Childhood. Actual childhood, the scraped-knee kind. They'd been little kids together, and they were telling it like two people who hadn't gotten to tell it in years."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i06_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris sat with her backpack on her lap and felt her nice neat theory change shape while she was still standing inside it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd been right that something old was there between Kai and Devon. She'd been right that the look meant something. But people with a plan to sit together don't spend the ride catching up like it's a surprise. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Kai hadn't walked back here for Devon."
+                },
+                {
+                  "style": "normal",
+                  "text": " He'd walked back here because Theo yelled his name, and Devon had just happened to be there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i06_t04",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So she'd been wrong about the seat, and somehow being wrong about the seat was worse than missing the whole thing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i06_t05",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If she'd missed it, the fix was easy: notice more. This wasn't that. This was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "noticing everything and still ending up wrong"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i06_ca",
+          "label": "A",
+          "text": "Ask, “How long have you two known each other?”",
+          "set": [
+            "HISTORY_CLARIFIED"
+          ],
+          "next": "i06_a"
+        },
+        {
+          "id": "i06_cb",
+          "label": "B",
+          "text": "Stop asking and listen.",
+          "set": [
+            "IRIS_LISTENS"
+          ],
+          "next": "i06_b"
+        },
+        {
+          "id": "i06_cc",
+          "label": "C",
+          "text": "Look back at Ellie instead of chasing the old-bike story.",
+          "requires": {
+            "any": [
+              "THEO_WARNED",
+              "ELLIE_CHECKED"
+            ]
+          },
+          "set": [
+            "ELLIE_RECHECKED"
+          ],
+          "next": "i06_c"
+        }
+      ]
+    },
+    {
+      "id": "i06_a",
+      "title": "I06 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i06_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How long have you two known each other?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“A while,” Devon said."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That means nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai laughed. Devon shrugged. Iris kept at it, and eventually she got an actual number out of them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Years. Since they were little."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. So the page she'd never read was a long one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i07"
+    },
+    {
+      "id": "i06_b",
+      "title": "I06 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i06_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris let them talk."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Every detail made the old history clearer and made her seat theory look dumber. Her eyes had been fine. They'd caught the look on Monday and the look today. Her explanation had just run about a mile ahead of what they'd actually seen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i07"
+    },
+    {
+      "id": "i06_c",
+      "title": "I06 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "i06_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris looked back at Ellie."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie was looking out the window like the window was the most interesting thing that had ever happened."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris had been so busy with the bike story that she'd forgotten where this started, with Ellie slowing down in the aisle. Knowing why Kai lit up at Devon told her exactly nothing about what Ellie felt about that seat. Separate question. Annoying. And, Iris suspected, the more important one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i07"
+    },
+    {
+      "id": "i07",
+      "title": "I07 — After the bus",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "i07_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At home, Iris lay on her bed and replayed the bus with her eyes shut, which she'd have denied if anyone asked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie hesitated. Theo called Kai over. Kai lit up at Devon. Devon lit up back."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i07_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "All of it real. That was what bugged her. She hadn't made anything up. She'd just drawn a line from one real thing to another, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Kai lights up at Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " straight to "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "so that's why Kai went back there"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and nobody had told her that line existed. She'd drawn one invisible line too many, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "she'd drawn it in pen"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The word "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "lesson"
+                },
+                {
+                  "style": "normal",
+                  "text": " showed up in her head and she kicked it out. She wasn't going to stop trusting her eyes. Her eyes were great."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i07_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Her eyes were the best part."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i07_t04",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was the thing behind her eyes that had gotten cocky, and she didn't know yet how to tell it to slow down without telling it to shut up."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i07_ca",
+          "label": "A",
+          "text": "Decide she needs one more question before turning a read into a story.",
+          "set": [
+            "ASK_MORE"
+          ],
+          "next": "i07_a"
+        },
+        {
+          "id": "i07_cb",
+          "label": "B",
+          "text": "Decide her read was mostly right; only the cause was wrong.",
+          "set": [
+            "READ_DEFENDED"
+          ],
+          "next": "i07_b"
+        },
+        {
+          "id": "i07_cc",
+          "label": "C",
+          "text": "Text Ellie: `did the seat thing bother you?`",
+          "requires": {
+            "all": [
+              "ELLIE_RECHECKED"
+            ]
+          },
+          "set": [
+            "ELLIE_FOLLOWUP"
+          ],
+          "next": "i07_c"
+        }
+      ]
+    },
+    {
+      "id": "i07_a",
+      "title": "I07 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "i07_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. New rule. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "One more question"
+                },
+                {
+                  "style": "normal",
+                  "text": " before she turned a thing she saw into a whole story about why. Not ten. Not a committee."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could live with that. It even sounded like something she'd tell someone else to do, which was suspicious, but fine."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i08"
+    },
+    {
+      "id": "i07_b",
+      "title": "I07 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "i07_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She wasn't throwing out the whole read."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The hesitation happened. The invitation happened. The history was real. Only the line connecting them was wrong."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Only."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That word got weaker every time she looked at it. The line connecting them had been the entire theory."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i08"
+    },
+    {
+      "id": "i07_c",
+      "title": "I07 — branch C",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "i07_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "bus was weird. you okay?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Deleted it. Too vague. Ellie could answer that one without answering anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "did the seat thing bother you?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better. A real question with only one door."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She sent it before she could improve it into nothing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i08"
+    },
+    {
+      "id": "i08",
+      "title": "I08 — Thursday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i08_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo dropped into the seat across from Iris hard enough to slosh her water."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You were weird on the bus yesterday."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sentence could mean anything."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You kept staring at everybody."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was not staring."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo waited. Theo was bad at a lot of things and weirdly good at waiting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i08_t02",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. I was looking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He grinned like he'd won something."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could tell him the whole theory, the one where he'd been in on it. Or the corrected version. Or nothing, and let him think she'd been staring at the ceiling."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What she knew now was simple. Theo hadn't been secretly arranging anything for Kai and Devon. He'd seen Kai and yelled."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i08_t03",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No plan, no favor, no thinking at all. That was almost aggressively Theo."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i08_ca",
+          "label": "A",
+          "text": "Tell him, “I thought you were making room for Kai on purpose.”",
+          "set": [
+            "THEORY_ADMITTED"
+          ],
+          "next": "i08_a"
+        },
+        {
+          "id": "i08_cb",
+          "label": "B",
+          "text": "Ask, “Did you notice Ellie hesitate?”",
+          "set": [
+            "THEO_ASKED_ABOUT_ELLIE"
+          ],
+          "next": "i08_b"
+        },
+        {
+          "id": "i08_cc",
+          "label": "C",
+          "text": "Say, “Never mind. I figured out the part I made up.”",
+          "requires": {
+            "all": [
+              "ASK_MORE"
+            ]
+          },
+          "set": [
+            "SELF_CHECK_USED"
+          ],
+          "next": "i08_c"
+        }
+      ]
+    },
+    {
+      "id": "i08_a",
+      "title": "I08 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i08_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I thought you were making room for Kai on purpose."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For Kai?"
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris sighed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i08_a_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Exactly. Said out loud, it didn't even sound like a theory. It sounded like something she'd made up on a bus."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i09"
+    },
+    {
+      "id": "i08_b",
+      "title": "I08 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i08_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did you notice Ellie hesitate?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo's face changed. Not confused. Something worse. She could see him going back through it: his bag on the seat, him yelling for Kai, Ellie standing right there in the aisle."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So he hadn't noticed, and now he felt bad about it. There. An actual answer, and it hadn't needed a theory stapled to it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i09"
+    },
+    {
+      "id": "i08_c",
+      "title": "I08 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "i08_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Never mind. I figured out the part I made up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo stared at her."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sounds serious."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It isn’t."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sounds serious."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Stop helping."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i09"
+    },
+    {
+      "id": "i09",
+      "title": "I09 — Thursday after school",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i09_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris saw Ellie near the doors, hood up, waiting for the crowd to thin out."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For once, Iris didn't show up with an explanation already built. She had a question, and somewhere on the walk over she'd noticed the question was a different animal from the theory. If she walked up with a theory, she'd be telling Ellie how Ellie felt. If she walked up with a question, Ellie got to say it herself."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i09_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If the seat thing bothered Ellie, Iris wanted to know. If it didn't, she wanted to know that too. Not because every social wobble in Alder Ridge now needed a formal ruling. Because "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Ellie was the one person who actually had Ellie's answer"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and Iris, for all her noticing, didn't."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i09_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That seemed relevant."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i09_ca",
+          "label": "A",
+          "text": "Ask Ellie directly about the seat.",
+          "set": [
+            "ELLIE_DIRECT_QUESTION"
+          ],
+          "next": "i09_a"
+        },
+        {
+          "id": "i09_cb",
+          "label": "B",
+          "text": "Leave it alone unless Ellie brings it up.",
+          "set": [
+            "ELLIE_SPACE_GIVEN"
+          ],
+          "next": "i09_b"
+        },
+        {
+          "id": "i09_cc",
+          "label": "C",
+          "text": "If Ellie already replied by text, ask only what Iris still does not know.",
+          "requires": {
+            "all": [
+              "ELLIE_FOLLOWUP"
+            ]
+          },
+          "set": [
+            "FOLLOWUP_NARROWED"
+          ],
+          "next": "i09_c"
+        }
+      ]
+    },
+    {
+      "id": "i09_a",
+      "title": "I09 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i09_a_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Did that bother you yesterday?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The seat thing?"
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. Now the answer would come from the person who had one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i10"
+    },
+    {
+      "id": "i09_b",
+      "title": "I09 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i09_b_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris let Ellie go out the doors. If Ellie wanted to talk about the bus, she knew where Iris sat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not every unanswered thing was an emergency. She hated that fact the way she hated cold pizza, specifically and with her whole face, and it stayed true anyway."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i10"
+    },
+    {
+      "id": "i09_c",
+      "title": "I09 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i09_c_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie had already texted back, so Iris skipped the part that was already answered and asked only the piece that was still blank."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It felt weirdly efficient. Like a shortcut she'd been standing next to all week."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe direct questions weren't the enemy of good noticing. Maybe they were just the boring cousin."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "i10"
+    },
+    {
+      "id": "i10",
+      "title": "I10 — The next thing Iris notices",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i10_t01",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, two kids stood at the end of the hall looking at "
+                },
+                {
+                  "style": "term",
+                  "text": "a phone"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One looked upset. The other grabbed for the phone again, fast."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i10_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris saw the hand. The face. The grab. Her brain had three explanations ready before she'd crossed half the hall, and in two of them somebody was being mean to somebody. Of course it did that, and she still liked that about herself. Sometimes noticing first mattered. Sometimes noticing first was exactly why somebody got protected in time."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Her feet wanted to go break it up. Her feet always wanted to go. But she'd had a beautiful explanation on Wednesday, too."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i10_t03",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She made her feet "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "wait one more second"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which felt like holding a door shut against wind."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "i10_ca",
+          "label": "A",
+          "text": "Watch a few more seconds.",
+          "next": "i10_end_watch_longer"
+        },
+        {
+          "id": "i10_cb",
+          "label": "B",
+          "text": "Ask, “Everything okay?”",
+          "next": "i10_end_ask_first"
+        },
+        {
+          "id": "i10_cc",
+          "label": "C",
+          "text": "If she tells somebody later, say what she saw before what she thinks.",
+          "requires": {
+            "any": [
+              "SELF_CHECK_USED",
+              "MULTIPLE_THEORIES"
+            ]
+          },
+          "next": "i10_end_facts_first"
+        },
+        {
+          "id": "i10_cd",
+          "label": "D",
+          "text": "Step in if she gets actual evidence somebody is being treated badly.",
+          "requires": {
+            "any": [
+              "ELLIE_DIRECT_QUESTION",
+              "FOLLOWUP_NARROWED"
+            ]
+          },
+          "next": "i10_end_protect_with_evidence"
+        }
+      ]
+    },
+    {
+      "id": "i10_end_watch_longer",
+      "title": "Ending — Watch Longer",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i10_end_watch_longer_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris slowed down."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The upset kid grabbed the phone back and turned it around."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then laughed. “My mom sent the worst picture of me ever.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. No emergency. Nobody was being mean to anybody. Ten seconds of waiting and the whole scene was a different scene."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Annoying. Useful."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "WATCH_LONGER"
+    },
+    {
+      "id": "i10_end_ask_first",
+      "title": "Ending — Ask First",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i10_end_ask_first_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everything okay?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One of them held up the phone."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "My mom sent the worst picture of me ever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris looked. It was terrible. There was a hat."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. That’s upsetting."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "THANK YOU."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Question answered. No theory required."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ASK_FIRST"
+    },
+    {
+      "id": "i10_end_facts_first",
+      "title": "Ending — Facts First",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i10_end_facts_first_t01",
+          "portraits": {
+            "left": "iris",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Theo asked what she'd seen in the hall."
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They were looking at a phone. One of them looked upset."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And?"
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s what I saw."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo stared at her."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Are you sick?"
+                }
+              ]
+            },
+            {
+              "speaker": "iris",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Shut up."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i10_end_facts_first_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris smiled. She still had a guess about those two. She always would. She just knew now which part she'd seen and which part she'd added."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "FACTS_FIRST"
+    },
+    {
+      "id": "i10_end_protect_with_evidence",
+      "title": "Ending — Protect with Evidence",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "i10_end_protect_with_evidence_t01",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris watched. Ten seconds. Fifteen."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The phone got handed back. Nobody grabbed. Nobody cried. One of them snorted at whatever was on the screen."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Iris unclenched her hand from her backpack strap and kept walking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i10_end_protect_with_evidence_t02",
+          "portraits": {
+            "left": "iris",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If it had gone the other way, she'd have been across that hall before she finished the thought. She knew that about herself, and she'd liked knowing it since about fourth grade. The new part was small. This time she'd waited to see something real before she moved."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "PROTECT_WITH_EVIDENCE"
+    }
+  ]
+}

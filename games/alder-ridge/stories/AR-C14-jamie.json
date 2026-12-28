@@ -1,0 +1,4726 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C14",
+  "pov": "jamie",
+  "title": "Alder Ridge — Week 1: Jamie Patel",
+  "speakers": {
+    "jamie": {
+      "name": "Jamie",
+      "portrait": "jamie"
+    },
+    "lena": {
+      "name": "Lena",
+      "portrait": "lena"
+    },
+    "miles": {
+      "name": "Miles",
+      "portrait": "miles"
+    },
+    "eli": {
+      "name": "Eli",
+      "portrait": "eli"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    }
+  },
+  "facts": [
+    "REVERSIBLE_ASSUMED",
+    "MOVE_REMEMBERED",
+    "SEARCH_FIRST",
+    "RATIONALE_FIRST",
+    "INTENT_DEFENDED",
+    "MILES_TEASED",
+    "MILES_SEQUENCE_ASKED",
+    "DOWNSTREAM_MOVE_NOTICED",
+    "COMMUNICATION_OWNED",
+    "MOVE_DEFENDED",
+    "LENA_QUESTIONED",
+    "YY_INSPECTION",
+    "YY_REDIRECTED",
+    "LIMITED_TEST",
+    "METHOD_ARGUMENT_OPENED",
+    "RECONSTRUCTION_JOINED",
+    "MILES_RIVALRY_ADMITTED",
+    "ELI_PRESSED",
+    "ELI_UNCERTAINTY_ACCEPTED",
+    "ELI_LOCATION_USED",
+    "FIRST_LINK_OWNED",
+    "METHOD_REFINED",
+    "CHAIN_SHARED",
+    "LENA_APOLOGY",
+    "MILES_CREDITED",
+    "SYSTEM_REPAIRED"
+  ],
+  "entry_scene_id": "j01",
+  "scenes": [
+    {
+      "id": "j01",
+      "title": "J01 — Wednesday, 7:51 AM",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j01_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie liked asking why."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not as a bit. He actually wanted to know, the way some people actually wanted to know the score."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This morning the questions were about the charging station in advisory. The room had one shared USB-C charger, a "
+                },
+                {
+                  "style": "term",
+                  "text": "black brick"
+                },
+                {
+                  "style": "normal",
+                  "text": " everybody used, and its cable was stretched across the side worktable like a tripwire. Why was it routed like that? Why was the shared brick hogging the one outlet everybody needed, including Jamie, right now? Why had somebody built a setup that technically worked while making every future use of it slightly worse?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At home, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "why?"
+                },
+                {
+                  "style": "normal",
+                  "text": " counted as a real objection. Not a winning one, automatically. His parents were perfectly capable of "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "because I said so,"
+                },
+                {
+                  "style": "normal",
+                  "text": " but if Jamie could explain why a rule made no sense, they usually heard him out, and sometimes the rule changed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So he had a habit now. If nobody had a good answer for why a thing was the way it was, Jamie started picturing a better version, and then his hands started building it before the picture was done."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charging setup by the advisory window was begging for a better version. Advisory hadn't started yet."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He unplugged the shared brick. The low windowsill was six inches away. He set the brick there, right out in the open, where anybody could see it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Temporary. Obviously."
+                },
+                {
+                  "style": "normal",
+                  "text": " He was going to use the outlet and plug the brick back in somewhere smarter."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j01_t05",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then somebody across the room asked him something about the homework."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie turned."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j01_ca",
+          "label": "A",
+          "text": "Trust himself to put it back in a minute.",
+          "set": [
+            "REVERSIBLE_ASSUMED"
+          ],
+          "next": "j01_a"
+        },
+        {
+          "id": "j01_cb",
+          "label": "B",
+          "text": "Make a mental note: charger on sill.",
+          "set": [
+            "MOVE_REMEMBERED"
+          ],
+          "next": "j01_b"
+        }
+      ]
+    },
+    {
+      "id": "j01_a",
+      "title": "J01 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j01_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie answered the question."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then somebody else asked something. Then advisory started doing what mornings did, which was swap one small plan for four newer ones."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charger slid out of his head, quietly, the way the last step of anything did. It was still sitting on the sill, unplugged, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody but Jamie knew it was there"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j02"
+    },
+    {
+      "id": "j01_b",
+      "title": "J01 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j01_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Charger. Sill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie said it once under his breath."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Easy. He was absolutely going to remember to plug it back in."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This stayed true for several minutes. Then advisory filled up, and the note got buried under newer ones."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j02"
+    },
+    {
+      "id": "j02",
+      "title": "J02 — 8:05 AM",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j02_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Lena"
+                },
+                {
+                  "style": "normal",
+                  "text": ", who sat at the window tables with Jamie and Miles, lifted the loose charging cable and held it up like a fishing line with nothing on it."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Where’s the "
+                },
+                {
+                  "style": "term",
+                  "text": "brick"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh. Right. Jamie looked at the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The sill was empty."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His stomach dropped. He didn't think somebody had stolen it. He just knew exactly who'd moved it first, and it was him, and he could feel that fact arriving on his face."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I put it on the sill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everybody looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed. “Right there.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing was right there. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Just sill."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t03a",
+          "portraits": {
+            "left": "miles",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Miles"
+                },
+                {
+                  "style": "normal",
+                  "text": ", who was Jamie's friend and the most careful person he knew, looked at the power strip. Lena looked at Jamie. She was holding her device in her other hand like it was about to die on her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie became aware that "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I moved it and now it's gone"
+                },
+                {
+                  "style": "normal",
+                  "text": " wasn't a particularly strong sentence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_t03b",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Even by his standards, and his standards for sentences were flexible."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j02_ca",
+          "label": "A",
+          "text": "Start looking immediately.",
+          "set": [
+            "SEARCH_FIRST"
+          ],
+          "next": "j02_a"
+        },
+        {
+          "id": "j02_cb",
+          "label": "B",
+          "text": "Explain why he moved it.",
+          "set": [
+            "RATIONALE_FIRST"
+          ],
+          "next": "j02_b"
+        },
+        {
+          "id": "j02_cc",
+          "label": "C",
+          "text": "“I was going to put it back.”",
+          "requires": {
+            "all": [
+              "MOVE_REMEMBERED"
+            ]
+          },
+          "set": [
+            "INTENT_DEFENDED"
+          ],
+          "next": "j02_c"
+        }
+      ]
+    },
+    {
+      "id": "j02_a",
+      "title": "J02 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j02_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie checked the floor. Under the table. Behind the sill, where there was no behind."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At least pretend somebody else is searching too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena said, “My battery is at "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "six percent"
+                },
+                {
+                  "style": "normal",
+                  "text": ".”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So she needed it now. And it was gone because of him."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Right. Strong motivation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_a_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He kept looking, now under things that couldn't possibly have a charger under them, because stopping felt worse than looking dumb."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j02_b",
+      "title": "J02 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j02_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The setup made no sense."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at the outlet. “The cable was across the whole table.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena stared at him."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That does not answer where the charger is."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know. I’m explaining why it moved."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Currently less important."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair. Annoying, but fair, and he'd walked straight into it. He'd answered "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "why"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was his favorite question. She'd asked "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "where"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j02_c",
+      "title": "J02 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j02_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was going to put it back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When?"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Before it disappeared."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not a time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j02_c_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie hated that this was technically correct. He really had meant to put it back. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He just hadn't picked a when."
+                },
+                {
+                  "style": "normal",
+                  "text": " He hated it more because "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "technically correct"
+                },
+                {
+                  "style": "normal",
+                  "text": " was usually his move, and Miles had just picked his pocket with it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j03"
+    },
+    {
+      "id": "j03",
+      "title": "J03 — Miles moved something too",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j03_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked at the station."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I moved the "
+                },
+                {
+                  "style": "term",
+                  "text": "power strip"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stopped what he was doing."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The whole thing?"
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The strip."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When?"
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Before advisory."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Before you knew I moved the charger?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at the sill. Then at the cable Miles had gathered toward the table, coiled neatly, with nothing on the far end of it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So Jamie had changed one piece. Sometime after that, Miles had tidied up the arrangement around it. Neither of them had known what the other one did, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "both of them had thought they were improving something"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For one second Jamie almost laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was exactly the kind of failure Miles was always saying you could prevent by thinking through consequences first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And Miles, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "king of thinking first"
+                },
+                {
+                  "style": "normal",
+                  "text": ", was standing right in the middle of it with him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j03_ca",
+          "label": "A",
+          "text": "“You fixed my fix.”",
+          "set": [
+            "MILES_TEASED"
+          ],
+          "next": "j03_a"
+        },
+        {
+          "id": "j03_cb",
+          "label": "B",
+          "text": "Ask Miles exactly what he changed.",
+          "set": [
+            "MILES_SEQUENCE_ASKED"
+          ],
+          "next": "j03_b"
+        },
+        {
+          "id": "j03_cc",
+          "label": "C",
+          "text": "“Okay, so somebody moved it after both of us.”",
+          "requires": {
+            "all": [
+              "SEARCH_FIRST"
+            ]
+          },
+          "set": [
+            "DOWNSTREAM_MOVE_NOTICED"
+          ],
+          "next": "j03_c"
+        }
+      ]
+    },
+    {
+      "id": "j03_a",
+      "title": "J03 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j03_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You fixed my fix."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles stared."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I did not know you had fixed anything."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s what makes it good."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It is not good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie smiled despite the missing charger. Miles didn't, which made it better."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j03_b",
+      "title": "J03 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j03_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What exactly did you move?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles showed him, pointing. Strip to the other outlet. Cable gathered toward the table."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked back at the sill."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j03_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When Jamie left the brick there, the cable and the strip had been right next to it. Anybody could tell it belonged to the charging station. After Miles's cleanup, the brick would've been sitting by itself. A black rectangle on a windowsill, attached to nothing, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "looking like trash"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So his six inches hadn't stayed six inches. He didn't love that."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j03_c",
+      "title": "J03 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j03_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay, so somebody moved it after both of us."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It had to be true. He'd checked the floor. The brick hadn't fallen. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Somebody had picked it up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena looked up."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. Who?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie had no idea."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful sentence lifespan: three seconds."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j04"
+    },
+    {
+      "id": "j04",
+      "title": "J04 — The part Jamie doesn’t like",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j04_t01",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "As the search spread to the rest of advisory, the story people got was:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Jamie moved the charger."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "True."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then, as it went from table to table and lost a few words each time:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Jamie lost the charger."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Different sentence. Same name on it. Nobody passing it along cared about the difference. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Jamie did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could feel himself getting stubborn, the way his shoulders got when a rule stopped making sense. He'd moved it six inches. To a visible sill. Because the setup was bad. Whatever made the brick vanish had happened after that, and that part wasn't his."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The more he explained that, though, the more he sounded like somebody arguing a technicality instead of helping Lena get her charger back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He knew that. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Lena needed a charger, not better wording."
+                },
+                {
+                  "style": "normal",
+                  "text": " It didn't make the technicality less true."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could feel both of those at once, and it wasn't even 8:30, and he was already tired of his own mouth."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j04_ca",
+          "label": "A",
+          "text": "Say it plainly: “I should’ve told somebody I moved it.”",
+          "set": [
+            "COMMUNICATION_OWNED"
+          ],
+          "next": "j04_a"
+        },
+        {
+          "id": "j04_cb",
+          "label": "B",
+          "text": "Keep defending the actual move. “The setup was still bad.”",
+          "set": [
+            "MOVE_DEFENDED"
+          ],
+          "next": "j04_b"
+        },
+        {
+          "id": "j04_cc",
+          "label": "C",
+          "text": "Ask Lena, “Are you mad I moved it or mad it’s gone?”",
+          "requires": {
+            "any": [
+              "RATIONALE_FIRST",
+              "INTENT_DEFENDED"
+            ]
+          },
+          "set": [
+            "LENA_QUESTIONED"
+          ],
+          "next": "j04_c"
+        }
+      ]
+    },
+    {
+      "id": "j04_a",
+      "title": "J04 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j04_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I should’ve told somebody I moved it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at him."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do not enjoy this."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t say anything."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your face did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena nearly smiled. First time all morning. That helped more than any of the searching had."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j04_b",
+      "title": "J04 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j04_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The setup was still bad."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena rubbed her forehead."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody is arguing about the cable right now."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j04_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He did know. The whole room had moved on from the bad cable to the missing brick. His mouth had its own rules, though, and one of them was apparently "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "finish the point."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j04_c",
+      "title": "J04 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j04_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Are you mad I moved it or mad it’s gone?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Both. He'd offered two options so he could argue with one, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "she'd taken the whole menu"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie opened his mouth. Closed it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Honestly, fair."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j05"
+    },
+    {
+      "id": "j05",
+      "title": "J05 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j05_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At lunch, "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " had both hands on the vending-machine glass."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY was a small reddish-brown talking squirrel who'd been around Alder Ridge so long that nobody treated the talking part as remarkable. No clothes, fur pockets full of junk, and right now he had the look of somebody who'd decided a physical problem was now everybody's problem."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " were stuck behind the glass, paid for and going nowhere."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie slowed down. He couldn't help it. A stuck thing was a question with a handle on it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hey."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t ask yet."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re going to ask me to move the machine."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY paused."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A little."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It’s bolted down."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked at the bottom of the machine."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You check?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He hadn't checked. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He'd just assumed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Did you check?"
+                },
+                {
+                  "style": "normal",
+                  "text": " was exactly the kind of question Jamie normally loved."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Unfortunately, this morning had made "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I can probably move that"
+                },
+                {
+                  "style": "normal",
+                  "text": " sound a lot less charming than it used to."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_t05",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The last thing he'd moved was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "still missing"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j05_ca",
+          "label": "A",
+          "text": "Inspect the machine with YY.",
+          "set": [
+            "YY_INSPECTION"
+          ],
+          "next": "j05_a"
+        },
+        {
+          "id": "j05_cb",
+          "label": "B",
+          "text": "Tell YY to leave it alone and get staff.",
+          "set": [
+            "YY_REDIRECTED"
+          ],
+          "next": "j05_b"
+        },
+        {
+          "id": "j05_cc",
+          "label": "C",
+          "text": "Test only the return lever and nothing else.",
+          "requires": {
+            "all": [
+              "COMMUNICATION_OWNED"
+            ]
+          },
+          "set": [
+            "LIMITED_TEST"
+          ],
+          "next": "j05_c"
+        }
+      ]
+    },
+    {
+      "id": "j05_a",
+      "title": "J05 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j05_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie crouched next to him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The packet was wedged at an angle, hung up on the spiral."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What have you tried?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Money."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I assumed that part."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "More money."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_a_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY shrugged. “I thought it needed help.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So the "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " got stuck, and YY's fix was to feed the machine again. Terrible reasoning. Jamie understood it instantly. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He'd thought the same thing about a charger this morning."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j05_b",
+      "title": "J05 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j05_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Get staff."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked disappointed."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You usually like fixing stuff."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at the machine."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not stuff that weighs three hundred pounds and belongs to the cafeteria."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY thought about that."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So... two reasons."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Too heavy, and not his."
+                },
+                {
+                  "style": "normal",
+                  "text": " Yesterday only the first one would've slowed him down."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j05_c",
+      "title": "J05 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "j05_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One test. The "
+                },
+                {
+                  "style": "term",
+                  "text": "return lever"
+                },
+                {
+                  "style": "normal",
+                  "text": " was the one part the machine actually wanted you to push."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pressed it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Again. Nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He took his hand off it and put the hand in his pocket, where it couldn't do anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked surprised."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j05_c_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s it?"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s it."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You sure?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stared at the trapped "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could think of four other things to try. He still didn't touch anything else. It felt weird, like leaving a door open on purpose and walking away from it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j06"
+    },
+    {
+      "id": "j06",
+      "title": "J06 — After lunch",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j06_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie found "
+                },
+                {
+                  "style": "character",
+                  "text": "Miles"
+                },
+                {
+                  "style": "normal",
+                  "text": " by the stairs."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So am I getting blamed for this forever?"
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles paused."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed. “That pause was bad.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charger still hadn't turned up. Miles had clearly spent lunch thinking about it. Of course he had. Miles could think about a charger through an entire meal and not taste it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie leaned on the railing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The thing that bugged him wasn't that Miles was careful. Jamie actually liked that about him more than he'd ever admit out loud. The thing that bugged him was that this whole mess looked designed to prove Miles's way was better. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Think first. Move later. Check everything."
+                },
+                {
+                  "style": "normal",
+                  "text": " Jamie had moved first, and look what happened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_t03a",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie didn't want one dumb charger to turn "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "curious"
+                },
+                {
+                  "style": "normal",
+                  "text": " into "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "reckless"
+                },
+                {
+                  "style": "normal",
+                  "text": " by definition. He still thought bad systems should get questioned."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He still thought some things got better because somebody was willing to change them."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_t03b",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He was usually that somebody, and he liked being that somebody."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j06_ca",
+          "label": "A",
+          "text": "Ask Miles whether he thinks moving it was actually wrong.",
+          "set": [
+            "METHOD_ARGUMENT_OPENED"
+          ],
+          "next": "j06_a"
+        },
+        {
+          "id": "j06_cb",
+          "label": "B",
+          "text": "Drop the argument and help reconstruct the sequence.",
+          "set": [
+            "RECONSTRUCTION_JOINED"
+          ],
+          "next": "j06_b"
+        },
+        {
+          "id": "j06_cc",
+          "label": "C",
+          "text": "Admit: “I’m more annoyed that this makes you look right.”",
+          "requires": {
+            "all": [
+              "MILES_TEASED"
+            ]
+          },
+          "set": [
+            "MILES_RIVALRY_ADMITTED"
+          ],
+          "next": "j06_c"
+        }
+      ]
+    },
+    {
+      "id": "j06_a",
+      "title": "J06 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j06_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you actually think moving it was wrong?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles thought."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie immediately regretted asking a question Miles could answer in paragraphs."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The move by itself? No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie blinked."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_a_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The problem is "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody knew you changed the system"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie had shown up ready to defend moving the brick, and Miles wasn't even attacking that. Way less satisfying to fight. It didn't have a side he could push against."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j06_b",
+      "title": "J06 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j06_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Arguing wasn't going to find a charger. Putting the morning back in order might."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. Start over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked up. “What?”"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The timeline."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at the sill through the doorway."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I move it. Then you do your weird cable-management thing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was not weird."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. We’re both defensive. Continue."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j06_c",
+      "title": "J06 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "j06_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m more annoyed that this makes you look right."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles stared."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "About what?"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Everything."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s not specific enough."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "See? This."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles almost smiled."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j06_c_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie felt better. A little. He'd said the petty thing out loud and Miles hadn't made it weird. Enough to get off the railing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j07"
+    },
+    {
+      "id": "j07",
+      "title": "J07 — Thursday, Eli speaks",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j07_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charger was still missing Thursday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie had gotten to the point where everybody coming into advisory got a quick look for suspicious USB-C-shaped pockets. Nobody had one. He checked anyway."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then "
+                },
+                {
+                  "style": "character",
+                  "text": "Eli"
+                },
+                {
+                  "style": "normal",
+                  "text": " spoke. Eli didn't say much in advisory unless he was sure, so when he did, people turned around."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saw a staff member near the window yesterday."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie turned."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli described it carefully. The staff member had left carrying something dark and rectangular. Not definitely the charger. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Possibly the charger."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie wanted it to be the charger so badly he could feel his brain trying to finish Eli's sentence for him, the way it finished a bad setup by fixing it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Dangerous. If he turned Eli's "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "maybe"
+                },
+                {
+                  "style": "normal",
+                  "text": " into a "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "yes"
+                },
+                {
+                  "style": "normal",
+                  "text": " and it was wrong, they'd all go chasing the wrong thing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j07_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And Eli looked like somebody who cared about the difference between what he saw and what he guessed, and would notice if Jamie erased it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j07_ca",
+          "label": "A",
+          "text": "Ask, “Could it have been the brick?”",
+          "set": [
+            "ELI_PRESSED"
+          ],
+          "next": "j07_a"
+        },
+        {
+          "id": "j07_cb",
+          "label": "B",
+          "text": "Let Eli give the uncertain version without improving it.",
+          "set": [
+            "ELI_UNCERTAINTY_ACCEPTED"
+          ],
+          "next": "j07_b"
+        },
+        {
+          "id": "j07_cc",
+          "label": "C",
+          "text": "Ask only where the staff member was standing.",
+          "requires": {
+            "all": [
+              "RECONSTRUCTION_JOINED"
+            ]
+          },
+          "set": [
+            "ELI_LOCATION_USED"
+          ],
+          "next": "j07_c"
+        }
+      ]
+    },
+    {
+      "id": "j07_a",
+      "title": "J07 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j07_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Could it have been the brick?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eli hesitated."
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Could have."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie's brain supplied: "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie caught it. That wasn't what Eli had said. Eli had said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "could,"
+                },
+                {
+                  "style": "normal",
+                  "text": " and he'd picked that word on purpose. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Could"
+                },
+                {
+                  "style": "normal",
+                  "text": " was doing exactly as much work as Eli wanted it to and not one bit more."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j07_b",
+      "title": "J07 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j07_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stayed quiet, which cost him something. Every follow-up question he had was really just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "say it was the charger."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Dark. Rectangular. Near the window. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Not certain."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Frustrating. Still useful, because it meant a staff member was somebody they could go ask. And it was still exactly the size Eli had made it, no bigger, which Jamie was starting to respect."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j07_c",
+      "title": "J07 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j07_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "eli"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Where were they standing?"
+                }
+              ]
+            },
+            {
+              "speaker": "eli",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Near the sill."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at Miles. Miles looked at the window. Near the sill was exactly the spot on their timeline where the brick had been sitting alone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "A place was something Eli actually knew."
+                },
+                {
+                  "style": "normal",
+                  "text": " Useful without squeezing his memory into something cleaner than it was."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j08"
+    },
+    {
+      "id": "j08",
+      "title": "J08 — The whole chain",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j08_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Eventually the pieces lined up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie had moved the charger to the sill. Miles had moved the strip and cable, which made the brick look separate from the charging station. A staff member had come by the window and found what looked like a loose abandoned brick. The front office had a "
+                },
+                {
+                  "style": "term",
+                  "text": "found-electronics drawer"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So that was probably where it was. Tidied into a drawer by somebody who was just doing their job."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stared at the setup."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His original call still held. The charging arrangement "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "had"
+                },
+                {
+                  "style": "normal",
+                  "text": " been bad. He hadn't imagined that, and nobody was arguing it now."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The annoying part was finding out that being right about the problem didn't make every fix equally good."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If he'd said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "hey, I put the brick on the sill"
+                },
+                {
+                  "style": "normal",
+                  "text": " to one single person, it never would've ended up sitting alone looking lost."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A good fix, it turned out, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "included the part where other people found out about it"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j08_ca",
+          "label": "A",
+          "text": "“Okay. My move started the chain.”",
+          "set": [
+            "FIRST_LINK_OWNED"
+          ],
+          "next": "j08_a"
+        },
+        {
+          "id": "j08_cb",
+          "label": "B",
+          "text": "“The move still made sense. Not telling anyone didn’t.”",
+          "set": [
+            "METHOD_REFINED"
+          ],
+          "next": "j08_b"
+        },
+        {
+          "id": "j08_cc",
+          "label": "C",
+          "text": "Walk the sequence out loud with Miles.",
+          "requires": {
+            "any": [
+              "RECONSTRUCTION_JOINED",
+              "ELI_LOCATION_USED"
+            ]
+          },
+          "set": [
+            "CHAIN_SHARED"
+          ],
+          "next": "j08_c"
+        }
+      ]
+    },
+    {
+      "id": "j08_a",
+      "title": "J08 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j08_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at the sill."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "My move started the chain."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "First link, not the whole chain."
+                },
+                {
+                  "style": "normal",
+                  "text": " But the first one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles didn't say "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I told you so."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie appreciated the restraint. He'd have said it. He'd have said it twice."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j08_b",
+      "title": "J08 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j08_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The move still made sense."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie held up a hand."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wait. Moving it without telling anybody was the bad part."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena's eyebrows came down a little."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Progress. Measurable, even."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j08_c",
+      "title": "J08 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j08_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I move the charger. You move the cable. Staff sees a random brick."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And takes it to found electronics."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "All that searching, and the answer was that an adult had cleaned up."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is incredibly boring."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j08_c_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Most explanations are."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie hated when Miles said stuff like that and was right. It happened too often to be luck."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j09"
+    },
+    {
+      "id": "j09",
+      "title": "J09 — Found electronics",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j09_t01",
+          "portraits": {
+            "left": null,
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The charger was exactly where the chain said it would be."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Front office. "
+                },
+                {
+                  "style": "term",
+                  "text": "Found-electronics drawer"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Sitting between a calculator and a single earbud like it had always lived there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody had stolen anything. Nobody had solved a mystery. A bunch of people had each made a reasonable move without knowing what the others had done, and that was the entire story, and it was boring, and it was true."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie picked up the "
+                },
+                {
+                  "style": "term",
+                  "text": "brick"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena was going to get her charger back. Good. That mattered more than winning the argument, and he was a little surprised by how much more."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The other question was still there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What did Jamie do with the fact that his quick fix had helped make "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "all that nonsense for somebody else"
+                },
+                {
+                  "style": "normal",
+                  "text": "?"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j09_ca",
+          "label": "A",
+          "text": "Hand it to Lena and apologize.",
+          "set": [
+            "LENA_APOLOGY"
+          ],
+          "next": "j09_a"
+        },
+        {
+          "id": "j09_cb",
+          "label": "B",
+          "text": "Hand it to Miles first. “Your stupid timeline worked.”",
+          "set": [
+            "MILES_CREDITED"
+          ],
+          "next": "j09_b"
+        },
+        {
+          "id": "j09_cc",
+          "label": "C",
+          "text": "Put the charger back and label its place.",
+          "requires": {
+            "any": [
+              "METHOD_REFINED",
+              "CHAIN_SHARED"
+            ]
+          },
+          "set": [
+            "SYSTEM_REPAIRED"
+          ],
+          "next": "j09_c"
+        }
+      ]
+    },
+    {
+      "id": "j09_a",
+      "title": "J09 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j09_a_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie handed it to Lena."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sorry."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She took it."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For moving it or losing it?"
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I did not lose—"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stopped. The moved-versus-lost thing again, and he was about to argue it with the one person who'd actually needed the charger."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_a_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena waited."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "For making this your problem."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Accepted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That landed better. He could tell by her hands, which were already plugging it in."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j09_b",
+      "title": "J09 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j09_b_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Your stupid timeline worked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles took the charger."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re welcome."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I did not say thank you."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You got close."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He had. Miles's slow, annoying timeline had found the thing, and they both knew it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_b_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie took the charger back. Lena was still waiting on it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j09_c",
+      "title": "J09 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j09_c_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie put the brick where it belonged, plugged in, cable visible."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then found a "
+                },
+                {
+                  "style": "term",
+                  "text": "label"
+                },
+                {
+                  "style": "normal",
+                  "text": ", so the next person who saw a brick sitting there would know it lived there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was the most Miles thing Jamie had ever done. Miles watched him do it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Say nothing."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’m not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j09_c_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s worse."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "j10"
+    },
+    {
+      "id": "j10",
+      "title": "J10 — The next bad setup",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Jamie noticed the shared supply counter."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The labels didn't match where half the stuff actually lived. "
+                },
+                {
+                  "style": "term",
+                  "text": "Tape"
+                },
+                {
+                  "style": "normal",
+                  "text": " in the marker bin. Markers next to the stapler. Scissors nowhere near the sign that said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "SCISSORS"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was objectively terrible. Somebody had built it on purpose and walked away."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He reached for the tape."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then paused, hand out."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not because he'd developed respect for bad systems. Absolutely not."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But everybody already knew where the tape was, even if where it was made no sense. If he moved it without a word, the next person would reach into the old bin and find markers. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The charger again, with school supplies."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The question was whether fixing a shared thing still counted as helping if everyone else had to find out about it "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one confused reach at a time"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_t04",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Way more irritating question than "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "should this be fixed?"
+                },
+                {
+                  "style": "normal",
+                  "text": " It had more people in it. Most of the irritating questions did."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "j10_ca",
+          "label": "A",
+          "text": "Fix it—and tell the room what he changed.",
+          "next": "j10_end_fix_and_tell"
+        },
+        {
+          "id": "j10_cb",
+          "label": "B",
+          "text": "Ask first, even though the answer is obviously yes.",
+          "next": "j10_end_ask_this_time"
+        },
+        {
+          "id": "j10_cc",
+          "label": "C",
+          "text": "Get Miles to help reorganize it.",
+          "requires": {
+            "any": [
+              "MILES_CREDITED",
+              "MILES_RIVALRY_ADMITTED"
+            ]
+          },
+          "next": "j10_end_different_methods"
+        },
+        {
+          "id": "j10_cd",
+          "label": "D",
+          "text": "Leave the supplies alone today.",
+          "requires": {
+            "all": [
+              "LENA_APOLOGY"
+            ]
+          },
+          "next": "j10_end_not_every_problem"
+        }
+      ]
+    },
+    {
+      "id": "j10_end_fix_and_tell",
+      "title": "Ending — Fix and Tell",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_fix_and_tell_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie moved the tape. Then the scissors. Then the markers."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“There,” he said."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Several people looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I reorganized the supplies. Tape is here now."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles glanced up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_fix_and_tell_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I communicated."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t say anything."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You were going to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles went back to his work."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie admired the shelf. Still a better system. Now with an announcement, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "which had taken one sentence"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "FIX_AND_TELL"
+    },
+    {
+      "id": "j10_end_ask_this_time",
+      "title": "Ending — Ask This Time",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_ask_this_time_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "lena"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Does anybody care if I fix this?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Three people looked at the counter."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lena said, “Fix what?”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She stared for two seconds."
+                }
+              ]
+            },
+            {
+              "speaker": "lena",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh, wow. Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes, like he'd known it would be. But now three people knew the tape was about to move."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_ask_this_time_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie started moving things."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Asking had cost about seven seconds. Irritating. Also useful. Also, apparently, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "survivable"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which he hadn't been sure about."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ASK_THIS_TIME"
+    },
+    {
+      "id": "j10_end_different_methods",
+      "title": "Ending — Different Methods",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_different_methods_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie pointed at the supply counter."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This is terrible."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Miles looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie waited. Miles waited."
+                }
+              ]
+            },
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You want to fix it?"
+                }
+              ]
+            },
+            {
+              "speaker": "miles",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You want to make a plan?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie groaned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_different_methods_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "speaker": "jamie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They reorganized it together. Miles took too long. Jamie moved too fast and had to move the scissors twice."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The final version was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "better than either of them would've made alone"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_different_methods_t03",
+          "portraits": {
+            "left": "jamie",
+            "right": "miles"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie didn't say that out loud. Miles probably knew. Miles usually did, which was the whole problem with him and also why Jamie kept him around."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "DIFFERENT_METHODS"
+    },
+    {
+      "id": "j10_end_not_every_problem",
+      "title": "Ending — Not Every Problem",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "j10_end_not_every_problem_t01",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie looked at the badly organized supplies."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could fix them. Easily. Under a minute."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He also had somewhere to be, and a charger he'd only just stopped being responsible for. If he rearranged this now and ran, he'd be leaving another surprise for other people to find."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For once, the "
+                },
+                {
+                  "style": "term",
+                  "text": "tape"
+                },
+                {
+                  "style": "normal",
+                  "text": " could live in the wrong bin for one afternoon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Jamie walked away."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j10_end_not_every_problem_t02",
+          "portraits": {
+            "left": "jamie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ten steps later he looked back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still terrible."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He kept walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Barely."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "NOT_EVERY_PROBLEM"
+    }
+  ]
+}

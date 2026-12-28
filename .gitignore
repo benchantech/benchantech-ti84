@@ -1,0 +1,7 @@
+build/
+node_modules/
+targets/ce/bin/
+targets/ce/obj/
+targets/ce-story/bin/
+targets/ce-story/obj/
+out/

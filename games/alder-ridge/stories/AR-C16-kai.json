@@ -1,0 +1,3743 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C16",
+  "pov": "kai",
+  "title": "Alder Ridge — Week 1: Kai Morgan",
+  "speakers": {
+    "kai": {
+      "name": "Kai",
+      "portrait": "kai"
+    },
+    "ellie": {
+      "name": "Ellie",
+      "portrait": "ellie"
+    },
+    "devon": {
+      "name": "Devon",
+      "portrait": "devon"
+    },
+    "theo": {
+      "name": "Theo",
+      "portrait": "theo"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "CURRENT_GROUP_FOCUS",
+    "DEVON_PINGED",
+    "OLD_MEMORY_POCKETED",
+    "OLD_MEMORY_TESTED",
+    "RED_BIKE_PING",
+    "YY_GUESS_GIVEN",
+    "YY_REDIRECTED",
+    "THEO_INVITE_ACCEPTED",
+    "ROOM_CHECKED",
+    "ELLIE_ASKED",
+    "THEO_SORTS_SEAT",
+    "KAI_TAKES_LESS_DESIRABLE_SEAT",
+    "DEVON_ACKNOWLEDGED",
+    "DEVON_FIRST_MOVE",
+    "OLD_JOKE_OPENED",
+    "HISTORY_KEPT_SMALL",
+    "HISTORY_SHARED",
+    "OLDER_MEMORY_OPENED",
+    "DEVON_TEXTED",
+    "BUS_MEMORY_LEFT",
+    "PLACE_NAME_SENT",
+    "OLD_CLOSENESS_ADMITTED",
+    "HISTORY_DOWNPLAYED",
+    "DEVON_ANSWERS_HISTORY"
+  ],
+  "entry_scene_id": "k01",
+  "scenes": [
+    {
+      "id": "k01",
+      "title": "K01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k01_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai was good at tables."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Not the furniture. The people."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could sit with Theo and Devon one day, the soccer guys the next, chemistry after that, and nobody acted like he'd switched teams. Nobody saved him a seat, either, but nobody had to. There was always one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k01_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was useful. Kai liked knowing where he could land. Who wanted another person at the table. Who was already full. Who'd make room without making it feel like charity."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At the back tables Monday, "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " was halfway through a story Kai had missed. Theo was loud and friendly and would've invited a substitute teacher to sit down. "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " sat across from him, peeling the label off a water bottle in one long strip."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k01_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo waved Kai in before Kai had technically stopped walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai sat. “What happened?”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo restarted from somewhere that was definitely not the beginning."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k01_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon said almost nothing. That was normal now. Years ago it wouldn't have been. Years ago, when he and Kai were little kids and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "pretty much always together"
+                },
+                {
+                  "style": "normal",
+                  "text": ", Devon would've been the one talking over Theo."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai noticed that thought. He didn't usually think about back then, and a lunch table was a weird place to start."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k01_t05",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He decided Theo's story was safer, and laughed at the next part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k01_ca",
+          "label": "A",
+          "text": "Jump into Theo’s story.",
+          "set": [
+            "CURRENT_GROUP_FOCUS"
+          ],
+          "next": "k01_a"
+        },
+        {
+          "id": "k01_cb",
+          "label": "B",
+          "text": "Ask Devon, “You alive over there?”",
+          "set": [
+            "DEVON_PINGED"
+          ],
+          "next": "k01_b"
+        }
+      ]
+    },
+    {
+      "id": "k01_a",
+      "title": "K01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k01_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo launched back in."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai caught the missing pieces fast enough. He was good at that too. You could drop him into any story halfway and he'd land on his feet."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k02"
+    },
+    {
+      "id": "k01_b",
+      "title": "K01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k01_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You alive over there?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked up from the label."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Barely."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. Checking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon smiled once. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Tiny."
+                },
+                {
+                  "style": "normal",
+                  "text": " It was more than the two of them usually said straight to each other anymore."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked back at Theo before anybody at the table could make that into something."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k02"
+    },
+    {
+      "id": "k02",
+      "title": "K02 — The old stuff",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k02_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After lunch, Kai passed the side doors by the field."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A bike rack sat in the sun. None of the bikes in it were red, and this wasn't the park, and it was still enough to bring the whole thing back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "term",
+                  "text": "Red bike."
+                },
+                {
+                  "style": "normal",
+                  "text": " Bad hill. The two of them were little. Devon yelling at him to use both brakes. Kai yelling back that one was plenty, mostly because only one of them worked."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k02_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One hadn't been plenty. There'd been a bush at the bottom. He still had a scar on his knee shaped like a comma."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai smiled before he could stop it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That part of his life didn't feel sad."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He and Devon had gotten older, the groups had shifted around, and the bike stuff had just stopped coming up. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It was just kept."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k02_t03",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Like a file he never opened and somehow never deleted, sitting there taking up almost no space."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k02_ca",
+          "label": "A",
+          "text": "Let the memory go.",
+          "set": [
+            "OLD_MEMORY_POCKETED"
+          ],
+          "next": "k02_a"
+        },
+        {
+          "id": "k02_cb",
+          "label": "B",
+          "text": "Text Devon: `one brake was enough`",
+          "set": [
+            "OLD_MEMORY_TESTED"
+          ],
+          "next": "k02_b"
+        },
+        {
+          "id": "k02_cc",
+          "label": "C",
+          "text": "If he pinged Devon at lunch, send only: `red bike`",
+          "requires": {
+            "all": [
+              "DEVON_PINGED"
+            ]
+          },
+          "set": [
+            "RED_BIKE_PING"
+          ],
+          "next": "k02_c"
+        }
+      ]
+    },
+    {
+      "id": "k02_a",
+      "title": "K02 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k02_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai kept walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People changed. Groups changed. That was normal, and Kai was better at normal than most people he knew."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k03"
+    },
+    {
+      "id": "k02_b",
+      "title": "K02 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k02_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "one brake was enough"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He stared at it. Then deleted it, one letter at a time, which took longer than typing it had."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nope. Too much for a Monday hallway memory. Way too much. What was Devon supposed to do with that, out of nowhere, after all this time?"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k03"
+    },
+    {
+      "id": "k02_c",
+      "title": "K02 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k02_c_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "red bike"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sent. No explanation. Either Devon would get it or he wouldn't."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Three dots showed up under it. Then they went away."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "absolutely not"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k02_c_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai laughed out loud in the hallway, and a kid he didn't know looked over, and he didn't care."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. Devon had gotten it in two words. So "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "it was still there for him too"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k03"
+    },
+    {
+      "id": "k03",
+      "title": "K03 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k03_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai was passing the vending machines when "
+                },
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " showed up beside one with both hands on the glass."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY was a small reddish-brown talking squirrel who'd been around Alder Ridge so long that nobody bothered treating the talking part as unusual. No clothes, small things in fur pockets, and right now he was studying one packet of "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " with the focus of a hostage negotiator."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k03_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t ask."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Still no."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed through the glass."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If those fall, do you think they’ll break?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You sure?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k03_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They’re crackers."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY thought about that."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They break all the time."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai crouched. The packet was tilted badly against the spiral, hanging by one corner."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is actually fair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY watched him look the machine over."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You’re good at "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "guessing"
+                },
+                {
+                  "style": "normal",
+                  "text": " stuff."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k03_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai stood up."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sounded insulting."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It wasn’t."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Somehow worse. Kai thought of what he did as "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "reading things"
+                },
+                {
+                  "style": "normal",
+                  "text": ", a room or a table or, fine, a vending machine."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k03_t05",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY had just called it guessing, like that was the same, and he'd obviously meant it as a compliment."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k03_ca",
+          "label": "A",
+          "text": "Tell YY the crackers will probably survive.",
+          "set": [
+            "YY_GUESS_GIVEN"
+          ],
+          "next": "k03_a"
+        },
+        {
+          "id": "k03_cb",
+          "label": "B",
+          "text": "“Ask somebody who cares more about crackers.”",
+          "set": [
+            "YY_REDIRECTED"
+          ],
+          "next": "k03_b"
+        }
+      ]
+    },
+    {
+      "id": "k03_a",
+      "title": "K03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k03_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They’ll probably survive."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY nodded right away."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You know I’m guessing."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "completely reassured anyway"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai respected the efficiency. Most people needed a lot more than a guess to feel that good."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k04"
+    },
+    {
+      "id": "k03_b",
+      "title": "K03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k03_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ask somebody who cares more about "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked offended."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I care."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Exactly."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody cared more about those crackers than YY did, so YY already had his expert. Kai kept walking. Behind him, YY went back to the glass like Kai had never been there."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k04"
+    },
+    {
+      "id": "k04",
+      "title": "K04 — Wednesday, before Bus 17",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k04_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The school had changed the bus routes that week, and "
+                },
+                {
+                  "style": "term",
+                  "text": "Bus 17"
+                },
+                {
+                  "style": "normal",
+                  "text": " put together people who didn't usually ride in the same combination."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai clocked that before he got on. "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": ". "
+                },
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": ", right behind him in line. "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " already farther back."
+                }
+              ]
+            }
+          ],
+          "background": "school_field"
+        },
+        {
+          "id": "k04_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai could read a bus in about two seconds. Who was saving a seat but pretending not to. Who was hoping somebody would wave them over. Who'd already decided where they belonged and was just waiting for the bus to agree."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Usually that made life easier. Find the clean opening. Take it. No awkwardness for anybody."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Theo saw him."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yo, Kai. Back here."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k04_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Of course. Theo invited people the way other people said hi. He slapped "
+                },
+                {
+                  "style": "term",
+                  "text": "the seat beside him"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the one with his bag on it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai started toward him. Then saw Ellie slow down near the same cluster, one hand on a seat back. She'd been heading for that spot. He could tell from where her feet were pointed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "One invitation. One short row. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Two people arriving."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k04_t04",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The room had changed while he was still reading it, which almost never happened to him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k04_ca",
+          "label": "A",
+          "text": "Head toward Theo immediately.",
+          "set": [
+            "THEO_INVITE_ACCEPTED"
+          ],
+          "next": "k04_a"
+        },
+        {
+          "id": "k04_cb",
+          "label": "B",
+          "text": "Slow down and check who is already trying to sit there.",
+          "set": [
+            "ROOM_CHECKED"
+          ],
+          "next": "k04_b"
+        }
+      ]
+    },
+    {
+      "id": "k04_a",
+      "title": "K04 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k04_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai headed back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo had called him. Simple."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Ellie hesitated, right at the row he was walking toward."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Less simple."
+                },
+                {
+                  "style": "normal",
+                  "text": " If he sat down now, he'd be sitting in the seat she'd wanted. Kai felt the simple version leave."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k05"
+    },
+    {
+      "id": "k04_b",
+      "title": "K04 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k04_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai slowed half a step."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie was aiming at the same spot Theo had just offered him. Not many seats left back there, either."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. Not impossible. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Just not automatic anymore"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and Kai was used to automatic."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k05"
+    },
+    {
+      "id": "k05",
+      "title": "K05 — Ellie",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k05_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo was already moving bags. Or trying to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai could tell from his face that he hadn't meant to push Ellie out. That was obvious. Theo didn't have a face for meaning things. He'd seen Kai, he'd yelled, and that had been the entire plan."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai also knew meaning well wasn't the part that decided where everybody actually sat. Theo could be as nice as he wanted and Ellie could still end up without a seat back here."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k05_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Kai acted like Theo's invitation settled it, he'd make it worse."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd spent enough time moving between groups to know the exact second an easy thing was about to turn into "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "A Situation"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and this was about four seconds before that second."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k05_t03",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He sits down, Ellie gets left standing, everybody pretends they didn't see it, and it's weird for a week."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k05_ca",
+          "label": "A",
+          "text": "Ask Ellie, “You taking that?”",
+          "set": [
+            "ELLIE_ASKED"
+          ],
+          "next": "k05_a"
+        },
+        {
+          "id": "k05_cb",
+          "label": "B",
+          "text": "Wait and let Theo sort it out.",
+          "set": [
+            "THEO_SORTS_SEAT"
+          ],
+          "next": "k05_b"
+        },
+        {
+          "id": "k05_cc",
+          "label": "C",
+          "text": "Offer the farther seat instead.",
+          "requires": {
+            "all": [
+              "ROOM_CHECKED"
+            ]
+          },
+          "set": [
+            "KAI_TAKES_LESS_DESIRABLE_SEAT"
+          ],
+          "next": "k05_c"
+        }
+      ]
+    },
+    {
+      "id": "k05_a",
+      "title": "K05 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k05_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You taking that?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at the seat. Then Theo."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Cool."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not an answer. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Still useful."
+                },
+                {
+                  "style": "normal",
+                  "text": " At least the question was out in the air now where Theo could hear it, and Theo couldn't act like there was only one person who wanted that seat."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k06"
+    },
+    {
+      "id": "k05_b",
+      "title": "K05 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k05_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai stopped in the aisle."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo moved one bag. Then another. Devon shifted. Somebody else shifted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The bus turned into "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "furniture Tetris"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Kai stayed out of it and waited for a shape to open up."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k06"
+    },
+    {
+      "id": "k05_c",
+      "title": "K05 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k05_c_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I’ll take that one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You sure?"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai moved farther in, to "
+                },
+                {
+                  "style": "term",
+                  "text": "the seat with the wheel hump under it"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k05_c_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A worse seat cost him almost nothing. He could talk to anybody from anywhere. And now the good spot was open, and nobody'd had to make a speech about it. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Good trade."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k06"
+    },
+    {
+      "id": "k06",
+      "title": "K06 — Devon",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k06_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Kai actually looked at Devon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not saw him. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Looked."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For half a second both of them stopped doing the current-school version of themselves, the quiet one and the easy one."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai remembered scraped knees. A park path. "
+                },
+                {
+                  "style": "term",
+                  "text": "A red bike"
+                },
+                {
+                  "style": "normal",
+                  "text": " somebody's older cousin had painted badly, with drips."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k06_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon remembered something too. Kai could tell."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the strange part. Most people at Alder Ridge knew "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Kai-now"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Easy in a room, always somewhere, never stuck on the outside of anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon knew Kai from before any of that mattered. From when Kai was the kid who crashed a bike and cried about a bush."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k06_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody else on this bus had ever met that kid. Devon could introduce him "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "in one sentence"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Kai didn't love how visible that felt."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k06_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He could feel it on his neck."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k06_ca",
+          "label": "A",
+          "text": "Nod like this is normal.",
+          "set": [
+            "DEVON_ACKNOWLEDGED"
+          ],
+          "next": "k06_a"
+        },
+        {
+          "id": "k06_cb",
+          "label": "B",
+          "text": "Let Devon make the first move.",
+          "set": [
+            "DEVON_FIRST_MOVE"
+          ],
+          "next": "k06_b"
+        },
+        {
+          "id": "k06_cc",
+          "label": "C",
+          "text": "“You still owe me twelve dollars.”",
+          "requires": {
+            "all": [
+              "RED_BIKE_PING"
+            ]
+          },
+          "set": [
+            "OLD_JOKE_OPENED"
+          ],
+          "next": "k06_c"
+        }
+      ]
+    },
+    {
+      "id": "k06_a",
+      "title": "K06 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k06_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai nodded."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon nodded back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Easy. Almost. A nod between two guys who sat at the same table sometimes shouldn't have felt like anything, and this one had. The "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "almost"
+                },
+                {
+                  "style": "normal",
+                  "text": " was the interesting part, and Kai wasn't going to poke it on a bus."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k07"
+    },
+    {
+      "id": "k06_b",
+      "title": "K06 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k06_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked away first, out the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Devon wanted to open the old-friend door, Devon could open it. Kai was completely fine either way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Obviously."
+                },
+                {
+                  "style": "normal",
+                  "text": " That was why he was staring so hard at nothing out the window."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k07"
+    },
+    {
+      "id": "k06_c",
+      "title": "K06 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k06_c_t01a",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You still owe me "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "twelve dollars"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You still think that was twelve?"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k06_c_t01b",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked between them."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What was twelve dollars?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It was an old argument from when they were kids. Now Theo wanted the whole story, and the whole story came from a part of Kai's life nobody here had seen. Kai immediately regretted being interesting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k07"
+    },
+    {
+      "id": "k07",
+      "title": "K07 — The red bike",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k07_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Somehow the conversation got to "
+                },
+                {
+                  "style": "term",
+                  "text": "the red bike"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It always did, if he and Devon talked long enough. Theo had never heard it, which meant they were about to tell the whole thing from the top."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon said Kai had tried to ride down the hill with one working brake."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai objected."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It worked."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You hit a bush."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k07_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After it worked."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not how working works."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo was delighted. Ellie was listening."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai could feel the group recalibrating him, everybody quietly fixing the picture of him they'd had in their heads. Not in a bad way. Just:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Oh. You two were like that."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k07_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He usually liked knowing what version of himself a room was looking at. This one was little-kid Kai, the one with one brake and no plan. That version belonged partly to Devon, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Devon was the one telling it"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k07_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Harder to control the size of a story when somebody else was holding it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k07_ca",
+          "label": "A",
+          "text": "Keep it light. “We knew each other when we were little.”",
+          "set": [
+            "HISTORY_KEPT_SMALL"
+          ],
+          "next": "k07_a"
+        },
+        {
+          "id": "k07_cb",
+          "label": "B",
+          "text": "Tell the whole bike story.",
+          "set": [
+            "HISTORY_SHARED"
+          ],
+          "next": "k07_b"
+        },
+        {
+          "id": "k07_cc",
+          "label": "C",
+          "text": "Ask Devon, “You remember the park by the creek?”",
+          "requires": {
+            "any": [
+              "DEVON_ACKNOWLEDGED",
+              "OLD_JOKE_OPENED"
+            ]
+          },
+          "set": [
+            "OLDER_MEMORY_OPENED"
+          ],
+          "next": "k07_c"
+        }
+      ]
+    },
+    {
+      "id": "k07_a",
+      "title": "K07 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k07_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "We knew each other when we were little."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked disappointed."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s it?"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yep."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It wasn't it. There was a lot more than that. But Theo didn't need "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the whole archive"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Nobody did, and Kai had decided that a long time ago without ever deciding it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k08"
+    },
+    {
+      "id": "k07_b",
+      "title": "K07 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k07_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai told the story."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon corrected him three times. Kai corrected Devon four."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end nobody knew whose version was true, and the bush had gotten bigger."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That felt right. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "It was how they used to tell it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k08"
+    },
+    {
+      "id": "k07_c",
+      "title": "K07 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "k07_c_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You remember the park by the creek?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon's face changed."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "One syllable."
+                },
+                {
+                  "style": "normal",
+                  "text": " But he'd said it quieter than everything else, like the creek was still a real place to him too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked out the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was more answer than he'd expected. He'd asked for it, and it still got him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k08"
+    },
+    {
+      "id": "k08",
+      "title": "K08 — After the bus",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "k08_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At home, Kai opened his phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Three group chats. Homework. Friday plans. Theo continuing the bike story, because apparently one bad childhood decision now counted as public property."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai could answer all three without thinking. He was good at keeping social threads alive. He could do it while eating."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he saw Devon's name lower down."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k08_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No new message. Devon hadn't texted after the bus. Neither had Kai."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai stared at it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He didn't want to suddenly act like they'd secretly been best friends this whole time. They hadn't. That'd be fake."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He also didn't want to flatten the bus into nothing, like that look and the bike story had just been a funny ten minutes. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "That'd be fake too."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k08_t03",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai liked having options."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k08_t04",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This one didn't come with a clean one, which was rare enough that he noticed it, and then noticed himself noticing, and put the phone down."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k08_ca",
+          "label": "A",
+          "text": "Send Devon a stupid callback.",
+          "set": [
+            "DEVON_TEXTED"
+          ],
+          "next": "k08_a"
+        },
+        {
+          "id": "k08_cb",
+          "label": "B",
+          "text": "Leave it alone. The bus was enough.",
+          "set": [
+            "BUS_MEMORY_LEFT"
+          ],
+          "next": "k08_b"
+        },
+        {
+          "id": "k08_cc",
+          "label": "C",
+          "text": "Send an old place name with no explanation.",
+          "requires": {
+            "all": [
+              "OLDER_MEMORY_OPENED"
+            ]
+          },
+          "set": [
+            "PLACE_NAME_SENT"
+          ],
+          "next": "k08_c"
+        }
+      ]
+    },
+    {
+      "id": "k08_a",
+      "title": "K08 — branch A",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "k08_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai typed:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "one brake was enough"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sent."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon replied:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "objectively false"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai smiled at the phone like an idiot."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k09"
+    },
+    {
+      "id": "k08_b",
+      "title": "K08 — branch B",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "k08_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai locked the phone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not every real thing needed follow-up. He believed that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Mostly."
+                },
+                {
+                  "style": "normal",
+                  "text": " He picked the phone back up once and put it down again and called that believing it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k09"
+    },
+    {
+      "id": "k08_c",
+      "title": "K08 — branch C",
+      "background": "family_room",
+      "turns": [
+        {
+          "id": "k08_c_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai typed the park name."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing else."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon replied a minute later:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "wow"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai stared."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then:"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "yeah"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k08_c_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So Devon still knew the name, and it still did something to him too. Enough. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "More than enough"
+                },
+                {
+                  "style": "normal",
+                  "text": ", honestly, and he wasn't going to push it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k09"
+    },
+    {
+      "id": "k09",
+      "title": "K09 — Thursday",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k09_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "theo"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At lunch Thursday, "
+                },
+                {
+                  "style": "character",
+                  "text": "Theo"
+                },
+                {
+                  "style": "normal",
+                  "text": " was still telling people about the bike."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai had underestimated how much entertainment value one bad childhood decision could produce. Theo was getting better at it, too, which was alarming."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " was nearby."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k09_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The whole thing felt less exposed than yesterday. Not normal. Just less like Kai had handed the room something private without picking to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then somebody asked:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wait, were you guys best friends?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked at Devon."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k09_t03",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There was no answer that was both completely accurate and socially invisible. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Yes"
+                },
+                {
+                  "style": "normal",
+                  "text": " would turn into ten more questions. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "No"
+                },
+                {
+                  "style": "normal",
+                  "text": " "
+                },
+                {
+                  "style": "danger",
+                  "text": "would be a lie"
+                },
+                {
+                  "style": "normal",
+                  "text": ", with Devon sitting right there to hear it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k09_t04",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Annoying. He usually had one of those in his pocket."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k09_ca",
+          "label": "A",
+          "text": "“When we were little? Yeah, kind of.”",
+          "set": [
+            "OLD_CLOSENESS_ADMITTED"
+          ],
+          "next": "k09_a"
+        },
+        {
+          "id": "k09_cb",
+          "label": "B",
+          "text": "“We just knew each other forever.”",
+          "set": [
+            "HISTORY_DOWNPLAYED"
+          ],
+          "next": "k09_b"
+        },
+        {
+          "id": "k09_cc",
+          "label": "C",
+          "text": "Let Devon answer.",
+          "requires": {
+            "any": [
+              "DEVON_TEXTED",
+              "PLACE_NAME_SENT"
+            ]
+          },
+          "set": [
+            "DEVON_ANSWERS_HISTORY"
+          ],
+          "next": "k09_c"
+        }
+      ]
+    },
+    {
+      "id": "k09_a",
+      "title": "K09 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k09_a_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "When we were little? Yeah, kind of."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked over. Didn't correct him. Didn't add anything, either, which from Devon was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "basically agreeing"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked back at his food before anybody could turn it into a documentary."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k10"
+    },
+    {
+      "id": "k09_b",
+      "title": "K09 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k09_b_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "We just knew each other forever."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "True. Not the whole thing. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Forever"
+                },
+                {
+                  "style": "normal",
+                  "text": " covered the bike and the creek without anybody having to look at them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai had always been good at answers that controlled the size of the next question. This one made the next question small."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k10"
+    },
+    {
+      "id": "k09_c",
+      "title": "K09 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "k09_c_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked at Devon."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You answer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon gave him a look."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then:"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "We were pretty close."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon had said it out loud, in front of everybody, like it was no big deal. Kai felt relieved. Also exposed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k09_c_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great combination. He ate a chip about it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "k10"
+    },
+    {
+      "id": "k10",
+      "title": "K10 — Where does Kai sit now?",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k10_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "After school, the group split near the doors."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo went one way. Two other people went another. Devon was farther ahead, walking alone."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai could go with any of them. That was normal. He'd always liked that he could move between groups without making it dramatic."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing this week had changed that."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k10_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What had changed was a quieter assumption underneath it. Kai had treated being flexible like proof that nothing owned enough of him to pull. He'd figured he could sit anywhere because no one place had much of a hold on him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Turned out that wasn't true. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Some old things still had weight."
+                },
+                {
+                  "style": "normal",
+                  "text": " A bike. A park. A kid yelling at him about brakes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k10_t03",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They didn't have to be his whole direction. They were just there, and he could feel them, and he couldn't have said that on Monday."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "k10_ca",
+          "label": "A",
+          "text": "Catch up with Devon.",
+          "next": "k10_end_catch_up"
+        },
+        {
+          "id": "k10_cb",
+          "label": "B",
+          "text": "Go with the current group and leave the old memory alone.",
+          "next": "k10_end_still_flexible"
+        },
+        {
+          "id": "k10_cc",
+          "label": "C",
+          "text": "Call after Devon: “One brake.”",
+          "requires": {
+            "any": [
+              "DEVON_TEXTED",
+              "OLD_CLOSENESS_ADMITTED"
+            ]
+          },
+          "next": "k10_end_callback"
+        },
+        {
+          "id": "k10_cd",
+          "label": "D",
+          "text": "Keep an old memory without turning it into a whole new friendship.",
+          "requires": {
+            "any": [
+              "PLACE_NAME_SENT",
+              "BUS_MEMORY_LEFT"
+            ]
+          },
+          "next": "k10_end_keep_it"
+        }
+      ]
+    },
+    {
+      "id": "k10_end_catch_up",
+      "title": "Ending — Catch Up",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k10_end_catch_up_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai caught up with Devon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked over."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What?"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You ran over here for nothing?"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I walked fast."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was running."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai shoved him lightly."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k10_end_catch_up_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They kept going. No reunion speech. No declaration. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Just walking the same direction for a while."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CATCH_UP"
+    },
+    {
+      "id": "k10_end_still_flexible",
+      "title": "Ending — Still Flexible",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k10_end_still_flexible_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai went with Theo and the others."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He laughed before they hit the corner."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon went the other way."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The bike story was still true"
+                },
+                {
+                  "style": "normal",
+                  "text": " whether or not Kai walked home next to it. Kai didn't have to pick between who he was now and caring about somebody from before. That would've been a stupid rule, and he didn't make stupid rules. He made good ones and then broke them selectively."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "STILL_FLEXIBLE"
+    },
+    {
+      "id": "k10_end_callback",
+      "title": "Ending — Callback",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k10_end_callback_t01",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon was halfway down the hall."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai called:"
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "One brake."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon turned."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon kept walking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k10_end_callback_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For half a second the hallway had the old park in it too. Then it was school again, and that was fine, because the park was still somewhere."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CALLBACK"
+    },
+    {
+      "id": "k10_end_keep_it",
+      "title": "Ending — Keep It",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "k10_end_keep_it_t01",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai didn't text Devon again. Didn't chase him down. Didn't turn the bus into a reunion."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He also didn't pretend the memory was nothing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He kept the bike and the creek and the kid yelling at him to slow down, all of it, in the file he never opened and never deleted. Except he'd opened it this week, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "it had all still been in there"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k10_end_keep_it_t02",
+          "portraits": {
+            "left": "kai",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He was good at moving between places. Every place still counted after he left it, the park as much as any lunch table. He'd just never checked before."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "KEEP_IT"
+    }
+  ]
+}

@@ -1,0 +1,3438 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C04",
+  "pov": "sophie",
+  "title": "Alder Ridge — Week 1: Sophie Mercer",
+  "speakers": {
+    "sophie": {
+      "name": "Sophie",
+      "portrait": "sophie"
+    },
+    "maya": {
+      "name": "Maya",
+      "portrait": "maya"
+    },
+    "naomi": {
+      "name": "Naomi",
+      "portrait": "naomi"
+    },
+    "ellie": {
+      "name": "Ellie",
+      "portrait": "ellie"
+    },
+    "lucas": {
+      "name": "Lucas",
+      "portrait": "lucas"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "PAIRING_NOTED",
+    "COMMON_KNOWLEDGE_ASSUMED",
+    "SOCIAL_READ_CONFIDENT",
+    "DIRECT_CHECK_SUGGESTED",
+    "COMMENT_DROPPED",
+    "COMMENT_EXPLAINED",
+    "MAYA_CHECKED_AFTER_COMMENT",
+    "NAOMI_NOT_CHASED",
+    "NAOMI_QUALIFIED",
+    "DRIFT_QUALIFIED",
+    "KNOWLEDGE_LIMIT_STATED",
+    "QUESTION_REDIRECTED",
+    "YY_CORRECTION_ACCEPTED",
+    "YY_CORRECTION_MINIMIZED",
+    "YY_SEQUENCE_CHECKED",
+    "PROJECT_ONLY_ASKED",
+    "SPACE_GIVEN",
+    "COMMENT_BOUNDARY_ASKED",
+    "IMPROVEMENT_INFERRED",
+    "PRESENTATION_ONLY",
+    "MAYA_ASKED_DIRECTLY",
+    "QUALIFIED_READ",
+    "SEND_IT_BACK",
+    "FACT_ONLY_REPLY"
+  ],
+  "entry_scene_id": "s01",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "S01 — Monday advisory",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s01_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Sophie"
+                },
+                {
+                  "style": "normal",
+                  "text": " usually knew something was weird before anybody said it was weird."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not psychic. She just paid attention. Who'd stopped sitting together. Who'd suddenly started. Who was mad but doing the voice where they weren't. Who was acting normal so carefully "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "you could see the seams"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s01_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful stuff. Sophie moved between a lot of lunch tables, and she'd sat at enough of them to know most ran on exactly this kind of information. Who was in, who was out, who was about to be. And the person who noticed first was handy to have around, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "so she usually got to stay"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So when Ms. Alvarez put the partner list for Thursday's presentations on the screen—"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Maya Ortiz + Naomi Reyes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s01_t03",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "—and both of them looked down at almost the same second, Sophie caught it from three rows back with her pen still in her mouth."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They used to be together constantly. Same table, same jokes, same walk to the bus. Now they weren't, and hadn't been for a while. No big fight that anybody had heard about. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "They'd just stopped"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and now they had to stand in front of the class together on Thursday."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s01_t04",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie didn't know why they'd stopped. But the stopping itself? She was pretty sure everybody at least knew "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "that"
+                },
+                {
+                  "style": "normal",
+                  "text": " part."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s01_ca",
+          "label": "A",
+          "text": "Keep the observation to herself.",
+          "set": [
+            "PAIRING_NOTED"
+          ],
+          "next": "s01_a"
+        },
+        {
+          "id": "s01_cb",
+          "label": "B",
+          "text": "Decide the awkwardness is probably obvious to everyone.",
+          "set": [
+            "COMMON_KNOWLEDGE_ASSUMED"
+          ],
+          "next": "s01_b"
+        }
+      ]
+    },
+    {
+      "id": "s01_a",
+      "title": "S01 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s01_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Interesting. Not necessarily her business."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Both could be true. She could notice a thing and still not do anything with it. Sophie took the pen out of her mouth and wrote down the due date instead."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s02"
+    },
+    {
+      "id": "s01_b",
+      "title": "S01 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s01_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Sophie had caught it that fast, other people had too. So if it ever came up, saying it out loud "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "wouldn't be gossip"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Gossip was telling people something they didn't already know. This was more like saying it was raining."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably. She didn't check the definition."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s02"
+    },
+    {
+      "id": "s02",
+      "title": "S02 — Why people ask Sophie",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s02_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Between classes, someone she half knew stopped her at the water fountain, already looking worried."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you think she’s mad at me?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie followed their eyes down the hall."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How do you know?"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She talked to you ten minutes ago."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That doesn’t mean she’s not mad."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s02_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She also gave you "
+                },
+                {
+                  "style": "term",
+                  "text": "half her chips"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A pause."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Oh."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People who were mad at you didn't hand over half their chips. Sophie had never seen it happen once."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s02_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This happened a lot. People asked Sophie because she usually knew what was going on, and she liked that. Not because she needed to be the middle of everything. Because knowing where she stood, and where everybody else stood, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "made rooms easy to walk into"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It made her easy to place, too. Sophie was the one who knew stuff, so there was always a reason for her to be at the table, any table."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s02_t04",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie didn't think about that part much. It was just there, like "
+                },
+                {
+                  "style": "term",
+                  "text": "the floor"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and you didn't think about the floor until somebody moved it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s02_ca",
+          "label": "A",
+          "text": "Enjoy being right.",
+          "set": [
+            "SOCIAL_READ_CONFIDENT"
+          ],
+          "next": "s02_a"
+        },
+        {
+          "id": "s02_cb",
+          "label": "B",
+          "text": "Add, “Ask her if you actually need to know.”",
+          "set": [
+            "DIRECT_CHECK_SUGGESTED"
+          ],
+          "next": "s02_b"
+        }
+      ]
+    },
+    {
+      "id": "s02_a",
+      "title": "S02 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s02_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid walked off looking about ten pounds lighter. One social emergency prevented before the bell."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You're welcome, Alder Ridge."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s03"
+    },
+    {
+      "id": "s02_b",
+      "title": "S02 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s02_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Just ask her."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s awkward."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Less awkward than asking me."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid made a face, but didn't argue."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie had a point. Again. She was aware she thought that about herself a lot, and she was fine with it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s03"
+    },
+    {
+      "id": "s03",
+      "title": "S03 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s03_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie sat with "
+                },
+                {
+                  "style": "character",
+                  "text": "Maya"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "character",
+                  "text": "Lucas"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was the usual table. "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " was one table over, near enough that the two tables shared a trash can."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya had been acting completely normal since advisory. Too normal, maybe. She'd asked about the reading twice, like she hadn't heard the answer the first time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s03_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie looked at Naomi, then back at Maya, and said the thing that was sitting right there. It didn't feel like a secret. Anybody with eyes could see those two had drifted."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I honestly didn’t expect you two to get paired."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked down. Same look-down as in advisory."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At the next table, Naomi turned, a little."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s03_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie caught it "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one full second too late"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She'd said it at normal lunch volume, and one table over wasn't far. Naomi had heard at least part of that. You could tell from the angle of her shoulder. Which part, Sophie had no idea."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "“It’s fine,” Maya said."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I didn’t mean anything."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s03_t04",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie hadn't meant anything. True."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s03_t05",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Also a useless defense once a sentence was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "already loose in the room"
+                },
+                {
+                  "style": "normal",
+                  "text": " and both of the people it was about had picked it up."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s03_ca",
+          "label": "A",
+          "text": "Change the subject immediately.",
+          "set": [
+            "COMMENT_DROPPED"
+          ],
+          "next": "s03_a"
+        },
+        {
+          "id": "s03_cb",
+          "label": "B",
+          "text": "Explain: “I just meant you two don’t hang out much anymore.”",
+          "set": [
+            "COMMENT_EXPLAINED"
+          ],
+          "next": "s03_b"
+        },
+        {
+          "id": "s03_cc",
+          "label": "C",
+          "text": "Ask Maya quietly, “Was that rude?”",
+          "requires": {
+            "all": [
+              "DIRECT_CHECK_SUGGESTED"
+            ]
+          },
+          "set": [
+            "MAYA_CHECKED_AFTER_COMMENT"
+          ],
+          "next": "s03_c"
+        }
+      ]
+    },
+    {
+      "id": "s03_a",
+      "title": "S03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s03_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So. Cafeteria pizza."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was subtle."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Thank you."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It wasn’t a compliment."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Lucas picked up a slice anyway, which helped. It gave everybody something else to look at."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s04"
+    },
+    {
+      "id": "s03_b",
+      "title": "S03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s03_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I just meant you two don’t really hang out anymore."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie heard it after it was out. The first version had been about a partner list. This version was about their actual friendship, out loud, with Naomi one table away. She'd made the comment "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "bigger while trying to make it smaller"
+                },
+                {
+                  "style": "normal",
+                  "text": ". She'd done that before. She kept doing that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Right. Excellent repair."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s04"
+    },
+    {
+      "id": "s03_c",
+      "title": "S03 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s03_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, at the trash can, Sophie asked quietly, “Was that rude?”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya shrugged. “Not really.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie hated "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "not really."
+                },
+                {
+                  "style": "normal",
+                  "text": " It sat somewhere between yes and no and wouldn't pick. It didn't close. It stayed open in your head like a tab you couldn't find."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s04"
+    },
+    {
+      "id": "s04",
+      "title": "S04 — What did Naomi hear?",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s04_t01",
+          "portraits": {
+            "left": "naomi",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Sophie saw "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " across the cafeteria, laughing at something "
+                },
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": " said."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No glare. No confrontation. Nothing. If Naomi was upset about lunch, it wasn't showing from here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie could leave it. The problem was she didn't know how much Naomi had heard. Maybe only the pairing comment. Maybe enough to think Sophie knew some secret reason for the drift and was passing it around the lunch table."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s04_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She didn't know any reason. She had a very strong read on the fact that they'd drifted and nothing at all on why, and she'd only just noticed those were "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "two different amounts of knowing"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Usually she could walk through a room with a decent sense of where everybody stood."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s04_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This one had a "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "blind spot"
+                },
+                {
+                  "style": "normal",
+                  "text": " in it, right where Naomi was standing, and she liked that a lot less than she'd have admitted to anyone."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s04_ca",
+          "label": "A",
+          "text": "Let it go unless Naomi asks.",
+          "set": [
+            "NAOMI_NOT_CHASED"
+          ],
+          "next": "s04_a"
+        },
+        {
+          "id": "s04_cb",
+          "label": "B",
+          "text": "Tell Naomi, “I wasn’t saying anything happened.”",
+          "set": [
+            "NAOMI_QUALIFIED"
+          ],
+          "next": "s04_b"
+        }
+      ]
+    },
+    {
+      "id": "s04_a",
+      "title": "S04 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s04_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Running after Naomi to explain one comment could turn into a much bigger comment. Then there'd be two things to explain."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No thanks. Sophie finished her drink."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s05"
+    },
+    {
+      "id": "s04_b",
+      "title": "S04 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s04_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I wasn’t saying anything happened."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Naomi looked at her."
+                }
+              ]
+            },
+            {
+              "speaker": "naomi",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Totally fine."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably. Naomi had said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I know"
+                },
+                {
+                  "style": "normal",
+                  "text": " the way people said it when they were still deciding whether they believed you."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s05"
+    },
+    {
+      "id": "s05",
+      "title": "S05 — Tuesday",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s05_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The next day, someone caught Sophie on the stairs."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So what happened with Maya and Naomi?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie stopped with one foot on the next step."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What do you mean?"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You said you didn’t expect them to get paired."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s05_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There it was. However it had gotten around, one sentence at one lunch had turned into a source overnight, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "it had her name on it"
+                },
+                {
+                  "style": "normal",
+                  "text": ". This kid figured Sophie knew the whole story, because Sophie usually did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie could answer with what she knew. Which wasn't much. They'd drifted. That was it. That felt strange in her mouth."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s05_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "People didn't come to Sophie for "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "not much,"
+                },
+                {
+                  "style": "normal",
+                  "text": " and she had no idea what her face did when she had nothing to hand over."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s05_ca",
+          "label": "A",
+          "text": "“Nothing happened that I know of. They just drifted.”",
+          "set": [
+            "DRIFT_QUALIFIED"
+          ],
+          "next": "s05_a"
+        },
+        {
+          "id": "s05_cb",
+          "label": "B",
+          "text": "“I don't know. I just noticed they don't hang out much.”",
+          "set": [
+            "KNOWLEDGE_LIMIT_STATED"
+          ],
+          "next": "s05_b"
+        },
+        {
+          "id": "s05_cc",
+          "label": "C",
+          "text": "“Ask them.”",
+          "requires": {
+            "all": [
+              "DIRECT_CHECK_SUGGESTED"
+            ]
+          },
+          "set": [
+            "QUESTION_REDIRECTED"
+          ],
+          "next": "s05_c"
+        }
+      ]
+    },
+    {
+      "id": "s05_a",
+      "title": "S05 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s05_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing happened that I know of. They just drifted."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd meant "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "there's no story."
+                },
+                {
+                  "style": "normal",
+                  "text": " The other kid nodded like Sophie had confirmed there was one. Sophie watched them nod and couldn't tell what they thought they'd just learned."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not ideal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s06"
+    },
+    {
+      "id": "s05_b",
+      "title": "S05 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s05_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know. I just noticed they don’t hang out much."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The words came out underpowered, like a phone at four percent. She was the one who knew stuff, and she'd just said she didn't. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The words were also true."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie let them stand and went up the stairs, feeling weirdly light and weirdly less useful."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s06"
+    },
+    {
+      "id": "s05_c",
+      "title": "S05 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s05_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ask them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid made a face. “That’s awkward.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie laughed. She'd heard that exact line at the water fountain. Everybody wanted the answer, and nobody wanted to be the one who asked for it. Direct questions were apparently always somebody else's problem."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s06"
+    },
+    {
+      "id": "s06",
+      "title": "S06 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s06_t01",
+          "portraits": {
+            "left": null,
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " was glaring through the vending-machine glass with his whole face."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY was a small reddish-brown talking squirrel who wore no clothes, carried small things in fur pockets, and had been around Alder Ridge long enough that nobody treated him as unusual. Sophie had once watched him spend an entire lunch trying to open a yogurt with his feet. He hadn't asked for help. He hadn't needed to. Everyone had just stepped around him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Today he wanted "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": ". The crackers were stuck sideways behind the glass."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Someone next to Sophie asked what had happened."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie answered on reflex. She'd seen him at the machine earlier. She could see the crackers stuck now. She hadn't watched the part in between, but she had a read, and the read filled it in for her."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He paid twice and the crackers got stuck."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY turned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie stopped. “What?”"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They got stuck first. Then I paid again."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is worse."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid beside Sophie laughed. Sophie did too."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_t04",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "But the correction stuck with her. Same pieces. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Wrong order."
+                },
+                {
+                  "style": "normal",
+                  "text": " In her version the machine had cheated him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "In the real one he'd put more money into a machine he already knew was jammed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_t05",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Different story, and she'd told the wrong one with total confidence to somebody who'd believed her because it was her saying it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s06_ca",
+          "label": "A",
+          "text": "Correct herself out loud. “Okay. Stuck first, then second payment.”",
+          "set": [
+            "YY_CORRECTION_ACCEPTED"
+          ],
+          "next": "s06_a"
+        },
+        {
+          "id": "s06_cb",
+          "label": "B",
+          "text": "Wave it off. “Same basic story.”",
+          "set": [
+            "YY_CORRECTION_MINIMIZED"
+          ],
+          "next": "s06_b"
+        },
+        {
+          "id": "s06_cc",
+          "label": "C",
+          "text": "Ask YY for the exact order.",
+          "requires": {
+            "all": [
+              "KNOWLEDGE_LIMIT_STATED"
+            ]
+          },
+          "set": [
+            "YY_SEQUENCE_CHECKED"
+          ],
+          "next": "s06_c"
+        }
+      ]
+    },
+    {
+      "id": "s06_a",
+      "title": "S06 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s06_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. Stuck first. Then you paid again."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY nodded. “Yeah.”"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That still makes no sense."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I was helping."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It got worse."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_a_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At least they agreed on that. The kid beside her now had the right version, too. YY went back to glaring at the "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s07"
+    },
+    {
+      "id": "s06_b",
+      "title": "S06 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s06_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Same basic story."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked offended."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It kind of is."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It happened different."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Irritatingly fair. He was the one who'd been there. Sophie let him have it. He clearly needed it more."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s07"
+    },
+    {
+      "id": "s06_c",
+      "title": "S06 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s06_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Start over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY counted on his fingers."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Money. Button. Stuck. Money. Button. More stuck."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie nodded slowly."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s06_c_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Order mattered."
+                },
+                {
+                  "style": "normal",
+                  "text": " Swap two steps and you had a different squirrel making a different mistake. It mattered more than she'd expected, and she'd just proven it on herself, in front of a witness, about "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s07"
+    },
+    {
+      "id": "s07",
+      "title": "S07 — Wednesday afternoon",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s07_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie passed "
+                },
+                {
+                  "style": "character",
+                  "text": "Maya"
+                },
+                {
+                  "style": "normal",
+                  "text": " in the hall. Maya had notes for tomorrow's presentation in her hand, the tabbed kind. "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " was farther ahead, close enough to be walking with her, far enough to be just walking near her. Sophie honestly couldn't tell which."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For half a second Sophie almost said:"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So are you guys good now?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s07_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Easy question. Friendly question. Also a question "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "based on absolutely nothing"
+                },
+                {
+                  "style": "normal",
+                  "text": " except two people walking the same direction with the same assignment."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She stopped herself, and the stopping felt weird enough to notice, like catching a door you usually let swing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She was used to filling gaps. When nobody was sure what was going on, Sophie said what was probably going on. Usually that made people comfortable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s07_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sometimes it just filled the gap with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Sophie's version"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and then everybody walked around inside Sophie's version like it was the building."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s07_ca",
+          "label": "A",
+          "text": "Ask Maya only about the presentation.",
+          "set": [
+            "PROJECT_ONLY_ASKED"
+          ],
+          "next": "s07_a"
+        },
+        {
+          "id": "s07_cb",
+          "label": "B",
+          "text": "Say nothing.",
+          "set": [
+            "SPACE_GIVEN"
+          ],
+          "next": "s07_b"
+        },
+        {
+          "id": "s07_cc",
+          "label": "C",
+          "text": "Ask, “Do you want me to stop commenting on you two?”",
+          "requires": {
+            "all": [
+              "MAYA_CHECKED_AFTER_COMMENT"
+            ]
+          },
+          "set": [
+            "COMMENT_BOUNDARY_ASKED"
+          ],
+          "next": "s07_c"
+        }
+      ]
+    },
+    {
+      "id": "s07_a",
+      "title": "S07 — branch A",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s07_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You ready for tomorrow?"
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Simple. Useful. No sequel attached. Nobody was going to stop her on the stairs tomorrow to ask what she'd meant by it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s08"
+    },
+    {
+      "id": "s07_b",
+      "title": "S07 — branch B",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s07_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie kept walking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nothing exploded because she'd left a question unasked. Maya kept walking. Naomi kept walking. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The hallway stayed a hallway."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Interesting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s08"
+    },
+    {
+      "id": "s07_c",
+      "title": "S07 — branch C",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s07_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you want me to stop commenting on you two?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya stared."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is a very specific question."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya almost smiled. “"
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Maybe."
+                },
+                {
+                  "style": "normal",
+                  "text": "”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair. So Monday hadn't been nothing. Sophie could work with maybe when it came with a smile attached."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s08"
+    },
+    {
+      "id": "s08",
+      "title": "S08 — Thursday morning",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s08_t01",
+          "portraits": {
+            "left": "maya",
+            "right": "naomi"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Maya"
+                },
+                {
+                  "style": "normal",
+                  "text": " and "
+                },
+                {
+                  "style": "character",
+                  "text": "Naomi"
+                },
+                {
+                  "style": "normal",
+                  "text": " presented."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They were good. Not "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "good considering everything."
+                },
+                {
+                  "style": "normal",
+                  "text": " Just good. Clean handoffs. One recovery, so smooth Sophie only caught it because she was watching for it. Finished on time."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie felt the interpretation form before the applause did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "They're fixing it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s08_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe. Or maybe two capable people had given a capable presentation because they were capable, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "fixing it"
+                },
+                {
+                  "style": "normal",
+                  "text": " was a part Sophie had added herself. What she'd seen was a few good minutes at the front of a room."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Both could be true. That was the annoying part."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie had spent years getting rewarded for turning what she saw into useful social answers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s08_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She'd never once looked at the seam between those two things, the seeing and the answer, until this week, and it turned out "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the seam was wide"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s08_ca",
+          "label": "A",
+          "text": "Decide the presentation means they're doing better.",
+          "set": [
+            "IMPROVEMENT_INFERRED"
+          ],
+          "next": "s08_a"
+        },
+        {
+          "id": "s08_cb",
+          "label": "B",
+          "text": "Keep the presentation as one fact.",
+          "set": [
+            "PRESENTATION_ONLY"
+          ],
+          "next": "s08_b"
+        },
+        {
+          "id": "s08_cc",
+          "label": "C",
+          "text": "Ask Maya afterward, “How'd that feel?”",
+          "requires": {
+            "any": [
+              "COMMENT_BOUNDARY_ASKED",
+              "DIRECT_CHECK_SUGGESTED"
+            ]
+          },
+          "set": [
+            "MAYA_ASKED_DIRECTLY"
+          ],
+          "next": "s08_c"
+        }
+      ]
+    },
+    {
+      "id": "s08_a",
+      "title": "S08 — branch A",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s08_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They'd looked comfortable up there. People who couldn't stand each other didn't hand off slides like that. That had to mean something."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s09"
+    },
+    {
+      "id": "s08_b",
+      "title": "S08 — branch B",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s08_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Good presentation."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was all Sophie actually knew. The sentence felt boring in her head. Clean, though. She could carry it around without it changing shape."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s09"
+    },
+    {
+      "id": "s08_c",
+      "title": "S08 — branch C",
+      "background": "classroom",
+      "turns": [
+        {
+          "id": "s08_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": "maya"
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "How’d that feel?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maya thought about it while she gathered her "
+                },
+                {
+                  "style": "term",
+                  "text": "tabs"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "speaker": "maya",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Better than I expected."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There. An answer Sophie hadn't invented, from the person it belonged to."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nice change. Cheaper, too. It had cost one question, and nobody could repeat it back to her wrong."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s09"
+    },
+    {
+      "id": "s09",
+      "title": "S09 — Thursday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s09_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Someone sat down across from Sophie and asked:"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Are Maya and Naomi friends again?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Of course they did."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s09_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie had seen the presentation. She'd seen them talk afterward by the door. She had pieces, and she could feel them trying to snap together into a yes. She also knew exactly how fast a casual answer from her could turn into something everybody thought was confirmed. She'd watched it happen Tuesday, on the stairs, with her own sentence coming back at her "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "like a boomerang"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And this was where it pressed somewhere less comfortable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s09_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If Sophie stopped having answers, was she still the person people brought these things to? Was there still a "
+                },
+                {
+                  "style": "term",
+                  "text": "seat"
+                },
+                {
+                  "style": "normal",
+                  "text": " for that person, or was the seat for the answers? Did people want Sophie at the table, or did they want what Sophie knew?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s09_t04",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Dumb question. Still sitting there."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s09_ca",
+          "label": "A",
+          "text": "“I don't know. They seem less weird.”",
+          "set": [
+            "QUALIFIED_READ"
+          ],
+          "next": "s09_a"
+        },
+        {
+          "id": "s09_cb",
+          "label": "B",
+          "text": "“Ask them.”",
+          "set": [
+            "SEND_IT_BACK"
+          ],
+          "next": "s09_b"
+        },
+        {
+          "id": "s09_cc",
+          "label": "C",
+          "text": "“What I saw: they worked together fine.”",
+          "requires": {
+            "any": [
+              "YY_CORRECTION_ACCEPTED",
+              "YY_SEQUENCE_CHECKED"
+            ]
+          },
+          "set": [
+            "FACT_ONLY_REPLY"
+          ],
+          "next": "s09_c"
+        }
+      ]
+    },
+    {
+      "id": "s09_a",
+      "title": "S09 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s09_a_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid waited for the rest. There wasn't any."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s it?"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s all I’ve got."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie felt underqualified, like she'd shown up to a test with half a pencil."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She survived. The kid went and asked somebody else."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s10"
+    },
+    {
+      "id": "s09_b",
+      "title": "S09 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s09_b_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You always know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie almost smiled."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That used to feel like a compliment with no downside. It still felt like a compliment. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Just not a contract she'd signed."
+                },
+                {
+                  "style": "normal",
+                  "text": " She usually knew. She was allowed to sometimes not."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s10"
+    },
+    {
+      "id": "s09_c",
+      "title": "S09 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "s09_c_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They worked together fine."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So they’re friends again?"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I did not say that."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Tiny distinction. Useful distinction. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Worked together fine"
+                },
+                {
+                  "style": "normal",
+                  "text": " was what she'd watched happen. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Friends again"
+                },
+                {
+                  "style": "normal",
+                  "text": " was a guess. Sophie was collecting those this week, like Maya with her "
+                },
+                {
+                  "style": "term",
+                  "text": "tabs"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "s10"
+    },
+    {
+      "id": "s10",
+      "title": "S10 — Thursday after school",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s10_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Another kid caught Sophie in the hall."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Do you think he likes me?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie nearly answered before they finished. Old reflex. The answer was already loaded and pointed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She looked across the hall at the boy in question. She had a read. Of course she did. A good one, probably."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s10_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The question was what happened if she labeled it right, "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "as a read and not a fact"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Would "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "I don't know"
+                },
+                {
+                  "style": "normal",
+                  "text": " make her less useful? Would "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "my guess"
+                },
+                {
+                  "style": "normal",
+                  "text": " make her look less sure, and was looking sure the actual thing people came to her for?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s10_t03",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She could survive maybe. She'd survived worse things than being slightly less impressive on a Thursday."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "s10_ca",
+          "label": "A",
+          "text": "Give her best guess, but call it a guess.",
+          "next": "s10_end_guess_is_a_guess"
+        },
+        {
+          "id": "s10_cb",
+          "label": "B",
+          "text": "Say, “You should ask him.”",
+          "next": "s10_end_send_it_back"
+        },
+        {
+          "id": "s10_cc",
+          "label": "C",
+          "text": "Say only what she actually noticed.",
+          "requires": {
+            "any": [
+              "FACT_ONLY_REPLY",
+              "PRESENTATION_ONLY"
+            ]
+          },
+          "next": "s10_end_say_what_she_saw"
+        },
+        {
+          "id": "s10_cd",
+          "label": "D",
+          "text": "Say, “I don't know,” and mean it.",
+          "requires": {
+            "any": [
+              "KNOWLEDGE_LIMIT_STATED",
+              "SPACE_GIVEN"
+            ]
+          },
+          "next": "s10_end_not_knowing_is_allowed"
+        }
+      ]
+    },
+    {
+      "id": "s10_end_guess_is_a_guess",
+      "title": "Ending — Guess Is a Guess",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s10_end_guess_is_a_guess_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "My guess?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid nodded."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I think maybe."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe?"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I said guess."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie still got to read the room. She'd just stopped handing out guesses "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "like answer keys"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and the kid still looked at her like she'd helped."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "GUESS_IS_A_GUESS"
+    },
+    {
+      "id": "s10_end_send_it_back",
+      "title": "Ending — Send It Back",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s10_end_send_it_back_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You should ask him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid stared at her."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That’s terrifying."
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yep."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie kept walking. Some problems belonged to the people actually standing in them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wild."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "SEND_IT_BACK_ENDING"
+    },
+    {
+      "id": "s10_end_say_what_she_saw",
+      "title": "Ending — Say What She Saw",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s10_end_say_what_she_saw_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He keeps finding reasons to talk to you."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That part she'd watched happen, more than once."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid waited."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And?"
+                }
+              ]
+            },
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "And that’s what I saw."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No secret translation of what it meant. Sophie still had a theory. She just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "kept the label on it"
+                },
+                {
+                  "style": "normal",
+                  "text": " this time."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "SAY_WHAT_SHE_SAW"
+    },
+    {
+      "id": "s10_end_not_knowing_is_allowed",
+      "title": "Ending — Not Knowing Is Allowed",
+      "background": "hallway",
+      "turns": [
+        {
+          "id": "s10_end_not_knowing_is_allowed_t01",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "sophie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I don’t know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It felt wrong for about one second, like walking into a room without checking it first. Then normal."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The kid looked disappointed and went to ask somebody else."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s10_end_not_knowing_is_allowed_t02",
+          "portraits": {
+            "left": "sophie",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sophie didn't disappear from every friend group in Alder Ridge. She checked. She still had a table at lunch and a "
+                },
+                {
+                  "style": "term",
+                  "text": "seat"
+                },
+                {
+                  "style": "normal",
+                  "text": " at it, and "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "nobody had moved the floor"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good to know."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "NOT_KNOWING_IS_ALLOWED"
+    }
+  ]
+}

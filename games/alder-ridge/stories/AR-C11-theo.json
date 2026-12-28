@@ -1,0 +1,3767 @@
+{
+  "schema_version": "storyteller.route-script/1",
+  "story_id": "alder-ridge",
+  "route_id": "AR-C11",
+  "pov": "theo",
+  "title": "Alder Ridge — Week 1: Theo Grant",
+  "speakers": {
+    "theo": {
+      "name": "Theo",
+      "portrait": "theo"
+    },
+    "ellie": {
+      "name": "Ellie",
+      "portrait": "ellie"
+    },
+    "devon": {
+      "name": "Devon",
+      "portrait": "devon"
+    },
+    "kai": {
+      "name": "Kai",
+      "portrait": "kai"
+    },
+    "yy": {
+      "name": "YY",
+      "portrait": "yy"
+    },
+    "kid": {
+      "name": "Kid",
+      "portrait": null
+    }
+  },
+  "facts": [
+    "CONNECTOR_DEFAULT",
+    "KAI_INCLUDED_ON_PURPOSE",
+    "ROOM_FIRST",
+    "CHECK_EDGES",
+    "YY_HELPED",
+    "YY_REDIRECTED",
+    "JOB_CLARIFIED",
+    "KAI_INVITED",
+    "ELLIE_NOTICED_EARLY",
+    "ELLIE_ASKED_EARLY",
+    "THEO_MAKES_ROOM",
+    "KAI_PAUSED",
+    "ELLIE_PREFERENCE_REQUESTED",
+    "INTENT_DEFENDED",
+    "IMPACT_NOTICED",
+    "ELLIE_CHECKED",
+    "INTENT_CLARIFIED",
+    "JOKE_USED",
+    "APOLOGY_GIVEN",
+    "SPECIFIC_INVITATION",
+    "SAVED_SEAT_NAMED",
+    "SEAT_JOKE_RETURNED",
+    "CHECK_BEFORE_INVITE",
+    "OWN_SPACE_USED",
+    "INVITATION_SPECIFIC"
+  ],
+  "entry_scene_id": "t01",
+  "scenes": [
+    {
+      "id": "t01",
+      "title": "T01 — Monday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t01_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo was halfway through a story at the back tables, with "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " as his main audience, when "
+                },
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": " showed up late."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not late enough to miss lunch. Late enough to miss everything important in the story, which was most of it, which Theo would argue about later."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "His "
+                },
+                {
+                  "style": "term",
+                  "text": "backpack"
+                },
+                {
+                  "style": "normal",
+                  "text": " was parked in front of the only empty chair. Theo hooked one foot around it and shoved it under the table without stopping talking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t02a",
+          "portraits": {
+            "left": "theo",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sit."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai dropped into the chair. “What happened?”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t02b",
+          "portraits": {
+            "left": "theo",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo pointed at Devon. “He started it.”"
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I absolutely did not."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You were present."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not the same thing."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo restarted from somewhere near the middle, which he thought was generous."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t03a",
+          "portraits": {
+            "left": "theo",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai frowned. “Wait. Who’s Marcus?”"
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "There is no Marcus."
+                }
+              ]
+            },
+            {
+              "speaker": "kai",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You just said Marcus."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I said ‘my cousin.’"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t03b",
+          "portraits": {
+            "left": "theo",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked at Kai. “You missed the beginning.”"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo waved a hand. “Details.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t04",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was how he liked tables. People showing up. People staying. People getting pulled in before they had time to stand there deciding whether they belonged. That standing-there part was the worst part of any table, and Theo could kill it for somebody with "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one word and a foot"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01_t05",
+          "portraits": {
+            "left": "theo",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai was in a chair now. Whether he was in the story yet, Theo couldn't tell."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t01_ca",
+          "label": "A",
+          "text": "Keep telling the story and make room automatically.",
+          "set": [
+            "CONNECTOR_DEFAULT"
+          ],
+          "next": "t01_a"
+        },
+        {
+          "id": "t01_cb",
+          "label": "B",
+          "text": "Actually restart so Kai is not pretending to follow.",
+          "set": [
+            "KAI_INCLUDED_ON_PURPOSE"
+          ],
+          "next": "t01_b"
+        }
+      ]
+    },
+    {
+      "id": "t01_a",
+      "title": "T01 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t01_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai figured it out eventually. Probably. He laughed in roughly the right spot."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo called that a win. Devon didn't, but Devon had now heard most of the story twice and had opinions about the cousin, who hadn't been in the first version."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t02"
+    },
+    {
+      "id": "t01_b",
+      "title": "T01 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t01_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. From the beginning."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked impressed."
+                }
+              ]
+            },
+            {
+              "speaker": "devon",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Growth."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Shut up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai laughed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Now everybody was in"
+                },
+                {
+                  "style": "normal",
+                  "text": ", and honestly the story was better the second time. It had a cousin in it now, which it definitely hadn't the first time."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t02"
+    },
+    {
+      "id": "t02",
+      "title": "T02 — Tuesday",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t02_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At lunch the next day, somebody hovered near the end of Theo's table with a tray and the face people made when they couldn't tell if a seat was actually open."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo moved his backpack right away."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sit."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They sat. Done. Theo went back to his conversation without thinking about it, because there wasn't anything to think about."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t02_t02a",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was the good thing about obvious problems. Somebody was standing, a seat was empty, you put the one in the other."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The only catch was that Theo sometimes solved obvious problems "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "before checking if they were his to solve"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t02_t02b",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd been known to clear a jacket off a chair, wave a new person in, and find out the empty seat had been somebody's for the last five minutes."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t02_ca",
+          "label": "A",
+          "text": "Keep making room first and sorting it out later.",
+          "set": [
+            "ROOM_FIRST"
+          ],
+          "next": "t02_a"
+        },
+        {
+          "id": "t02_cb",
+          "label": "B",
+          "text": "Look around before moving somebody else's stuff.",
+          "set": [
+            "CHECK_EDGES"
+          ],
+          "next": "t02_b"
+        }
+      ]
+    },
+    {
+      "id": "t02_a",
+      "title": "T02 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t02_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A seat was a seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If it got weird, they could fix it after. Theo had "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a lot of faith in after"
+                },
+                {
+                  "style": "normal",
+                  "text": ". After had never let him down that he'd noticed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t03"
+    },
+    {
+      "id": "t02_b",
+      "title": "T02 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t02_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Next time he could "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "look first"
+                },
+                {
+                  "style": "normal",
+                  "text": ". He tried it on the next open chair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Nobody's bag. Nobody halfway back from the drink station. Cool."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He moved his own backpack. Same result. Slightly less chance of starting a war over cafeteria furniture."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t03"
+    },
+    {
+      "id": "t03",
+      "title": "T03 — Wednesday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t03_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "YY"
+                },
+                {
+                  "style": "normal",
+                  "text": " intercepted Theo near the vending machines by walking straight into his path."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He was a small reddish-brown talking squirrel who'd been around Alder Ridge so long that nobody stopped mid-sentence to ask why a squirrel was talking. No clothes, fur pockets full of junk, and a habit of handing people things before explaining what they'd just agreed to."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hold this."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo took the "
+                },
+                {
+                  "style": "term",
+                  "text": "refund slip"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the kind the lunch counter gave you when a machine ate your money."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY handed him a coin. Theo took that too."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then a torn snack wrapper."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked down at the collection in his hands."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why do I have your whole economy?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Need hands."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "For what?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_t03",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY pointed at the vending machine. A packet of "
+                },
+                {
+                  "style": "term",
+                  "text": "crackers"
+                },
+                {
+                  "style": "normal",
+                  "text": " was wedged sideways behind the glass."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at the paper. Then the coin. Then YY."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You paid twice?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Why?"
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The first time didn't work."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo started laughing. YY didn't."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_t04",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It still owes me crackers."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. Fair."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_t05",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So now Theo had both hands full of a squirrel's paperwork and no idea what he'd signed up for. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "He'd said yes before there was a question."
+                },
+                {
+                  "style": "normal",
+                  "text": " Again."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t03_ca",
+          "label": "A",
+          "text": "Help YY sort the refund mess.",
+          "set": [
+            "YY_HELPED"
+          ],
+          "next": "t03_a"
+        },
+        {
+          "id": "t03_cb",
+          "label": "B",
+          "text": "Hand everything back and point him toward cafeteria staff.",
+          "set": [
+            "YY_REDIRECTED"
+          ],
+          "next": "t03_b"
+        },
+        {
+          "id": "t03_cc",
+          "label": "C",
+          "text": "Ask, “What do you actually need me to do?”",
+          "requires": {
+            "all": [
+              "CHECK_EDGES"
+            ]
+          },
+          "set": [
+            "JOB_CLARIFIED"
+          ],
+          "next": "t03_c"
+        }
+      ]
+    },
+    {
+      "id": "t03_a",
+      "title": "T03 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t03_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fine. He was in. Theo flattened the "
+                },
+                {
+                  "style": "term",
+                  "text": "refund slip"
+                },
+                {
+                  "style": "normal",
+                  "text": " against the side of the machine and started at the first blank."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Name."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know your name."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then why'd you ask?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at him. YY looked back."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_a_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was going great."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t04"
+    },
+    {
+      "id": "t03_b",
+      "title": "T03 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t03_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo handed it all back. This needed somebody with a key to the machine."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Staff."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY looked toward the lunch counter."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They gave me the paper."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. Return to the source."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY sighed like Theo had suggested walking to another state, and started walking."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t04"
+    },
+    {
+      "id": "t03_c",
+      "title": "T03 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t03_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "What do you actually need me to do?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "YY thought about it."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hold this. Read that. Don't let them throw away the crackers."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is three jobs."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "At least you're organized."
+                }
+              ]
+            },
+            {
+              "speaker": "yy",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03_c_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "yy"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo didn't believe that confidence was earned. But "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "three small jobs beat one giant mystery job"
+                },
+                {
+                  "style": "normal",
+                  "text": ". He read the slip."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t04"
+    },
+    {
+      "id": "t04",
+      "title": "T04 — Before Bus 17",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t04_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wednesday afternoon, Theo got on "
+                },
+                {
+                  "style": "term",
+                  "text": "Bus 17"
+                },
+                {
+                  "style": "normal",
+                  "text": " with "
+                },
+                {
+                  "style": "character",
+                  "text": "Devon"
+                },
+                {
+                  "style": "normal",
+                  "text": " already toward the back. The routes had gotten changed around, so people who didn't usually ride together were all on it, and the back was filling up fast. Theo's bag had the seat beside him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": " got on nearby. "
+                },
+                {
+                  "style": "character",
+                  "text": "Kai"
+                },
+                {
+                  "style": "normal",
+                  "text": " came on just ahead of her."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo saw Kai and reacted before the rest of the scene had finished loading."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04_t02a",
+          "portraits": {
+            "left": "theo",
+            "right": "kai"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yo, Kai. Back here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai looked up."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo slapped "
+                },
+                {
+                  "style": "term",
+                  "text": "the seat beside him"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the one with his bag on it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04_t02b",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he saw Ellie slow down in the aisle. Her eyes went to the same part of the row his hand was on. It looked a lot like she'd been walking toward that seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "His hand was still in the air."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04_t03",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great. He might've just given away the seat Ellie was about to take, with Ellie standing right there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04_t04",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd made a seating crisis with one sentence and some enthusiasm, which was, historically, all he'd ever needed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t04_ca",
+          "label": "A",
+          "text": "Keep waving Kai back.",
+          "set": [
+            "KAI_INVITED"
+          ],
+          "next": "t04_a"
+        },
+        {
+          "id": "t04_cb",
+          "label": "B",
+          "text": "Stop and check which seat Ellie was heading toward.",
+          "set": [
+            "ELLIE_NOTICED_EARLY"
+          ],
+          "next": "t04_b"
+        },
+        {
+          "id": "t04_cc",
+          "label": "C",
+          "text": "Ask, “Were you taking this?”",
+          "requires": {
+            "any": [
+              "CHECK_EDGES",
+              "JOB_CLARIFIED"
+            ]
+          },
+          "set": [
+            "ELLIE_ASKED_EARLY"
+          ],
+          "next": "t04_c"
+        }
+      ]
+    },
+    {
+      "id": "t04_a",
+      "title": "T04 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t04_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The invitation was already out, so Theo kept waving."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai headed back."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo saw it. Too late."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Well. Not literally too late. Just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "socially too late"
+                },
+                {
+                  "style": "normal",
+                  "text": ", which was somehow worse, because he couldn't un-yell it, and the bus was right there and so was everybody."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t05"
+    },
+    {
+      "id": "t04_b",
+      "title": "T04 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t04_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo put his hand down and looked. At Ellie. Then the seat. Then Kai."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "One seat."
+                },
+                {
+                  "style": "normal",
+                  "text": " Him, plus the person who'd been heading for it, plus the person he'd just invited into it."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Great design. Whoever built this bus hadn't planned for him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t05"
+    },
+    {
+      "id": "t04_c",
+      "title": "T04 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t04_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Were you taking this?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at the seat."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo stared at her."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe is a hostile answer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie almost smiled."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Sorry."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Do you want it?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04_c_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was apparently the real question. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Were you taking this"
+                },
+                {
+                  "style": "normal",
+                  "text": " let her shrug it off. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Do you want it"
+                },
+                {
+                  "style": "normal",
+                  "text": " didn't. It had taken him two tries to find it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t05"
+    },
+    {
+      "id": "t05",
+      "title": "T05 — Fix the seat or make it worse",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t05_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai was close enough now that pretending Theo hadn't invited him would be ridiculous."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Devon looked up. Ellie still hadn't committed to anything."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo hadn't meant to bump her. He'd barely meant anything. Kai showed up, Theo yelled, that was the whole process, start to finish, under a second. There hadn't been a step in there where he picked Kai over Ellie. He hadn't even seen Ellie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t05_t02",
+          "portraits": {
+            "left": "kai",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Unfortunately, meaning well hadn't produced another chair. There was still "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one seat and two people in the aisle"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t05_ca",
+          "label": "A",
+          "text": "Move his bag and make another space.",
+          "set": [
+            "THEO_MAKES_ROOM"
+          ],
+          "next": "t05_a"
+        },
+        {
+          "id": "t05_cb",
+          "label": "B",
+          "text": "Tell Kai, “Hang on.”",
+          "set": [
+            "KAI_PAUSED"
+          ],
+          "next": "t05_b"
+        },
+        {
+          "id": "t05_cc",
+          "label": "C",
+          "text": "Ask Ellie directly which seat she wants.",
+          "requires": {
+            "any": [
+              "ELLIE_NOTICED_EARLY",
+              "ELLIE_ASKED_EARLY"
+            ]
+          },
+          "set": [
+            "ELLIE_PREFERENCE_REQUESTED"
+          ],
+          "next": "t05_c"
+        }
+      ]
+    },
+    {
+      "id": "t05_a",
+      "title": "T05 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t05_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not enough room? Make room. Theo moved his "
+                },
+                {
+                  "style": "term",
+                  "text": "bag"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Then another bag. Then his own leg."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Now there was space for two more people, if nobody minded being squished. The arrangement was physically possible and socially questionable."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good enough for a bus."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t06"
+    },
+    {
+      "id": "t05_b",
+      "title": "T05 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t05_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Hang on."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai stopped in the aisle."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at Ellie. So did Kai. So did Devon."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd meant to buy Ellie a second. Instead he'd "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "pointed a spotlight at her"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Now everybody knew there was a seating problem. Wonderful. Subtlety was still one of his weaker tools, right after patience."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t06"
+    },
+    {
+      "id": "t05_c",
+      "title": "T05 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t05_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Which one do you want?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked surprised to be asked. Then pointed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo moved his bag."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Done."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "An actual answer."
+                },
+                {
+                  "style": "normal",
+                  "text": " Strong technology. He should try it more."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t06"
+    },
+    {
+      "id": "t06",
+      "title": "T06 — The part Theo missed",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t06_t01a",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A few minutes later, with the bus moving, Kai and Devon got into it about "
+                },
+                {
+                  "style": "term",
+                  "text": "a red bike"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo wanted the story immediately."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What red bike?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06_t01b",
+          "portraits": {
+            "left": "kai",
+            "right": "devon"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Kai groaned. Devon laughed. Then the whole thing came out, both of them talking over each other. One working brake. A hill. A bush. A park from years ago that Theo had apparently never been invited to."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "By the end, Theo was laughing hard enough that the bus driver checked the mirror."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then he looked at Ellie. She'd been listening too. Quietly."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The Kai-and-Devon thing made sense now. They'd been little kids together. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Old history."
+                },
+                {
+                  "style": "normal",
+                  "text": " The exact kind of thing Theo usually loved, because it meant two people were more connected than the room knew."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06_t03",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Except a good explanation for Kai and Devon "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "did nothing for Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": ". It didn't erase the second where she'd been standing in the aisle while Theo called somebody else into the space she was headed for."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He hadn't meant to leave her out. He knew that. Ellie probably knew that."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06_t04",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The annoying part was that "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "neither of those fixed the moment"
+                },
+                {
+                  "style": "normal",
+                  "text": ". The moment was still sitting there like the bag he'd moved."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t06_ca",
+          "label": "A",
+          "text": "Tell himself she knows he didn't mean it.",
+          "set": [
+            "INTENT_DEFENDED"
+          ],
+          "next": "t06_a"
+        },
+        {
+          "id": "t06_cb",
+          "label": "B",
+          "text": "Admit he should probably say something.",
+          "set": [
+            "IMPACT_NOTICED"
+          ],
+          "next": "t06_b"
+        },
+        {
+          "id": "t06_cc",
+          "label": "C",
+          "text": "Quietly ask, “We good?”",
+          "requires": {
+            "all": [
+              "ELLIE_PREFERENCE_REQUESTED"
+            ]
+          },
+          "set": [
+            "ELLIE_CHECKED"
+          ],
+          "next": "t06_c"
+        }
+      ]
+    },
+    {
+      "id": "t06_a",
+      "title": "T06 — branch A",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t06_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie knew Theo."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She knew he invited everybody. She knew he hadn't been making some statement about where she stood, like Kai ranked higher."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo decided "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "probably"
+                },
+                {
+                  "style": "normal",
+                  "text": " was doing too much work for one word. Then he thought about something else, which was easier."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t07"
+    },
+    {
+      "id": "t06_b",
+      "title": "T06 — branch B",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t06_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay. He should say something."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Not here. Not in front of Kai, Devon, half the bus, and whatever audience Theo would accidentally create by talking above indoor volume. Ellie had already had one awkward bus moment because of him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Later. Off the bus."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t07"
+    },
+    {
+      "id": "t06_c",
+      "title": "T06 — branch C",
+      "background": "school_bus",
+      "turns": [
+        {
+          "id": "t06_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo leaned over."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "We good?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Mostly."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo winced."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Mostly is bad."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It could be worse."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That is not comforting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06_c_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked out the window."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So the seat had bothered her, and she wasn't going to pretend it hadn't. Useful answer, though. He'd asked for it."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t07"
+    },
+    {
+      "id": "t07",
+      "title": "T07 — After the bus",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "t07_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Off the bus, Theo caught "
+                },
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": " at the corner before they split toward different streets."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Normally this was easy. Something got weird with somebody, you made a joke. You made sure they laughed. You kept moving."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He already had the joke. Something about Bus 17 needing assigned seating and international observers. It was ready to go."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "the real sentence"
+                },
+                {
+                  "style": "normal",
+                  "text": ", the one about the seat."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t07_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was inconvenient. Two things ready at once was one more than Theo usually carried, and only one could go first."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t07_ca",
+          "label": "A",
+          "text": "“I wasn't trying to bump you out.”",
+          "set": [
+            "INTENT_CLARIFIED"
+          ],
+          "next": "t07_a"
+        },
+        {
+          "id": "t07_cb",
+          "label": "B",
+          "text": "Make the joke and leave it light.",
+          "set": [
+            "JOKE_USED"
+          ],
+          "next": "t07_b"
+        },
+        {
+          "id": "t07_cc",
+          "label": "C",
+          "text": "“I should've noticed you were already heading there.”",
+          "requires": {
+            "any": [
+              "IMPACT_NOTICED",
+              "ELLIE_CHECKED"
+            ]
+          },
+          "set": [
+            "APOLOGY_GIVEN"
+          ],
+          "next": "t07_c"
+        }
+      ]
+    },
+    {
+      "id": "t07_a",
+      "title": "T07 — branch A",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "t07_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I wasn’t trying to bump you out."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I know."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo nodded."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "So she'd never thought he did it on purpose. That helped. Not all the way. She'd still been the one left standing in the aisle. Still helped."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t08"
+    },
+    {
+      "id": "t07_b",
+      "title": "T07 — branch B",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "t07_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo made the joke."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie smiled."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. Probably."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Except was that a that-was-funny smile, or "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "a letting-you-off-the-hook smile"
+                },
+                {
+                  "style": "normal",
+                  "text": "? Theo had never before considered that a smile could come with a follow-up question attached. Terrible discovery. He walked home thinking about it, which he also never did."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t08"
+    },
+    {
+      "id": "t07_c",
+      "title": "T07 — branch C",
+      "background": "school_field",
+      "turns": [
+        {
+          "id": "t07_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I should’ve noticed you were already heading there."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Yeah."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He waited for the no-big-deal part. It didn't come. No rescue. No "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "but it’s fine."
+                },
+                {
+                  "style": "normal",
+                  "text": " Just yes, he should've noticed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo nodded. It stung. He could take a yes. A yes was at least a real answer."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t08"
+    },
+    {
+      "id": "t08",
+      "title": "T08 — Thursday lunch",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t08_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo saw "
+                },
+                {
+                  "style": "character",
+                  "text": "Ellie"
+                },
+                {
+                  "style": "normal",
+                  "text": " coming toward the table."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Open seat next to him, bag on it, same as the bus. This time he saw her first. He moved his bag."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Here."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "It came out before he could overthink it. Good."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then his brain offered: "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "If you want."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He almost added it. Stopped."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t08_t02a",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "If you want"
+                },
+                {
+                  "style": "normal",
+                  "text": " was what you said to anybody who happened to walk by. And he did want her there. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Ellie, specifically."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Making the sentence fuzzier would only make it less true."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t08_t02b",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He'd learned something about fuzzy sentences on Wednesday, when one sloppy “back here” turned into a whole thing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t08_ca",
+          "label": "A",
+          "text": "Leave it at “Here.”",
+          "set": [
+            "SPECIFIC_INVITATION"
+          ],
+          "next": "t08_a"
+        },
+        {
+          "id": "t08_cb",
+          "label": "B",
+          "text": "Add, “I saved it for you.”",
+          "set": [
+            "SAVED_SEAT_NAMED"
+          ],
+          "next": "t08_b"
+        },
+        {
+          "id": "t08_cc",
+          "label": "C",
+          "text": "Make a joke about yesterday's seating disaster.",
+          "requires": {
+            "all": [
+              "JOKE_USED"
+            ]
+          },
+          "set": [
+            "SEAT_JOKE_RETURNED"
+          ],
+          "next": "t08_c"
+        }
+      ]
+    },
+    {
+      "id": "t08_a",
+      "title": "T08 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t08_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie sat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo kept talking. No speech about yesterday, no ceremony."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Good. That was more his speed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t09"
+    },
+    {
+      "id": "t08_b",
+      "title": "T08 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t08_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "I saved it for you."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "On purpose?"
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Yes?"
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Correct answer."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What was the wrong answer?"
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You don't want to know."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t08_b_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair. His guess: anything that made it sound like an accident."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t09"
+    },
+    {
+      "id": "t08_c",
+      "title": "T08 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t08_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Certified non-disaster seat."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie stared at him."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That sounds less safe."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at the chair."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay, that's a good point."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She sat in it anyway, which Theo decided to count."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t09"
+    },
+    {
+      "id": "t09",
+      "title": "T09 — The next group",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t09_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Later, Theo saw somebody hovering near the next table over with a tray. Same can't-tell-if-it's-open face as Tuesday's kid."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Every chair looked claimed."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Old reflex: move something, wave them in, solve it before they had to ask."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t09_t02",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo was halfway out of his seat when he noticed two backpacks, somebody's jacket, and one person heading back from the drink station with a napkin. Those chairs belonged to people. If he cleared one, he'd be "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "doing Bus 17 again, with furniture"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t09_t03",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He stopped."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "This was new. Not the stopping. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The noticing"
+                },
+                {
+                  "style": "normal",
+                  "text": " before he moved somebody else's stuff."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t09_ca",
+          "label": "A",
+          "text": "Ask the table, “Anybody using this seat?”",
+          "set": [
+            "CHECK_BEFORE_INVITE"
+          ],
+          "next": "t09_a"
+        },
+        {
+          "id": "t09_cb",
+          "label": "B",
+          "text": "Move his own stuff and make room himself.",
+          "set": [
+            "OWN_SPACE_USED"
+          ],
+          "next": "t09_b"
+        },
+        {
+          "id": "t09_cc",
+          "label": "C",
+          "text": "Ask the person, “You want to sit here?” before rearranging anything.",
+          "requires": {
+            "any": [
+              "SPECIFIC_INVITATION",
+              "SAVED_SEAT_NAMED"
+            ]
+          },
+          "set": [
+            "INVITATION_SPECIFIC"
+          ],
+          "next": "t09_c"
+        }
+      ]
+    },
+    {
+      "id": "t09_a",
+      "title": "T09 — branch A",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t09_a_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo walked over and pointed at the chair that looked the least claimed."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Anybody using this?"
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "No."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo waved the person over."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Same result as the old way, and all it cost was a question. Nobody lost a backpack. Strong improvement."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t10"
+    },
+    {
+      "id": "t09_b",
+      "title": "T09 — branch B",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t09_b_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo left the other table's stuff alone. He shoved his own bag under his own table and waved the person in there instead."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Easy. Apparently being welcoming didn't require rearranging the belongings of innocent bystanders."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Useful."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t10"
+    },
+    {
+      "id": "t09_c",
+      "title": "T09 — branch C",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t09_c_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You want to sit here?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They nodded."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Then Theo made room. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "Ask, then move."
+                },
+                {
+                  "style": "normal",
+                  "text": " On Wednesday he'd done those in the other order."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He pointed at himself."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Look at that. Sequence."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They had no idea what he meant. They hadn't been on the bus. Also fine."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next": "t10"
+    },
+    {
+      "id": "t10",
+      "title": "T10 — What kind of connector?",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t10_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo still liked pulling people in. That wasn't going anywhere."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A table felt better when somebody stopped hovering and sat. A group felt better when nobody had to guess if they were allowed in. Theo liked being the guy who made that happen, with a foot and a word."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What he hadn't noticed before this week was "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "how fast he did it"
+                },
+                {
+                  "style": "normal",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10_t02",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fast enough to invite one person before seeing another, which was Kai and Ellie on the bus. Fast enough to move a bag before checking whose it was. Fast enough to joke before finding out if the joke was the useful part."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The answer probably wasn't to get slower at everything. That sounded miserable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10_t03",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Maybe just "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one beat wider"
+                },
+                {
+                  "style": "normal",
+                  "text": ". Look at who's coming in, and who's already there, and then move."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "t10_ca",
+          "label": "A",
+          "text": "Keep inviting fast, but check the edges.",
+          "next": "t10_end_connector_with_edges"
+        },
+        {
+          "id": "t10_cb",
+          "label": "B",
+          "text": "Ask before rearranging people.",
+          "next": "t10_end_invite_then_move"
+        },
+        {
+          "id": "t10_cc",
+          "label": "C",
+          "text": "Tell Ellie, “If I miss somebody like that again, say something.”",
+          "requires": {
+            "any": [
+              "APOLOGY_GIVEN",
+              "SPECIFIC_INVITATION"
+            ]
+          },
+          "next": "t10_end_ellie_can_call_it"
+        },
+        {
+          "id": "t10_cd",
+          "label": "D",
+          "text": "Keep YY's question in mind: what does this person actually need?",
+          "requires": {
+            "all": [
+              "JOB_CLARIFIED"
+            ]
+          },
+          "next": "t10_end_specific_help"
+        }
+      ]
+    },
+    {
+      "id": "t10_end_connector_with_edges",
+      "title": "Ending — Connector with Edges",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t10_end_connector_with_edges_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo still waved people over. Still moved his bag. Still said "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "sit"
+                },
+                {
+                  "style": "normal",
+                  "text": " before people finished asking."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "He just looked "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "one person farther"
+                },
+                {
+                  "style": "normal",
+                  "text": " before he did it. Who's coming in, and who's standing right behind them."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That wasn't less welcoming. If anything it meant fewer accidental seating emergencies."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Obvious win."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "CONNECTOR_WITH_EDGES"
+    },
+    {
+      "id": "t10_end_invite_then_move",
+      "title": "Ending — Invite, Then Move",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t10_end_invite_then_move_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "You want to sit here?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "Get the yes first."
+                },
+                {
+                  "style": "normal",
+                  "text": " Move the furniture second."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo could remember that. Probably. He'd remembered worse systems, and most of them had been his."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "INVITE_THEN_MOVE"
+    },
+    {
+      "id": "t10_end_ellie_can_call_it",
+      "title": "Ending — Ellie Can Call It",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t10_end_ellie_can_call_it_t01",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "If I do that again, say something."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Ellie looked at him."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "emphasis",
+                  "text": "I did."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo stopped. In her own quiet way, yeah, she kind of had. He'd just needed it louder."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Okay."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "A beat."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Say it before I become an idiot."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10_end_ellie_can_call_it_t02",
+          "portraits": {
+            "left": "theo",
+            "right": "ellie"
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "She laughed."
+                }
+              ]
+            },
+            {
+              "speaker": "ellie",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That's not entirely on me."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Fair."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Also fair. He still had to do the looking."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "ELLIE_CAN_CALL_IT"
+    },
+    {
+      "id": "t10_end_specific_help",
+      "title": "Ending — Specific Help",
+      "background": "cafeteria",
+      "turns": [
+        {
+          "id": "t10_end_specific_help_t01",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The next time somebody hovered nearby, Theo resisted the urge to solve the entire scene at once. It had worked on YY. Worth a shot on a human."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "What do you need?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "The person pointed."
+                }
+              ]
+            },
+            {
+              "speaker": "kid",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Can you move your bag?"
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo moved his bag."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "That was it. "
+                },
+                {
+                  "style": "emphasis",
+                  "text": "The whole job."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10_end_specific_help_t02",
+          "portraits": {
+            "left": "theo",
+            "right": null
+          },
+          "paragraphs": [
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo looked at the bag. Then at the person."
+                }
+              ]
+            },
+            {
+              "speaker": "theo",
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Wow. Efficient."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "They stared at him."
+                }
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "style": "normal",
+                  "text": "Theo sat down."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ending": "SPECIFIC_HELP"
+    }
+  ]
+}
